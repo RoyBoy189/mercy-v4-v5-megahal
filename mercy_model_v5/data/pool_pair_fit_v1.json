@@ -1,0 +1,18 @@
+{
+ "version": "connectivity-npmi-v1",
+ "pool_sha256": "877cca2a66d9c64790b36676feb376abd36e21260d25cbb7ce997ac88af45945",
+ "rows": 198740,
+ "min_df": 200,
+ "min_joint": 20,
+ "top_k": 3,
+ "context_vocab": 1998,
+ "reply_vocab": 1870,
+ "kept_pairs": 239252,
+ "no_support_rows": 282,
+ "score_sha256": "8c3781b20fa660903bb7e53371e4313ba85245c6701332b3b4cc5a650e364e62",
+ "count_sha256": "346c7705979bc672adfc29ef1df6ab3bc1821dc23a318dcb63f3bacddc915f26",
+ "rulings": {
+  "use": "Receipt only for now",
+  "hint": "Not a hint"
+ }
+}

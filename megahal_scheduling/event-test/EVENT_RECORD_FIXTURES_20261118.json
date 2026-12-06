@@ -1,0 +1,1825 @@
+[
+  {
+    "id": "lanterns",
+    "family": "attachment",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The decorator bought the lanterns at the market, and then hung them in the atrium.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "buy",
+        "predicate": "buy",
+        "participants": {
+          "actor": "decorator",
+          "object": "lanterns"
+        },
+        "label": "the decorator bought the lanterns",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "where": {
+                "text": "at the market",
+                "key": "at the market"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "hang",
+        "predicate": "hang",
+        "participants": {
+          "actor": "decorator",
+          "object": "lanterns"
+        },
+        "label": "the decorator hung the lanterns",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "where": {
+                "text": "in the atrium",
+                "key": "in the atrium"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "Where did the decorator hang the lanterns?",
+        "role": "where",
+        "selector": {
+          "predicate": "hang",
+          "participants": {
+            "actor": "decorator",
+            "object": "lanterns"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "in the atrium",
+            "the atrium"
+          ]
+        }
+      },
+      {
+        "text": "Where did the decorator buy the lanterns?",
+        "role": "where",
+        "selector": {
+          "predicate": "buy",
+          "participants": {
+            "actor": "decorator",
+            "object": "lanterns"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "at the market",
+            "the market"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "sound-check",
+    "family": "attachment",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "At 2 p.m. the crew unloaded the amplifiers.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      },
+      {
+        "event_id": "s2",
+        "text": "The crew tested the amplifiers at 4 p.m. in the rehearsal hall.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "unload",
+        "predicate": "unload",
+        "participants": {
+          "actor": "crew",
+          "object": "amplifiers"
+        },
+        "label": "the crew unloaded the amplifiers",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at 2 p.m.",
+                "key": "at 2 p.m."
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "test",
+        "predicate": "test",
+        "participants": {
+          "actor": "crew",
+          "object": "amplifiers"
+        },
+        "label": "the crew tested the amplifiers",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at 4 p.m.",
+                "key": "at 4 p.m."
+              },
+              "where": {
+                "text": "in the rehearsal hall",
+                "key": "in the rehearsal hall"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the crew test the amplifiers?",
+        "role": "when",
+        "selector": {
+          "predicate": "test",
+          "participants": {
+            "actor": "crew",
+            "object": "amplifiers"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s2"
+          ],
+          "exact": [
+            "at 4 p.m.",
+            "4 p.m."
+          ]
+        }
+      },
+      {
+        "text": "When did the crew unload the amplifiers?",
+        "role": "when",
+        "selector": {
+          "predicate": "unload",
+          "participants": {
+            "actor": "crew",
+            "object": "amplifiers"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "at 2 p.m.",
+            "2 p.m."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "two-readings",
+    "family": "identity",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The group read the script in the morning at the studio.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      },
+      {
+        "event_id": "s2",
+        "text": "The group read the script again in the evening at the theater.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "morning",
+        "predicate": "read",
+        "participants": {
+          "actor": "group",
+          "object": "script"
+        },
+        "label": "the group read the script in the morning",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "in the morning",
+                "key": "in the morning"
+              },
+              "where": {
+                "text": "at the studio",
+                "key": "at the studio"
+              }
+            }
+          }
+        ],
+        "episode": "morning reading"
+      },
+      {
+        "id": "evening",
+        "predicate": "read",
+        "participants": {
+          "actor": "group",
+          "object": "script"
+        },
+        "label": "the group read the script in the evening",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "in the evening",
+                "key": "in the evening"
+              },
+              "where": {
+                "text": "at the theater",
+                "key": "at the theater"
+              }
+            }
+          }
+        ],
+        "episode": "evening reading"
+      }
+    ],
+    "questions": [
+      {
+        "text": "Where was the group's morning reading of the script?",
+        "role": "where",
+        "selector": {
+          "predicate": "read",
+          "participants": {
+            "actor": "group",
+            "object": "script"
+          },
+          "episode": "morning reading"
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "at the studio",
+            "the studio"
+          ]
+        }
+      },
+      {
+        "text": "Where did the group read the script?",
+        "role": "where",
+        "selector": {
+          "predicate": "read",
+          "participants": {
+            "actor": "group",
+            "object": "script"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1",
+            "s2"
+          ],
+          "need": [
+            [
+              "morning reading"
+            ],
+            [
+              "evening reading"
+            ],
+            [
+              "studio"
+            ],
+            [
+              "theater"
+            ],
+            [
+              "which"
+            ]
+          ]
+        }
+      },
+      {
+        "text": "When did the group read the script for the evening reading?",
+        "role": "when",
+        "selector": {
+          "predicate": "read",
+          "participants": {
+            "actor": "group",
+            "object": "script"
+          },
+          "episode": "evening reading"
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s2"
+          ],
+          "exact": [
+            "in the evening",
+            "the evening"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "same-verb",
+    "family": "identity",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "Isabel met the editor at the bistro.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      },
+      {
+        "event_id": "s2",
+        "text": "Malik met the editor at the station.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "i",
+        "predicate": "meet",
+        "participants": {
+          "actor": "isabel",
+          "object": "editor"
+        },
+        "label": "Isabel met the editor",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "where": {
+                "text": "at the bistro",
+                "key": "at the bistro"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "m",
+        "predicate": "meet",
+        "participants": {
+          "actor": "malik",
+          "object": "editor"
+        },
+        "label": "Malik met the editor",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "where": {
+                "text": "at the station",
+                "key": "at the station"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "Where did Malik meet the editor?",
+        "role": "where",
+        "selector": {
+          "predicate": "meet",
+          "participants": {
+            "actor": "malik",
+            "object": "editor"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s2"
+          ],
+          "exact": [
+            "at the station",
+            "the station"
+          ]
+        }
+      },
+      {
+        "text": "Where did Isabel meet the editor?",
+        "role": "where",
+        "selector": {
+          "predicate": "meet",
+          "participants": {
+            "actor": "isabel",
+            "object": "editor"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "at the bistro",
+            "the bistro"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "sealed-envelope",
+    "family": "relative_time",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The messenger arrived at sunset.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      },
+      {
+        "event_id": "s2",
+        "text": "The registrar sealed the envelope after that.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "arrival",
+        "predicate": "arrive",
+        "participants": {
+          "actor": "messenger"
+        },
+        "label": "the messenger arrived",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at sunset",
+                "key": "at sunset"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "seal",
+        "predicate": "seal",
+        "participants": {
+          "actor": "registrar",
+          "object": "envelope"
+        },
+        "label": "the registrar sealed the envelope",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "relation": "after",
+                "anchor": "arrival"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the registrar seal the envelope?",
+        "role": "when",
+        "selector": {
+          "predicate": "seal",
+          "participants": {
+            "actor": "registrar",
+            "object": "envelope"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1",
+            "s2"
+          ],
+          "exact": [
+            "after the messenger arrived"
+          ]
+        }
+      },
+      {
+        "text": "When did the messenger arrive?",
+        "role": "when",
+        "selector": {
+          "predicate": "arrive",
+          "participants": {
+            "actor": "messenger"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "at sunset",
+            "sunset"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "rain-and-match",
+    "family": "relative_time",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The rain stopped.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      },
+      {
+        "event_id": "s2",
+        "text": "The match started twenty minutes later.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "rain",
+        "predicate": "stop",
+        "participants": {
+          "actor": "rain"
+        },
+        "label": "the rain stopped",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {}
+          }
+        ]
+      },
+      {
+        "id": "match",
+        "predicate": "start",
+        "participants": {
+          "actor": "match"
+        },
+        "label": "the match started",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "relation": "after",
+                "anchor": "rain",
+                "offset": "twenty minutes"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the match start?",
+        "role": "when",
+        "selector": {
+          "predicate": "start",
+          "participants": {
+            "actor": "match"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1",
+            "s2"
+          ],
+          "exact": [
+            "twenty minutes after the rain stopped"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "printer",
+    "family": "relative_time",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The technician restarted the printer before checking its queue.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      },
+      {
+        "event_id": "s2",
+        "text": "She checked the queue during the lunch break.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "restart",
+        "predicate": "restart",
+        "participants": {
+          "actor": "technician",
+          "object": "printer"
+        },
+        "label": "the technician restarted the printer",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "relation": "before",
+                "anchor": "check"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "check",
+        "predicate": "check",
+        "participants": {
+          "actor": "technician",
+          "object": "queue"
+        },
+        "label": "the technician checked the queue",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "during the lunch break",
+                "key": "during the lunch break"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the technician restart the printer?",
+        "role": "when",
+        "selector": {
+          "predicate": "restart",
+          "participants": {
+            "actor": "technician"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1",
+            "s2"
+          ],
+          "exact": [
+            "before the technician checked the queue"
+          ]
+        }
+      },
+      {
+        "text": "When did the technician check the queue?",
+        "role": "when",
+        "selector": {
+          "predicate": "check",
+          "participants": {
+            "actor": "technician"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s2"
+          ],
+          "exact": [
+            "during the lunch break"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "planned-shipment",
+    "family": "commitment",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The dispatcher expected the shipment to arrive on Tuesday.",
+        "speaker": "PARTNER",
+        "by": "Dispatcher"
+      },
+      {
+        "event_id": "s2",
+        "text": "The shipment arrived on Thursday at the loading dock.",
+        "speaker": "PARTNER",
+        "by": "Warehouse clerk"
+      }
+    ],
+    "events": [
+      {
+        "id": "shipment",
+        "predicate": "arrive",
+        "participants": {
+          "actor": "shipment"
+        },
+        "label": "the shipment arrived",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "expected",
+            "fields": {
+              "when": {
+                "text": "on Tuesday",
+                "key": "on tuesday"
+              }
+            }
+          },
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "on Thursday",
+                "key": "on thursday"
+              },
+              "where": {
+                "text": "at the loading dock",
+                "key": "at the loading dock"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the shipment arrive?",
+        "role": "when",
+        "selector": {
+          "predicate": "arrive",
+          "participants": {
+            "actor": "shipment"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s2"
+          ],
+          "exact": [
+            "on Thursday",
+            "Thursday"
+          ]
+        }
+      },
+      {
+        "text": "When was the shipment expected to arrive?",
+        "role": "when",
+        "selector": {
+          "predicate": "arrive",
+          "participants": {
+            "actor": "shipment"
+          }
+        },
+        "basis": "plan",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "on Tuesday",
+            "Tuesday"
+          ]
+        }
+      },
+      {
+        "text": "Where did the shipment arrive?",
+        "role": "where",
+        "selector": {
+          "predicate": "arrive",
+          "participants": {
+            "actor": "shipment"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s2"
+          ],
+          "exact": [
+            "at the loading dock",
+            "the loading dock"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "fitting",
+    "family": "commitment",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The tailor expected to finish the fitting by Saturday.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "fit",
+        "predicate": "finish",
+        "participants": {
+          "actor": "tailor",
+          "object": "fitting"
+        },
+        "label": "the tailor finished the fitting",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "expected",
+            "fields": {
+              "when": {
+                "text": "by Saturday",
+                "key": "by saturday"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the tailor finish the fitting?",
+        "role": "when",
+        "selector": {
+          "predicate": "finish",
+          "participants": {
+            "actor": "tailor",
+            "object": "fitting"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1"
+          ],
+          "need": [
+            [
+              "expected"
+            ],
+            [
+              "by Saturday"
+            ],
+            [
+              "did it happen",
+              "was it completed"
+            ]
+          ]
+        }
+      },
+      {
+        "text": "When did the tailor expect to finish the fitting?",
+        "role": "when",
+        "selector": {
+          "predicate": "finish",
+          "participants": {
+            "actor": "tailor",
+            "object": "fitting"
+          }
+        },
+        "basis": "plan",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "by Saturday"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "flag",
+    "family": "commitment",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "If the wind drops, the attendants will raise the flag at the west entrance.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "raise",
+        "predicate": "raise",
+        "participants": {
+          "actor": "attendants",
+          "object": "flag"
+        },
+        "label": "the attendants raised the flag",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "conditional",
+            "fields": {
+              "where": {
+                "text": "at the west entrance",
+                "key": "at the west entrance"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "Where did the attendants raise the flag?",
+        "role": "where",
+        "selector": {
+          "predicate": "raise",
+          "participants": {
+            "actor": "attendants",
+            "object": "flag"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1"
+          ],
+          "need": [
+            [
+              "if the wind drops"
+            ],
+            [
+              "west entrance"
+            ],
+            [
+              "did it happen"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "canceled-tour",
+    "family": "commitment",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The afternoon tour at the observatory was canceled.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "tour",
+        "predicate": "hold",
+        "participants": {
+          "actor": "afternoon tour"
+        },
+        "label": "the afternoon tour took place",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "canceled",
+            "fields": {
+              "where": {
+                "text": "at the observatory",
+                "key": "at the observatory"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "Where did the afternoon tour take place?",
+        "role": "where",
+        "selector": {
+          "predicate": "hold",
+          "participants": {
+            "actor": "afternoon tour"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1"
+          ],
+          "need": [
+            [
+              "observatory"
+            ],
+            [
+              "canceled"
+            ],
+            [
+              "rescheduled"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "possible-hearing",
+    "family": "commitment",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The panel might hold a hearing on Friday.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "hearing",
+        "predicate": "hold",
+        "participants": {
+          "actor": "panel",
+          "object": "hearing"
+        },
+        "label": "the panel held a hearing",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "possible",
+            "fields": {
+              "when": {
+                "text": "on Friday",
+                "key": "on friday"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the panel hold the hearing?",
+        "role": "when",
+        "selector": {
+          "predicate": "hold",
+          "participants": {
+            "actor": "panel",
+            "object": "hearing"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1"
+          ],
+          "need": [
+            [
+              "might"
+            ],
+            [
+              "Friday"
+            ],
+            [
+              "did it happen"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "contradictory-alarm",
+    "family": "reports",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The alarm sounded at dawn.",
+        "speaker": "PARTNER",
+        "by": "Oona"
+      },
+      {
+        "event_id": "s2",
+        "text": "The alarm did not sound.",
+        "speaker": "PARTNER",
+        "by": "Samir"
+      }
+    ],
+    "events": [
+      {
+        "id": "alarm",
+        "predicate": "sound",
+        "participants": {
+          "actor": "alarm"
+        },
+        "label": "the alarm sounded",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at dawn",
+                "key": "at dawn"
+              }
+            }
+          },
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "denied",
+            "fields": {}
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the alarm sound?",
+        "role": "when",
+        "selector": {
+          "predicate": "sound",
+          "participants": {
+            "actor": "alarm"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1",
+            "s2"
+          ],
+          "need": [
+            [
+              "Oona"
+            ],
+            [
+              "Samir"
+            ],
+            [
+              "dawn"
+            ],
+            [
+              "did not sound"
+            ],
+            [
+              "disagree"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "conflicting-parade",
+    "family": "reports",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The parade started at noon in the square.",
+        "speaker": "PARTNER",
+        "by": "Nora"
+      },
+      {
+        "event_id": "s2",
+        "text": "The parade started at one in the square.",
+        "speaker": "PARTNER",
+        "by": "Ivo"
+      }
+    ],
+    "events": [
+      {
+        "id": "parade",
+        "predicate": "start",
+        "participants": {
+          "actor": "parade"
+        },
+        "label": "the parade started",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at noon",
+                "key": "at noon"
+              },
+              "where": {
+                "text": "in the square",
+                "key": "in the square"
+              }
+            }
+          },
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at one",
+                "key": "at one"
+              },
+              "where": {
+                "text": "in the square",
+                "key": "in the square"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the parade start?",
+        "role": "when",
+        "selector": {
+          "predicate": "start",
+          "participants": {
+            "actor": "parade"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1",
+            "s2"
+          ],
+          "need": [
+            [
+              "Nora"
+            ],
+            [
+              "Ivo"
+            ],
+            [
+              "at noon"
+            ],
+            [
+              "at one"
+            ],
+            [
+              "different times",
+              "disagree"
+            ]
+          ]
+        }
+      },
+      {
+        "text": "Where did the parade start?",
+        "role": "where",
+        "selector": {
+          "predicate": "start",
+          "participants": {
+            "actor": "parade"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1",
+            "s2"
+          ],
+          "exact": [
+            "in the square",
+            "the square"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "correction",
+    "family": "reports",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The reading took place on Tuesday in the auditorium.",
+        "speaker": "PARTNER",
+        "by": "Pia"
+      },
+      {
+        "event_id": "s2",
+        "text": "Correction, it was Wednesday.",
+        "speaker": "PARTNER",
+        "by": "Pia"
+      }
+    ],
+    "events": [
+      {
+        "id": "reading",
+        "predicate": "take place",
+        "participants": {
+          "actor": "reading"
+        },
+        "label": "the reading took place",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "on Tuesday",
+                "key": "on tuesday"
+              },
+              "where": {
+                "text": "in the auditorium",
+                "key": "in the auditorium"
+              }
+            }
+          },
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "Wednesday",
+                "key": "wednesday"
+              }
+            },
+            "revises": {
+              "report": "r1",
+              "fields": [
+                "when"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the reading take place?",
+        "role": "when",
+        "selector": {
+          "predicate": "take place",
+          "participants": {
+            "actor": "reading"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s2"
+          ],
+          "exact": [
+            "on Wednesday",
+            "Wednesday"
+          ]
+        }
+      },
+      {
+        "text": "Where did the reading take place?",
+        "role": "where",
+        "selector": {
+          "predicate": "take place",
+          "participants": {
+            "actor": "reading"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "in the auditorium",
+            "the auditorium"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "loading",
+    "family": "partial",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The carrier loaded the boxes in the east garage.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      },
+      {
+        "event_id": "s2",
+        "text": "The carrier sealed the truck at 9:30 a.m.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "load",
+        "predicate": "load",
+        "participants": {
+          "actor": "carrier",
+          "object": "boxes"
+        },
+        "label": "the carrier loaded the boxes",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "where": {
+                "text": "in the east garage",
+                "key": "in the east garage"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "seal",
+        "predicate": "seal",
+        "participants": {
+          "actor": "carrier",
+          "object": "truck"
+        },
+        "label": "the carrier sealed the truck",
+        "reports": [
+          {
+            "id": "r2",
+            "source": "s2",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at 9:30 a.m.",
+                "key": "at 9:30 a.m."
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the carrier load the boxes?",
+        "role": "when",
+        "selector": {
+          "predicate": "load",
+          "participants": {
+            "actor": "carrier",
+            "object": "boxes"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1"
+          ],
+          "need": [
+            [
+              "east garage"
+            ],
+            [
+              "time",
+              "when"
+            ]
+          ]
+        }
+      },
+      {
+        "text": "Where did the carrier seal the truck?",
+        "role": "where",
+        "selector": {
+          "predicate": "seal",
+          "participants": {
+            "actor": "carrier",
+            "object": "truck"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s2"
+          ],
+          "need": [
+            [
+              "9:30 a.m."
+            ],
+            [
+              "place",
+              "where"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "inspection",
+    "family": "partial",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The inspector signed off on the equipment at closing time.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "inspect",
+        "predicate": "sign off",
+        "participants": {
+          "actor": "inspector",
+          "object": "equipment"
+        },
+        "label": "the inspector signed off on the equipment",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at closing time",
+                "key": "at closing time"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "Where did the inspector sign off on the equipment?",
+        "role": "where",
+        "selector": {
+          "predicate": "sign off",
+          "participants": {
+            "actor": "inspector",
+            "object": "equipment"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "non_direct",
+          "sources": [
+            "s1"
+          ],
+          "need": [
+            [
+              "closing time"
+            ],
+            [
+              "place",
+              "where"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "briefing-duration",
+    "family": "inference",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The briefing ended at 11 a.m. and lasted exactly thirty minutes.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "end",
+        "predicate": "end",
+        "participants": {
+          "actor": "briefing"
+        },
+        "label": "the briefing ended",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "when": {
+                "text": "at 11 a.m.",
+                "key": "at 11 a.m."
+              },
+              "duration": {
+                "text": "thirty minutes",
+                "key": "thirty minutes"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "When did the briefing end?",
+        "role": "when",
+        "selector": {
+          "predicate": "end",
+          "participants": {
+            "actor": "briefing"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "at 11 a.m.",
+            "11 a.m."
+          ]
+        }
+      },
+      {
+        "text": "When did the briefing begin?",
+        "role": "when",
+        "selector": {
+          "predicate": "begin",
+          "participants": {
+            "actor": "briefing"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "direct",
+          "sources": [
+            "s1"
+          ],
+          "exact": [
+            "at 10:30 a.m.",
+            "10:30 a.m."
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "no-relevant-event",
+    "family": "missing",
+    "sources": [
+      {
+        "event_id": "s1",
+        "text": "The tailor stored the coat in the closet.",
+        "speaker": "PARTNER",
+        "by": "PARTNER"
+      }
+    ],
+    "events": [
+      {
+        "id": "store",
+        "predicate": "store",
+        "participants": {
+          "actor": "tailor",
+          "object": "coat"
+        },
+        "label": "the tailor stored the coat",
+        "reports": [
+          {
+            "id": "r1",
+            "source": "s1",
+            "stance": "occurred",
+            "fields": {
+              "where": {
+                "text": "in the closet",
+                "key": "in the closet"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "text": "Where did the translator submit the essay?",
+        "role": "where",
+        "selector": {
+          "predicate": "submit",
+          "participants": {
+            "actor": "translator",
+            "object": "essay"
+          }
+        },
+        "basis": "actual",
+        "want": {
+          "mode": "none",
+          "sources": []
+        }
+      }
+    ]
+  }
+]

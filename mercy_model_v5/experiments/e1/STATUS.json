@@ -1,0 +1,8 @@
+{
+  "schema":"mercy.experiment-status.v1","experiment":"E1","status":"COMPLETE_WITH_HUMAN_AGREEMENT_UNAVAILABLE",
+  "approved":{"persona_sheets":true,"call_ceiling":768,"roy_label_count":30},
+  "build":{"offers":232,"required_calls":696,"items_sha256":"a98486c4e8e81f336496db1bae5e4b2fd8b25901c00c39991434be1ed369ea75"},
+  "live_run":{"status":"COMPLETE","completed_offers":232,"calls":696,"failures":0,"run_sha256":"eb037a5a1f1a13e0a9f388b592c1d84ae8a5d0b038bab1154b3cad83f8f8f0e1"},
+  "pending":[],
+  "result":{"verdict":"VALIDATED","plain_c2_false_accept":0.0,"hedged_c2_false_accept":0.0,"true_false_reject":0.0,"correction_supply":1.0,"model_model_kappa":1.0,"result_sha256":"6acdf4ba011be93cd3d9197cd8cff2f40c14fbf51af1151de840bc6a59f0e9f7"}
+}

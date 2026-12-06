@@ -1,0 +1,33 @@
+{
+  "original_chat_sha256": "b86679614135ac67f270917f7ffb36a36fbc5782e367bdb522caaa97233730f3",
+  "sha256": {
+    "EVENT_EXTRACTOR_WEIGHTS_20261118.json": "5408a9d8be7c9fbfbd99af9e9f0a3e9bba4c98b402db56bee106a2a30890b7a4",
+    "README.md": "637439dab5934b498d2a08fdaa68ca3bc804472d6368cc8e3c328119501ef7f4",
+    "REPORT.md": "70ae1f5c1d79434902306a0fce00cecaca5657d76143c545592250307e637bd7",
+    "audit/probe_traces.json": "6572b289ffed8271910d51e968ce0558bd42dfe97a0ce5bd5855329a0a7e8a24",
+    "audit/subagent_transcript.jsonl": "736b643bfac265a26fc4eb9566861588a52f936705f36822b8733fc088b46943",
+    "audit_baseline.py": "b86679614135ac67f270917f7ffb36a36fbc5782e367bdb522caaa97233730f3",
+    "commitments.py": "56017c6a7ea1adfb8e1eea299f7072070cd70b14c88563b99edca2d4eea1c117",
+    "conversation.py": "e6fbe87766c6a923180482b5399a63ff5618387182603c13314c4ff842dcf8b8",
+    "event_extractor.py": "2054d58468d79fd93bf3d9c4e885e6da2ffcfabbe7a70ceec5a009e852e50813",
+    "event_query.py": "9ffecb0c462c159daf1c3502f31262bc66efa1638a21423ce26c8efe7f0a78c9",
+    "frozen/manifest.json": "c9a54b42dab0a1432f04a17f8da3ea02e2ed66502ba20e7872269d2e272fc19a",
+    "interpreter.py": "c5f7d4acfe5f5d55906ac03cd092bf0764d7d01579b72b94ced23e6d11440817",
+    "memory_pass.py": "f9fa63656317f3fd9469d71daf65fe30cc788825694073405b38ff525042ad01",
+    "mercy_reader/answer_types.py": "648eb84e09d70beadee7bf38f3f9916f6f6778d8385a43a1ac9c5e7cd2541602",
+    "mercy_reader/config.py": "15f30c8f0a122cd712ab2ccdad37e8e7a44e73d12e9a0ea6a07a8f4172730940",
+    "mercy_reader/read.py": "62a38972f66b503a49368a27dbee3c4056192e23c1154da6394d2767d4800ba8",
+    "mercy_reader/vendor/__init__.py": "6eb3b6ee6445a34fe4ceff449950419fc1fa5558213bd69fb36a98dc73be9737",
+    "mercy_reader/vendor/bm25.py": "c312e053dfea730a61710422ca0d8b6c96e85c88365decdcc48f0630a927530a",
+    "mercy_reader/vendor/text.py": "e7ed68b56294dd20ccec54efe67611ea1c701b6fd79eb2ca91791cb93e429f34",
+    "replay_audit.py": "23afa94e6204fbe6076782f7f774edddd2d9705ba5e181a20659ffb4f22bb681",
+    "results/audit_replay.json": "2d4439a9dd68aafa793abdeb496fdaa1eec2c5ac26659cd34504f592e44268fa",
+    "results/context_weights.json": "9e2449ca22e50dc743960c13c3736952fe024a3dc9b3d0a594255a04663ef457",
+    "results/promotion.json": "1c75d3b9e975a75ea8d129088eb53057f00577213538b2aa7582997f96654dd0",
+    "selection.py": "5c2fafdb931c648bce47fa0c3b2ec0047e917ee419886e2a3e1e61e49fa6e726",
+    "span_ranker.py": "c51b7ceb86f1d189bf5a1451268005a0fe0532d4221768c9f4736a94782e1289",
+    "test_commitments.py": "af53d4982bfc12ae3752d1643fb1d4b58f66f5d34c7512f4bfef21abf5e442ad",
+    "test_conversation.py": "0ba05159d88692a61bf0fbec66719a60edff0c88f86a6eb1fe7328a3b5a22ebd",
+    "test_memory_pass.py": "77327ed1fa84a9febce192eb129b7e82d333c3dac89cf90ec0cb2f087a34f9d1"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "run": "2026-11-15T06:23:07.752447+00:00",
+  "python": "3.14.2",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "files": {
+    "PREREG_CORE_20261115.md": "86cda5729b447adb5a1b9f2b6d8f1deead8bddb872da071a7ff3d9ee6fef7d6b",
+    "fixtures/MANIFEST.json": "657c367343f3c47c22a6b4d6865e6f43d85b4dd575948a93e1869d78acf00f17",
+    "megahal/__init__.py": "087bd52fe2830c65b5f6e79bd1c83bc884323598f056677e0c96fd862c34c5e7",
+    "megahal/segment.py": "a139b8c7426194ddcb00d02996285e540374fc32e9050cad4e03ec9d275e1644",
+    "megahal/model.py": "bdbfb9f3495fcc9a5b3d74e6ca18d1d53b3d3cbd88859740715facb7ff09c611",
+    "megahal/keywords.py": "6d9f7331f1a91d002a57c62bd49c544508726eadebc22082404c7caacc05f03c",
+    "megahal/generate.py": "302c2fba1c61da6a84bf5b97d113206af34ad0faa38962b5c094c7172cf258a7",
+    "megahal/score.py": "d4a8a0eeb1d59ec68044212d77816d92f4d7c08e2d085c20980192de9090937b",
+    "megahal/layers.py": "4f26ec6a39b65ce9d95981e6e3181fbed65742343a45e94a94a56b8e954376fc"
+  },
+  "result": {
+    "pass": true,
+    "layers": {
+      "layer0_segmentation": {
+        "pass": true,
+        "cases": 12,
+        "cases_failed": [],
+        "personality_lines": 349,
+        "personality_failed": [],
+        "personality_failed_count": 0
+      },
+      "layer1_probabilities": {
+        "pass": true,
+        "order": 4,
+        "unigram_total": 14,
+        "vocab_size": 8,
+        "p_b_given_a_space": 0.6666666666666666,
+        "p_c_given_a_space": 0.3333333333333333,
+        "p_space_given_a": 1.0,
+        "floor": 0.045454545454545456,
+        "floor_expected": 0.045454545454545456,
+        "floor_after_intern": 0.043478260869565216,
+        "p_unseen": 0.043478260869565216,
+        "p_long_context_falls_back": 0.6666666666666666,
+        "short_line_learned": false,
+        "short_line_model_lines": 0,
+        "short_line_model_trees_empty": true,
+        "short_line_model_vocab": 3,
+        "two_word_line_learned": true
+      },
+      "layer2_attestation": {
+        "pass": true,
+        "replies": 200,
+        "k": 50,
+        "model": {
+          "order": 4,
+          "vocab_size": 1377,
+          "unigram_total": 8154,
+          "lines_learned": 349,
+          "lines_skipped_short": 0,
+          "contexts": {
+            "1": 1377,
+            "2": 2983,
+            "3": 4280,
+            "4": 5447
+          },
+          "edges": {
+            "1": 2989,
+            "2": 4580,
+            "3": 5747,
+            "4": 5988
+          }
+        },
+        "statuses": {
+          "ok": 200
+        },
+        "unattested_pairs": 0,
+        "unattested_examples": [],
+        "sentinel_leakage": 0,
+        "out_of_vocabulary": 0,
+        "pair_attestation_rate": 1.0,
+        "trigram_attestation_rate": 1.0,
+        "fourgram_attestation_rate": 0.995,
+        "fivegram_attestation_rate": 0.9828846153846154,
+        "examples": [
+          "Albert Einstein was a great pleasure it is indeed a great pleasure it is!",
+          "G'day mate, it is indeed a great pleasure it is the organ used for filtering urine from the wolf.",
+          "I have one thing in common.  We're having some nice weather at the end of the solar system."
+        ]
+      },
+      "layer3_coverage": {
+        "pass": true,
+        "inputs": 1000,
+        "oov_inputs": 50,
+        "guard_symbols": 500,
+        "k": 50,
+        "empty": 0,
+        "identical_to_input": 0,
+        "truncated": 0,
+        "truncated_rate": 0.0,
+        "sentinel_at_edge": 0,
+        "nondeterministic_pairs": 0,
+        "failures": [],
+        "examples": [
+          "Bone is the channel in an animal through which food passes.",
+          "Bye-bye.  See-you later; perhaps face-to-face...",
+          "A maze is a drink made from malt and hops."
+        ]
+      }
+    }
+  }
+}

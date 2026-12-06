@@ -1,0 +1,43 @@
+held rows taken 1000, kept after empty filter 1000; dialogues among them 599; shuffled negative from the SAME dialogue: 1; menus where a negative equals the true reply text: 0
+cues with a repeated word: 445 of 1000
+=== train rows 10000: lines 20000, T total 10000.0, reply types 6557, test pairs 1000
+overlap    win 0.614  r@1 (tie = 1/k) 0.255  r@1 (strictly first) 0.255  menus with a tie at the top 27
+lam_un     win 0.675  r@1 (tie = 1/k) 0.164  r@1 (strictly first) 0.164  menus with a tie at the top 1
+lam_mk     win 0.632  r@1 (tie = 1/k) 0.136  r@1 (strictly first) 0.136  menus with a tie at the top 1  true replies with empty masked form 0
+kap_un     win 0.677  r@1 (tie = 1/k) 0.185  r@1 (strictly first) 0.185  menus with a tie at the top 1
+kap_mk     win 0.625  r@1 (tie = 1/k) 0.127  r@1 (strictly first) 0.127  menus with a tie at the top 1
+alpha as token list vs ref2-style dict: masked S of the true reply differs on 445 cues, max abs diff 0.1271
+  seeds [b words excluded] kappa=2   drawn-single 0.72  top-single 0.95  share of drawn seeds that are the partner's own words 0.00  cues with any seed 150
+  seeds [b words excluded] lam=0.02  drawn-single 0.38  top-single 0.06  share of drawn seeds that are the partner's own words 0.00  cues with any seed 150
+  seeds [b words allowed (as printed)] kappa=2   drawn-single 0.71  top-single 0.95  share of drawn seeds that are the partner's own words 0.01  cues with any seed 150
+  seeds [b words allowed (as printed)] lam=0.02  drawn-single 0.37  top-single 0.05  share of drawn seeds that are the partner's own words 0.01  cues with any seed 150
+  [45s]
+=== train rows 40000: lines 79998, T total 39999.0, reply types 12390, test pairs 1000
+overlap    win 0.614  r@1 (tie = 1/k) 0.254  r@1 (strictly first) 0.254  menus with a tie at the top 27
+lam_un     win 0.715  r@1 (tie = 1/k) 0.249  r@1 (strictly first) 0.249  menus with a tie at the top 0
+lam_mk     win 0.680  r@1 (tie = 1/k) 0.198  r@1 (strictly first) 0.198  menus with a tie at the top 0  true replies with empty masked form 0
+kap_un     win 0.733  r@1 (tie = 1/k) 0.267  r@1 (strictly first) 0.267  menus with a tie at the top 0
+kap_mk     win 0.676  r@1 (tie = 1/k) 0.194  r@1 (strictly first) 0.194  menus with a tie at the top 0
+alpha as token list vs ref2-style dict: masked S of the true reply differs on 445 cues, max abs diff 0.1332
+  seeds [b words excluded] kappa=2   drawn-single 0.65  top-single 0.93  share of drawn seeds that are the partner's own words 0.00  cues with any seed 150
+  seeds [b words excluded] lam=0.02  drawn-single 0.31  top-single 0.07  share of drawn seeds that are the partner's own words 0.00  cues with any seed 150
+  seeds [b words allowed (as printed)] kappa=2   drawn-single 0.65  top-single 0.93  share of drawn seeds that are the partner's own words 0.01  cues with any seed 150
+  seeds [b words allowed (as printed)] lam=0.02  drawn-single 0.31  top-single 0.05  share of drawn seeds that are the partner's own words 0.01  cues with any seed 150
+  [88s]
+--- paired bootstrap, resampled by dialogue
+10000: r@1 masked lam - overlap                                        diff -0.119  95% [-0.154, -0.084]
+10000: r@1 unmasked lam - overlap                                      diff -0.091  95% [-0.125, -0.057]
+10000: win masked lam - overlap                                        diff +0.019  95% [-0.022, +0.059]
+10000: win unmasked kappa2 - unmasked lam                              diff +0.002  95% [-0.028, +0.032]
+10000: r@1 unmasked kappa2 - unmasked lam                              diff +0.021  95% [-0.004, +0.046]
+10000: win masked kappa2 - masked lam                                  diff -0.008  95% [-0.039, +0.022]
+10000: r@1 masked kappa2 - masked lam                                  diff -0.009  95% [-0.032, +0.015]
+40000: r@1 masked lam - overlap                                        diff -0.056  95% [-0.093, -0.021]
+40000: r@1 unmasked lam - overlap                                      diff -0.005  95% [-0.038, +0.027]
+40000: win masked lam - overlap                                        diff +0.067  95% [+0.026, +0.108]
+40000: win unmasked kappa2 - unmasked lam                              diff +0.018  95% [-0.010, +0.047]
+40000: r@1 unmasked kappa2 - unmasked lam                              diff +0.018  95% [-0.010, +0.047]
+40000: win masked kappa2 - masked lam                                  diff -0.004  95% [-0.033, +0.024]
+40000: r@1 masked kappa2 - masked lam                                  diff -0.004  95% [-0.029, +0.022]
+win masked lam: 40000 - 10000                                          diff +0.048  95% [+0.018, +0.076]
+r@1 masked lam: 40000 - 10000                                          diff +0.062  95% [+0.038, +0.085]

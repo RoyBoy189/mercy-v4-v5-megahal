@@ -1,0 +1,143 @@
+{
+ "built": "2026-09-30T12:48:35Z",
+ "seed": 20260930,
+ "sources": {
+  "empatheticdialogues": {
+   "url": "https://dl.fbaipublicfiles.com/parlai/empatheticdialogues/empatheticdialogues.tar.gz",
+   "archive": "empatheticdialogues.tar.gz",
+   "archive_sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+   "archive_bytes": 28022709,
+   "files": {
+    "ed/empatheticdialogues/train.csv": "35053a4e1ef39f6766e7706c9a3c97b8fa090cfb28d32087a8316a606ab1a7dd",
+    "ed/empatheticdialogues/valid.csv": "d8a1f0b1281cf60a803b88d5c500f10112461a8fbc87be13dfb5eb5277e664b3",
+    "ed/empatheticdialogues/test.csv": "a014199d689a11bfd58c19a406ccf18c4fdffd1eb45c5eb31a3a1c880dc15958"
+   },
+   "direction": "speaker->listener only",
+   "paper": "Rashkin, Smith, Li & Boureau, ACL 2019",
+   "dialogues": 23149,
+   "utterances": 99646,
+   "pairs": 47583,
+   "generic_top5": [
+    [
+     "what happened?",
+     69
+    ],
+    [
+     "why is that?",
+     59
+    ],
+    [
+     "what did you do?",
+     27
+    ],
+    [
+     "why?",
+     24
+    ],
+    [
+     "thats cool",
+     23
+    ]
+   ]
+  },
+  "personachat": {
+   "url": "http://parl.ai/downloads/personachat/personachat.tgz",
+   "archive": "personachat.tgz",
+   "archive_sha256": "507cf8641d333240654798870ea584d854ab5261071c5e3521c20d8fa41d5622",
+   "archive_bytes": 223221886,
+   "files": {
+    "pc/personachat/train_none_original.txt": "8badd13f9c370b8b32fb895005e75d4bb567ab6dc9ac8abd03548a09f77682b9",
+    "pc/personachat/valid_none_original.txt": "8c6d7a20f0cc8e0ba114a4eec92d3cf89890bec027d6732449dc57ab66063dc9",
+    "pc/personachat/test_none_original.txt": "da40ab6d4f161c603710969e07a0a511be775def59e89df13547a1165ecad069"
+   },
+   "direction": "both",
+   "paper": "Zhang et al., ACL 2018 (ConvAI2 release via ParlAI)",
+   "dialogues": 10907,
+   "utterances": 162064,
+   "pairs": 151157,
+   "generic_top5": [
+    [
+     "what do you do for a living ?",
+     295
+    ],
+    [
+     "do you have any hobbies ?",
+     119
+    ],
+    [
+     "do you have any pets ?",
+     97
+    ],
+    [
+     "what do you do for work ?",
+     93
+    ],
+    [
+     "what city are you from ?",
+     92
+    ]
+   ]
+  }
+ },
+ "licences": {
+  "empatheticdialogues": {
+   "source": "https://raw.githubusercontent.com/facebookresearch/EmpatheticDialogues/master/LICENSE",
+   "pinned_file": "ED_LICENSE.txt",
+   "sha256": "82656a050544ab820c9aa7b61433f5181f8e80cacd042377140962a3e3eb5721",
+   "note": "the archive itself carries no licence file; text pinned from the official repository",
+   "first_line": "Attribution-NonCommercial 4.0 International"
+  },
+  "personachat": {
+   "source": "https://raw.githubusercontent.com/facebookresearch/ParlAI/main/parlai/tasks/task_list.py",
+   "pinned_file": "parlai_task_list.py",
+   "sha256": "9f3b952ad801111be69451b0111816dcbefa3828f47041e5ae18b0275a859963",
+   "note": "the archive itself carries no licence file; the ParlAI task registry entry is pinned (its 'license' field, if present, is quoted in the manifest)",
+   "registry_entry_excerpt": "\"id\": \"Persona-Chat\", \"display_name\": \"Persona-Chat\", \"task\": \"personachat\", \"tags\": [\"ChitChat\"], \"description\": ( \"A chit-chat dataset where paired Turkers are given assigned \" \"personas and chat to try to get to know each other.\" ), \"links\": {\"arXiv\": \"https://arxiv.org/abs/1801.07243\"}, },",
+   "license_field": null,
+   "ed_registry_statement": "\"id\": \"EmpatheticDialogues\", \"display_name\": \"Empathetic Dialogues\", \"task\": \"empathetic_dialogues\", \"tags\": [\"ChitChat\", \"Dodeca\"], \"description\": ( \"A dataset of 25k conversations grounded in emotional situations \" \"to facilitate training and evaluating dialogue systems. \" \"Dataset has been released under the CC BY-NC license.\" ), \"links\": {\"arXiv\": \"https://arxiv.org/abs/1811.00207\"}, \"notes\": ",
+   "pinned_task_licence_file": "raw/PC_LICENSE.txt",
+   "pinned_task_licence_source": "https://raw.githubusercontent.com/facebookresearch/ParlAI/a29567f7ce76992fd1f03c51ba9e3b155a37ea51/parlai/tasks/personachat/LICENSE_DOCUMENTATION",
+   "pinned_commit": "a29567f7ce76992fd1f03c51ba9e3b155a37ea51",
+   "pinned_task_licence_sha256": "fd457083300523c6d8a8910c7a1e07eb86424e5d614a21950bd0d4941a0336c1",
+   "pinned_task_licence_first_line": "Attribution 4.0 International",
+   "pinned_at": "2026-09-30T13:00:32Z",
+   "resolution": "CC BY 4.0 at the task level (ParlAI task LICENSE_DOCUMENTATION), pinned per room #199; the software repo's MIT licence is NOT the dataset licence",
+   "modified": "persona statements and retrieval candidates removed; dialogue converted to JSONL adjacency rows"
+  }
+ },
+ "leak_scan": {
+  "your persona:": 0,
+  "partner's persona:": 0,
+  "_comma_": 0,
+  "selfeval": 0,
+  "\\bhit:\\d+_conv:": 0,
+  "\\|": 8,
+  "fields_present": [
+   "context",
+   "corpus",
+   "dialogue_id",
+   "direction",
+   "response",
+   "turn_idx"
+  ]
+ },
+ "folds": 5,
+ "pool": {
+  "path": "pool.jsonl",
+  "rows": 198740,
+  "sha256": "877cca2a66d9c64790b36676feb376abd36e21260d25cbb7ce997ac88af45945",
+  "folds_sha256": "b2ecc8e0f519c16ecae4766680b3a850ce83344485e7cd1caf9594e69bf3153b",
+  "fold_sizes": {
+   "0": 6797,
+   "1": 6797,
+   "2": 6797,
+   "3": 6797,
+   "4": 6797
+  }
+ },
+ "assertions": {
+  "no_run_loader_imported": true,
+  "no_run_file_opened": true,
+  "note": "built from the archives alone; partner content absent by construction"
+ }
+}

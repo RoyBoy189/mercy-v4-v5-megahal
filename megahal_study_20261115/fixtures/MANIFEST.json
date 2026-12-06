@@ -1,0 +1,16 @@
+{
+  "keywords": {
+    "file": "keywords.json",
+    "sha256": "71eb0c19b3e85d78b36211c4fe868905de1d5fd34fef45af996b47d1530e708e",
+    "antonym_pairs": 39,
+    "swap_entries": 53,
+    "auxiliary": 28,
+    "banned": 384
+  },
+  "personality": {
+    "file": "personality_default.txt",
+    "sha256": "0eba71383012cab3031349cefda2c01b833ec6037eed954a5b3ff4f0a25d5c53",
+    "lines": 349,
+    "chars": 19737
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "bytes": 7712,
+      "file": "parta/vendor/mercy_v5_min/events.py",
+      "note": "append-only event log; line 14 is `from .contracts import Actor, JsonValue`, so both files sit in one sub-package",
+      "role": "vendored, verbatim",
+      "sha256": "bff13d9bc5d07c141ecae921ac8749794d092ceecb1ea3b29133849ab1aa76fb",
+      "source": "mercy_model_v5/src/mercy_v5/events.py"
+    },
+    {
+      "bytes": 4274,
+      "file": "parta/vendor/mercy_v5_min/contracts.py",
+      "note": "imported by events.py; standard library only",
+      "role": "vendored, verbatim",
+      "sha256": "30498d28bf15d3e4fb38df15b2e23fdaee5a3247867d9babd7538651fbb0ab18",
+      "source": "mercy_model_v5/src/mercy_v5/contracts.py"
+    },
+    {
+      "bytes": 5270,
+      "file": "parta/vendor/identity_prior/letter_prior.py",
+      "note": "letter model; line 24 is `from alphabet import ...` (a top-level name), so the loader must place `alphabet` in sys.modules only while this file loads",
+      "role": "vendored, verbatim",
+      "sha256": "03822730609b9694466cc02aff889ea32a52231878d52cbf47dcc38020bba528",
+      "source": "mercy_model_v5/experiments/identity_prior_20261101/letter_prior.py"
+    },
+    {
+      "bytes": 1044,
+      "file": "parta/vendor/identity_prior/alphabet.py",
+      "note": "normalize() and the 28-symbol alphabet",
+      "role": "vendored, verbatim",
+      "sha256": "2288a63256375a5b8ccf1a6def135db10ef87ffa7264bf1656ccda4ce499e27c",
+      "source": "mercy_model_v5/experiments/identity_prior_20261101/alphabet.py"
+    },
+    {
+      "bytes": 833,
+      "file": "parta/vendor/megahal_port/segment.py",
+      "note": "segment(): the only thing taken from the port",
+      "role": "vendored, verbatim",
+      "sha256": "a139b8c7426194ddcb00d02996285e540374fc32e9050cad4e03ec9d275e1644",
+      "source": "megahal_study_20261115/megahal/segment.py"
+    }
+  ],
+  "format": "parta-vendor-manifest-v1",
+  "notes": [
+    "Each file is a byte-for-byte copy. Vendored files are never edited.",
+    "The loader must check each sha256 before loading and raise on a mismatch (BUILD_SPEC S20.3).",
+    "No __init__.py and no load.py is written by vendor_copy.py; they are stage-2 package code."
+  ],
+  "source_root": "the repository root: the parent folder of megahal_parta_core_20261119",
+  "step": "0c",
+  "written_by": "scripts/vendor_copy.py"
+}

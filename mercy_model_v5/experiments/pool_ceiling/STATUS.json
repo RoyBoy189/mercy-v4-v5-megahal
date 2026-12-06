@@ -1,0 +1,18 @@
+{
+  "status": "SCORED_AUXILIARY_ONLY",
+  "packet_sha256": "7a7b999f7b8f334f6802c5372dcfd34d6103f729c6389930d985fbaee4a0e665",
+  "key_sha256": "383456a3ee117ccbacb11a1c2c9b01d3edc17f62c5c47b9dbf9400cd68edc1d5",
+  "partner_calls": 0,
+  "reader_calls": 20,
+  "reader_call_cap_approved_by_roy": 600,
+  "metered_calls": 0,
+  "labels": {
+    "sonnet": "out/readers/labels_sonnet.sealed.json",
+    "opus": "out/readers/labels_opus.sealed.json"
+  },
+  "result": "out/packet-v1/result.json",
+  "result_md": "RESULT_POOL_CEILING.md",
+  "run_by": "6c",
+  "blind_view_sha256": "bc4754d80fa3cae338ec6da33458686b9c831e4a60e7da44eb3aab9ca900cec6",
+  "note": "packet item ids leaked control status; readers saw a blind view with opaque ids (see RESULT_POOL_CEILING.md disclosures)"
+}

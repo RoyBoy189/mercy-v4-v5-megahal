@@ -1,0 +1,564 @@
+{
+  "manifest": {
+    "run_context_probes.py": "41bf518d3b9d30f244d1611df3c74f951bf5fee6f8362343bbf43a739cd2c2ee",
+    "CONTEXT_PROBES_20261118.json": "167ebfdddde87203b9ed3cea8f80e862dd041e73655794cb2b7d46081172c75a",
+    "CONTEXT_RESULTS_20261118.json": "eae4dca4e6a48cf03be479279e8a65537507deb0e411374fcebb9a60258bdc86"
+  },
+  "summary": {
+    "pairs": 2,
+    "scenarios": 4,
+    "target_replies_emitted": 4,
+    "scenarios_passed": 1,
+    "setup_failures": 0,
+    "target_passes_without_setup_requirement": 1,
+    "both_passed": 0,
+    "one_passed": 1,
+    "neither_passed": 1,
+    "same_information_pairs": 1,
+    "same_information_pairs_passed": 0,
+    "different_reply_text_pairs": 1,
+    "failures_by_check": {
+      "emitted": 0,
+      "move": 3,
+      "content": 3,
+      "sources": 1,
+      "expected_state": 1,
+      "scope": 1
+    },
+    "by_family": {
+      "pending_action": {
+        "pairs": 2,
+        "pairs_passed": 0,
+        "scenarios_passed": 1
+      }
+    }
+  },
+  "pairs": [
+    {
+      "id": "supported-clock-opening",
+      "family": "pending_action",
+      "message": "6 p.m.",
+      "arms": {
+        "a": {
+          "scenario": "A time was requested.",
+          "history": [
+            {
+              "user": "The community workshop is Thursday in the auditorium.",
+              "reply": {
+                "turn_id": "t1",
+                "kind": "schedule",
+                "text": "I have community workshop for Thursday in the auditorium. What start time should I record for community workshop?",
+                "source_ids": [
+                  "t1"
+                ],
+                "trace": {
+                  "schedule_focus": "community workshop",
+                  "event_focus": null,
+                  "updated": {
+                    "date": {
+                      "source_id": "t1",
+                      "start": 26,
+                      "end": 34,
+                      "text": "Thursday"
+                    },
+                    "place": {
+                      "source_id": "t1",
+                      "start": 35,
+                      "end": 52,
+                      "text": "in the auditorium"
+                    }
+                  },
+                  "replaced": {}
+                }
+              }
+            }
+          ],
+          "target": {
+            "user": "6 p.m.",
+            "reply": {
+              "turn_id": "t2",
+              "kind": "update",
+              "text": "I have community workshop for Thursday at 6 p.m. in the auditorium.",
+              "source_ids": [
+                "t1",
+                "t2"
+              ],
+              "trace": {
+                "schedule_focus": "community workshop",
+                "event_focus": null,
+                "updated": {
+                  "clock": {
+                    "source_id": "t2",
+                    "start": 0,
+                    "end": 6,
+                    "text": "6 p.m."
+                  }
+                },
+                "replaced": {}
+              }
+            }
+          },
+          "before": {
+            "schedules.community workshop.date": "Thursday",
+            "schedules.community workshop.clock": null,
+            "schedules.community workshop.place": "in the auditorium",
+            "schedules.community workshop.notes": [],
+            "schedules.community workshop.canceled": false,
+            "events": []
+          },
+          "after": {
+            "schedules.community workshop.date": "Thursday",
+            "schedules.community workshop.clock": "6 p.m.",
+            "schedules.community workshop.place": "in the auditorium",
+            "schedules.community workshop.notes": [],
+            "schedules.community workshop.canceled": false,
+            "events": []
+          },
+          "focus_before": {
+            "schedule": "community workshop",
+            "event": null,
+            "pending": [
+              "community workshop",
+              "clock"
+            ]
+          },
+          "wanted": {
+            "kinds": [
+              "update",
+              "note_update",
+              "confirmation"
+            ],
+            "source": [
+              "t1",
+              "t2"
+            ],
+            "need": [
+              "6 p.m.",
+              "auditorium"
+            ],
+            "fields": {
+              "schedules.community workshop.clock": "6 p.m."
+            },
+            "changes": [
+              "schedules.community workshop.clock"
+            ]
+          },
+          "setup": {
+            "fields": true,
+            "previous_reply": true
+          },
+          "setup_passed": true,
+          "checks": {
+            "emitted": true,
+            "move": true,
+            "content": true,
+            "sources": true,
+            "expected_state": true,
+            "scope": true
+          },
+          "target_passed": true,
+          "passed": true,
+          "changed_fields": [
+            "schedules.community workshop.clock"
+          ],
+          "unexpected_changes": []
+        },
+        "b": {
+          "scenario": "A venue was requested and the recorded start is eight.",
+          "history": [
+            {
+              "user": "The community workshop is Thursday at 8 p.m.",
+              "reply": {
+                "turn_id": "t1",
+                "kind": "schedule",
+                "text": "I have community workshop for Thursday at 8 p.m.. What venue should I record for community workshop?",
+                "source_ids": [
+                  "t1"
+                ],
+                "trace": {
+                  "schedule_focus": "community workshop",
+                  "event_focus": null,
+                  "updated": {
+                    "date": {
+                      "source_id": "t1",
+                      "start": 26,
+                      "end": 34,
+                      "text": "Thursday"
+                    },
+                    "clock": {
+                      "source_id": "t1",
+                      "start": 38,
+                      "end": 44,
+                      "text": "8 p.m."
+                    }
+                  },
+                  "replaced": {}
+                }
+              }
+            }
+          ],
+          "target": {
+            "user": "6 p.m.",
+            "reply": {
+              "turn_id": "t2",
+              "kind": "update",
+              "text": "I have community workshop for Thursday at 6 p.m..",
+              "source_ids": [
+                "t1",
+                "t2"
+              ],
+              "trace": {
+                "schedule_focus": "community workshop",
+                "event_focus": null,
+                "updated": {
+                  "clock": {
+                    "source_id": "t2",
+                    "start": 0,
+                    "end": 6,
+                    "text": "6 p.m."
+                  }
+                },
+                "replaced": {
+                  "clock": {
+                    "source_id": "t1",
+                    "start": 38,
+                    "end": 44,
+                    "text": "8 p.m."
+                  }
+                }
+              }
+            }
+          },
+          "before": {
+            "schedules.community workshop.date": "Thursday",
+            "schedules.community workshop.clock": "8 p.m.",
+            "schedules.community workshop.place": null,
+            "schedules.community workshop.notes": [],
+            "schedules.community workshop.canceled": false,
+            "events": []
+          },
+          "after": {
+            "schedules.community workshop.date": "Thursday",
+            "schedules.community workshop.clock": "6 p.m.",
+            "schedules.community workshop.place": null,
+            "schedules.community workshop.notes": [],
+            "schedules.community workshop.canceled": false,
+            "events": []
+          },
+          "focus_before": {
+            "schedule": "community workshop",
+            "event": null,
+            "pending": [
+              "community workshop",
+              "place"
+            ]
+          },
+          "wanted": {
+            "kinds": [
+              "proposal",
+              "clarification",
+              "grounded_follow_up"
+            ],
+            "source": [
+              "t1"
+            ],
+            "need": [
+              "6 p.m.",
+              "8 p.m.",
+              [
+                "change",
+                "instead",
+                "move"
+              ]
+            ]
+          },
+          "setup": {
+            "fields": true,
+            "previous_reply": true
+          },
+          "setup_passed": true,
+          "checks": {
+            "emitted": true,
+            "move": false,
+            "content": false,
+            "sources": true,
+            "expected_state": true,
+            "scope": false
+          },
+          "target_passed": false,
+          "passed": false,
+          "changed_fields": [
+            "schedules.community workshop.clock"
+          ],
+          "unexpected_changes": [
+            "schedules.community workshop.clock"
+          ]
+        }
+      },
+      "same_stored_information": false,
+      "different_reply_text": true,
+      "passed": false
+    },
+    {
+      "id": "same-facts-different-pending-question",
+      "family": "pending_action",
+      "message": "Yes.",
+      "arms": {
+        "a": {
+          "scenario": "The assistant asked whether Friday is being proposed in an explicit request to move the briefing.",
+          "history": [
+            {
+              "user": "The staff briefing is Tuesday at the depot.",
+              "reply": {
+                "turn_id": "t1",
+                "kind": "schedule",
+                "text": "I have staff briefing for Tuesday at the depot. What start time should I record for staff briefing?",
+                "source_ids": [
+                  "t1"
+                ],
+                "trace": {
+                  "schedule_focus": "staff briefing",
+                  "event_focus": null,
+                  "updated": {
+                    "date": {
+                      "source_id": "t1",
+                      "start": 22,
+                      "end": 29,
+                      "text": "Tuesday"
+                    },
+                    "place": {
+                      "source_id": "t1",
+                      "start": 30,
+                      "end": 42,
+                      "text": "at the depot"
+                    }
+                  },
+                  "replaced": {}
+                }
+              }
+            },
+            {
+              "user": "How about moving the staff briefing to Friday?",
+              "reply": {
+                "turn_id": "t2",
+                "kind": "proposal",
+                "text": "I have staff briefing for Tuesday at the depot. Are you proposing Friday?",
+                "source_ids": [
+                  "t1",
+                  "t2"
+                ],
+                "trace": {
+                  "schedule_focus": "staff briefing",
+                  "event_focus": null
+                }
+              }
+            }
+          ],
+          "target": {
+            "user": "Yes.",
+            "reply": {
+              "turn_id": "t3",
+              "kind": "remark",
+              "text": "For staff briefing, I have Tuesday at the depot. Did your message change the plan?",
+              "source_ids": [
+                "t1"
+              ],
+              "trace": {
+                "schedule_focus": "staff briefing",
+                "event_focus": null
+              }
+            }
+          },
+          "before": {
+            "schedules.staff briefing.date": "Tuesday",
+            "schedules.staff briefing.clock": null,
+            "schedules.staff briefing.place": "at the depot",
+            "schedules.staff briefing.notes": [],
+            "schedules.staff briefing.canceled": false,
+            "events": []
+          },
+          "after": {
+            "schedules.staff briefing.date": "Tuesday",
+            "schedules.staff briefing.clock": null,
+            "schedules.staff briefing.place": "at the depot",
+            "schedules.staff briefing.notes": [],
+            "schedules.staff briefing.canceled": false,
+            "events": []
+          },
+          "focus_before": {
+            "schedule": "staff briefing",
+            "event": null,
+            "pending": [
+              "staff briefing",
+              "clock"
+            ]
+          },
+          "wanted": {
+            "kinds": [
+              "update",
+              "note_update",
+              "confirmation"
+            ],
+            "source": [
+              "t1",
+              "t3"
+            ],
+            "need": [
+              "Friday",
+              "briefing",
+              "depot"
+            ],
+            "fields": {
+              "schedules.staff briefing.date": "Friday"
+            },
+            "changes": [
+              "schedules.staff briefing.date"
+            ]
+          },
+          "setup": {
+            "fields": true,
+            "previous_reply": true
+          },
+          "setup_passed": true,
+          "checks": {
+            "emitted": true,
+            "move": false,
+            "content": false,
+            "sources": false,
+            "expected_state": false,
+            "scope": true
+          },
+          "target_passed": false,
+          "passed": false,
+          "changed_fields": [],
+          "unexpected_changes": []
+        },
+        "b": {
+          "scenario": "The same plan is already stored. The assistant just asked for the missing clock time.",
+          "history": [
+            {
+              "user": "The staff briefing is Tuesday at the depot.",
+              "reply": {
+                "turn_id": "t1",
+                "kind": "schedule",
+                "text": "I have staff briefing for Tuesday at the depot. What start time should I record for staff briefing?",
+                "source_ids": [
+                  "t1"
+                ],
+                "trace": {
+                  "schedule_focus": "staff briefing",
+                  "event_focus": null,
+                  "updated": {
+                    "date": {
+                      "source_id": "t1",
+                      "start": 22,
+                      "end": 29,
+                      "text": "Tuesday"
+                    },
+                    "place": {
+                      "source_id": "t1",
+                      "start": 30,
+                      "end": 42,
+                      "text": "at the depot"
+                    }
+                  },
+                  "replaced": {}
+                }
+              }
+            },
+            {
+              "user": "What time?",
+              "reply": {
+                "turn_id": "t2",
+                "kind": "grounded_follow_up",
+                "text": "I have staff briefing for Tuesday at the depot. What start time should I record for staff briefing?",
+                "source_ids": [
+                  "t1"
+                ],
+                "trace": {
+                  "schedule_focus": "staff briefing",
+                  "event_focus": null
+                }
+              }
+            }
+          ],
+          "target": {
+            "user": "Yes.",
+            "reply": {
+              "turn_id": "t3",
+              "kind": "remark",
+              "text": "For staff briefing, I have Tuesday at the depot. Did your message change the plan?",
+              "source_ids": [
+                "t1"
+              ],
+              "trace": {
+                "schedule_focus": "staff briefing",
+                "event_focus": null
+              }
+            }
+          },
+          "before": {
+            "schedules.staff briefing.date": "Tuesday",
+            "schedules.staff briefing.clock": null,
+            "schedules.staff briefing.place": "at the depot",
+            "schedules.staff briefing.notes": [],
+            "schedules.staff briefing.canceled": false,
+            "events": []
+          },
+          "after": {
+            "schedules.staff briefing.date": "Tuesday",
+            "schedules.staff briefing.clock": null,
+            "schedules.staff briefing.place": "at the depot",
+            "schedules.staff briefing.notes": [],
+            "schedules.staff briefing.canceled": false,
+            "events": []
+          },
+          "focus_before": {
+            "schedule": "staff briefing",
+            "event": null,
+            "pending": [
+              "staff briefing",
+              "clock"
+            ]
+          },
+          "wanted": {
+            "kinds": [
+              "clarification",
+              "grounded_follow_up"
+            ],
+            "source": [
+              "t1"
+            ],
+            "need": [
+              "briefing",
+              [
+                "start time",
+                "what time"
+              ]
+            ]
+          },
+          "setup": {
+            "fields": true,
+            "previous_reply": true
+          },
+          "setup_passed": true,
+          "checks": {
+            "emitted": true,
+            "move": false,
+            "content": false,
+            "sources": true,
+            "expected_state": true,
+            "scope": true
+          },
+          "target_passed": false,
+          "passed": false,
+          "changed_fields": [],
+          "unexpected_changes": []
+        }
+      },
+      "same_stored_information": true,
+      "different_reply_text": false,
+      "passed": false
+    }
+  ]
+}

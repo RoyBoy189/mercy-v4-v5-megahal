@@ -1,0 +1,22 @@
+{
+  "files": {
+    "span_ranker.py": "c51b7ceb86f1d189bf5a1451268005a0fe0532d4221768c9f4736a94782e1289",
+    "run_span_experiment.py": "66278fc1ade2077e473198d6cd9b13ee6112c77a9a8c48dfaad2fbd556892d00",
+    "DIALOGUE_SPAN_FIXTURES_20261118.json": "5b3aeb552a1969b4e8ed925dfbca12cae7ad99f560466d6e25a715c5de4109a8",
+    "SPAN_RANKER_PROTOCOL_20261118.md": "44902f33ba5be1ea564c1af29edb82e4501b47266eb6ec92424968acec069677"
+  },
+  "qasrl_original_gzip_sha256": {
+    "train": "836676f1dd6722fd299baa13a19654ab0d6ee9c49f15fedb8c2047d9ac935470",
+    "dev": "c186acf2bfd4a211ed1ff31bbae4fbe39c53f9a4d5c802c942e716c53baed1bb",
+    "test": "08be07a8d2b269a64f1076abc979b34aeb6f41ecfb4a134a1cabda1ffeb6c4b9"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "spacy": "3.8.18",
+    "en-core-web-sm": "3.8.0",
+    "numpy": "2.3.2",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3"
+  },
+  "source": "https://qasrl.org/data/qasrl-v2.tar"
+}

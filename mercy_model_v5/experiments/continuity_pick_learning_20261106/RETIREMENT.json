@@ -1,0 +1,37 @@
+{
+  "status": "RETIRED_NO_COLLECTION",
+  "authorization": "Roy requested removal of mechanisms that make Mercy repeat itself after the November 6 pilot.",
+  "original_manifest_sha256": "8c15e1d5a89237c1b10326474ae3d006617f74bd02a0d562ea5391dffdd8e30a",
+  "replaced_files": [
+    "run.py",
+    "provider.py",
+    "pilot.py"
+  ],
+  "replacement_sha256": {
+    "run.py": "2b3f0b37474b5c38369d3fe55f7f1c144c43f655294b71faca13f7a3d709b1e5",
+    "provider.py": "af18512cf017510c6497778967fdd36d2e4a549fc5cf87401a437b64f715507e",
+    "pilot.py": "a0136cee2aaa94d1672d6f2d6b8b6d40eb8246ed12bd433ecb19f9be14d38832",
+    "retired.py": "dc8cf15e8384f21de48e62e3edea0859fbb41584ced8b5fae546f9ea9ccdc464"
+  },
+  "original_sources": {
+    "run.py": {
+      "path": "frozen_source/run.py",
+      "sha256": "5f2fdd692bd31ec9f86c97333fc766d31bc348e0e1ddf3f57a5be0e82e1c0556"
+    },
+    "provider.py": {
+      "path": "frozen_source/provider.py",
+      "sha256": "f393da22ead75484d6f176df1e80758bb5bbdc63dbafd45f6267eabf2832a04c"
+    },
+    "pilot.py": {
+      "path": "frozen_source/pilot.py",
+      "sha256": "e4cf2f138a198c398e5ab6941ae96b989a90df597f265b33a9b33d20613a7698"
+    }
+  },
+  "allowed_operations": [
+    "check",
+    "report",
+    "verify"
+  ],
+  "unchanged_raw_records": 679,
+  "unchanged_generation_attempts": 104
+}

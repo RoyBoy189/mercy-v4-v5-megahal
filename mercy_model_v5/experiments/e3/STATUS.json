@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETE",
+  "verdict": "PASS",
+  "operator_fixture": "SEALED_BY_ROY",
+  "operator_fixture_sha256": "29a8949254cccfddde280bf3da76e399e33b252a0f741c1d4ff667a56e08464f",
+  "w0_status": "PASS",
+  "memory_manifest_verified": true,
+  "live_or_metered_calls": 0,
+  "receipt": "out/receipt.json",
+  "receipt_sha256": "6b5808ba21207448605283c0ba34b92cb4c69cfe8410b080eea5d29cc6d9ef35"
+}
+

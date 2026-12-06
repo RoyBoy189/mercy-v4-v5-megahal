@@ -1,0 +1,26 @@
+{
+  "sha256": {
+    "conversation.py": "406c0ddfcbf4a13938d896706f99135fdc33e7ea129161fc994412732594274b",
+    "test_conversation.py": "0ba05159d88692a61bf0fbec66719a60edff0c88f86a6eb1fe7328a3b5a22ebd",
+    "verify_transcript.py": "abf6153b9852deaec7dd07fb00f8052b068890948e5c13cc0cee8a1bb3fff59e",
+    "event_extractor.py": "2054d58468d79fd93bf3d9c4e885e6da2ffcfabbe7a70ceec5a009e852e50813",
+    "event_query.py": "9ffecb0c462c159daf1c3502f31262bc66efa1638a21423ce26c8efe7f0a78c9",
+    "span_ranker.py": "c51b7ceb86f1d189bf5a1451268005a0fe0532d4221768c9f4736a94782e1289",
+    "EVENT_EXTRACTOR_WEIGHTS_20261118.json": "5408a9d8be7c9fbfbd99af9e9f0a3e9bba4c98b402db56bee106a2a30890b7a4",
+    "CHAT_README_20261118.md": "482de3e84a207b75c4e7d7a219b78536081ea04a4430bf4fa1c0737e5b2f5c5a",
+    "CHAT_TRIAL_REPORT_20261118.md": "05150475d9448f1eb849851cbce9e57cc234b8aeb95fa02421dac8d57304dcd2",
+    "SUBAGENT_CHAT_TRANSCRIPT_20261118.json": "7f06b597b6025ef8bfe983c19061c9883bc5d15e3a095939eaf02ca1a9fd4510",
+    "SUBAGENT_CHAT_FOLLOWUP_20261118.json": "6e51d8b912846c2936c83855dfb86517332640a14c518ddc614c05a4d1a16854",
+    "trial/conversation.py": "e07b5d31b05ab00c49b0dcec4b8f18533460d4cf1355d77190be6ae347a37728",
+    "trial/followup_conversation.py": "e0bcc1a479c786fa1a9b23c66e88828ecec462e26f45ac97e023d61ab651ee57",
+    "mercy_reader/answer_types.py": "648eb84e09d70beadee7bf38f3f9916f6f6778d8385a43a1ac9c5e7cd2541602",
+    "mercy_reader/config.py": "15f30c8f0a122cd712ab2ccdad37e8e7a44e73d12e9a0ea6a07a8f4172730940",
+    "mercy_reader/read.py": "62a38972f66b503a49368a27dbee3c4056192e23c1154da6394d2767d4800ba8",
+    "mercy_reader/vendor/__init__.py": "6eb3b6ee6445a34fe4ceff449950419fc1fa5558213bd69fb36a98dc73be9737",
+    "mercy_reader/vendor/bm25.py": "c312e053dfea730a61710422ca0d8b6c96e85c88365decdcc48f0630a927530a",
+    "mercy_reader/vendor/text.py": "e7ed68b56294dd20ccec54efe67611ea1c701b6fd79eb2ca91791cb93e429f34"
+  },
+  "initial_cli": "trial/conversation.py",
+  "followup_cli": "trial/followup_conversation.py",
+  "active_cli": "conversation.py"
+}

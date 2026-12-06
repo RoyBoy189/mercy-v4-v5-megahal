@@ -1,0 +1,21 @@
+{
+  "verdict": "KILLED_DEVELOPMENT",
+  "confirmation_folds_opened": [],
+  "production_role": "diagnostic_only",
+  "development": {
+    "n": 200,
+    "selected_arm_for_receipt": "raw:last_sentence:a1.5",
+    "mrr": 0.14553621964980323,
+    "chance_mrr": 0.17358850975060616,
+    "top1": 0.025,
+    "top5": 0.21,
+    "length_matched_null_mrr": 0.17652199556858433,
+    "generic_gate": false
+  },
+  "result_sha256": "e44338c69da4f54d091900d0285195a6a1fb98804d4a37571cc5304009e8ba00",
+  "tool_sha256": "5e8765519f5c499c461144103cc3e7f23cadc648ba4fbe9146e55f4ce7313138",
+  "model_sha256": "2b8812214c0eb7549017db676439c7c81c1c96ced9af1da1dddcda737fc5a339",
+  "partner_calls": 0,
+  "reader_calls": 0
+}
+

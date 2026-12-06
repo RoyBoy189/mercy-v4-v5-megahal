@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETE",
+  "verdict": "PASS",
+  "mechanical_preflight": "HELD",
+  "official_after_e1": true,
+  "receipt": "out/receipt.official.json",
+  "receipt_sha256": "3a3d06a80b2d56f8444e66cf124c84046449065fbe2fa424b7e1dbbb4fd50fb8",
+  "live_or_metered_calls": 0
+}
+

@@ -1,0 +1,68 @@
+{
+  "step": "0a",
+  "files": [
+    {
+      "file": "design/raw/explore_we8iyxp1p.output.json",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/tasks/we8iyxp1p.output",
+      "sha256": "a17f494740ffa497dec69695fc49179278c5fd07df24023786275214fc787cdf",
+      "bytes": 78932,
+      "role": "design record"
+    },
+    {
+      "file": "design/raw/design_whb7lkabb.output.json",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/tasks/whb7lkabb.output",
+      "sha256": "abdb545df530a693191bd55dcb75f16d26105ce6fa917364fb6995c80a74dab7",
+      "bytes": 82841,
+      "role": "design record"
+    },
+    {
+      "file": "design/APPROVED_PLAN_20261119.md",
+      "source": "C:/Users/roypo/.claude/plans/abundant-rolling-wind.md",
+      "sha256": "d0bdcf4a84b37de0a27cf44468d21bcee83185f4c915f5c20e208662d9389fb7",
+      "bytes": 18534,
+      "role": "design record"
+    },
+    {
+      "file": "design/EXPLORE_1_REUSABLE_INTERFACES.md",
+      "source": "design/raw/explore_we8iyxp1p.output.json#interfaces",
+      "sha256": "c3ba6bbe3f1aa82933c7e22de6ada7b55dac53c4ed38ebc38fb235c77064491d",
+      "bytes": 23569,
+      "role": "extracted text"
+    },
+    {
+      "file": "design/EXPLORE_2_REFERENCE_SCRIPTS.md",
+      "source": "design/raw/explore_we8iyxp1p.output.json#references",
+      "sha256": "8d7a8085c6d76c29c23a08d9023fdd63e27c1dac6f350c6e22081a305d234de7",
+      "bytes": 20596,
+      "role": "extracted text"
+    },
+    {
+      "file": "design/EXPLORE_3_SPEC_ISSUES_AND_PREREG_CONVENTIONS.md",
+      "source": "design/raw/explore_we8iyxp1p.output.json#spec",
+      "sha256": "5a278b944e4bcf691a97c3650d169f9a3811d21f9b279b3925882135407ae48e",
+      "bytes": 28282,
+      "role": "extracted text"
+    },
+    {
+      "file": "design/DESIGN_PLANNER.md",
+      "source": "design/raw/design_whb7lkabb.output.json#plan",
+      "sha256": "ec336e9502b49fd11ceb8dcb0202b9799d48b0def619fe632e947a04d69348de",
+      "bytes": 42882,
+      "role": "extracted text"
+    },
+    {
+      "file": "design/DESIGN_CRITIC_SPEC_COVERAGE.md",
+      "source": "design/raw/design_whb7lkabb.output.json#critic_spec",
+      "sha256": "ff7c1152c3294237971afcfe596820c5bf1afc1c3f21ab47adfa17a9de20e6f4",
+      "bytes": 15911,
+      "role": "extracted text"
+    },
+    {
+      "file": "design/DESIGN_CRITIC_FEASIBILITY.md",
+      "source": "design/raw/design_whb7lkabb.output.json#critic_feasibility",
+      "sha256": "4d631ab6a25e44c56b24298c44edc6df2359714bdc40e3b419aee2179914223e",
+      "bytes": 17796,
+      "role": "extracted text"
+    }
+  ]
+}

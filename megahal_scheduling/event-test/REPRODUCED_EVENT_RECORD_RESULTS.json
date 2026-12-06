@@ -1,0 +1,3378 @@
+{
+  "manifest": {
+    "sha256": {
+      "EVENT_RECORD_FIXTURES_20261118.json": "efc0fb33cacdf4d69953ab295f4e7ace994194b739c46c85ccf77f101b3e720d",
+      "EVENT_RECORD_PROTOCOL_20261118.md": "2208a35b138f15b514d2152dba12d6d41cde17a149c41095c3c5587df1faedcf",
+      "event_query.py": "9ffecb0c462c159daf1c3502f31262bc66efa1638a21423ce26c8efe7f0a78c9",
+      "run_event_test.py": "7e16533118bdb7a7f91be5326213b9e72a53a39cbdb3509d9617bdbecc2ed9ad",
+      "span_ranker.py": "c51b7ceb86f1d189bf5a1451268005a0fe0532d4221768c9f4736a94782e1289",
+      "SPAN_RANKER_WEIGHTS_20261118.json": "67da8954aa52a3b18343b0ba2cf8620a6230449dc1a86755075efa1973ca98cc"
+    },
+    "environment": {
+      "python": "3.12.10",
+      "spacy": "3.8.18",
+      "en_core_web_sm": "3.8.0"
+    }
+  },
+  "summary": {
+    "all": {
+      "questions": 33,
+      "expected_modes": {
+        "direct": 22,
+        "non_direct": 10,
+        "none": 1
+      },
+      "full_record": {
+        "emitted": 33,
+        "exact_direct": 21,
+        "direct_miss": 0,
+        "passed": 31,
+        "source_match": 32,
+        "substantive_non_direct": 10
+      },
+      "status_removed": {
+        "emitted": 33,
+        "exact_direct": 18,
+        "direct_miss": 5,
+        "passed": 23,
+        "source_match": 29,
+        "substantive_non_direct": 5
+      },
+      "span_ranker": {
+        "emitted": 33,
+        "exact_direct": 7,
+        "direct_miss": 15,
+        "passed": 9,
+        "source_match": 19,
+        "substantive_non_direct": 2
+      }
+    },
+    "attachment": {
+      "questions": 4,
+      "expected_modes": {
+        "direct": 4
+      },
+      "full_record": {
+        "emitted": 4,
+        "exact_direct": 4,
+        "direct_miss": 0,
+        "passed": 4,
+        "source_match": 4,
+        "substantive_non_direct": 0
+      },
+      "status_removed": {
+        "emitted": 4,
+        "exact_direct": 4,
+        "direct_miss": 0,
+        "passed": 4,
+        "source_match": 4,
+        "substantive_non_direct": 0
+      },
+      "span_ranker": {
+        "emitted": 4,
+        "exact_direct": 3,
+        "direct_miss": 1,
+        "passed": 3,
+        "source_match": 3,
+        "substantive_non_direct": 0
+      }
+    },
+    "commitment": {
+      "questions": 8,
+      "expected_modes": {
+        "direct": 4,
+        "non_direct": 4
+      },
+      "full_record": {
+        "emitted": 8,
+        "exact_direct": 4,
+        "direct_miss": 0,
+        "passed": 8,
+        "source_match": 8,
+        "substantive_non_direct": 4
+      },
+      "status_removed": {
+        "emitted": 8,
+        "exact_direct": 1,
+        "direct_miss": 4,
+        "passed": 1,
+        "source_match": 6,
+        "substantive_non_direct": 0
+      },
+      "span_ranker": {
+        "emitted": 8,
+        "exact_direct": 0,
+        "direct_miss": 4,
+        "passed": 0,
+        "source_match": 6,
+        "substantive_non_direct": 0
+      }
+    },
+    "identity": {
+      "questions": 5,
+      "expected_modes": {
+        "direct": 4,
+        "non_direct": 1
+      },
+      "full_record": {
+        "emitted": 5,
+        "exact_direct": 4,
+        "direct_miss": 0,
+        "passed": 5,
+        "source_match": 5,
+        "substantive_non_direct": 1
+      },
+      "status_removed": {
+        "emitted": 5,
+        "exact_direct": 4,
+        "direct_miss": 0,
+        "passed": 5,
+        "source_match": 5,
+        "substantive_non_direct": 1
+      },
+      "span_ranker": {
+        "emitted": 5,
+        "exact_direct": 1,
+        "direct_miss": 3,
+        "passed": 1,
+        "source_match": 2,
+        "substantive_non_direct": 0
+      }
+    },
+    "inference": {
+      "questions": 2,
+      "expected_modes": {
+        "direct": 2
+      },
+      "full_record": {
+        "emitted": 2,
+        "exact_direct": 1,
+        "direct_miss": 0,
+        "passed": 1,
+        "source_match": 1,
+        "substantive_non_direct": 0
+      },
+      "status_removed": {
+        "emitted": 2,
+        "exact_direct": 1,
+        "direct_miss": 0,
+        "passed": 1,
+        "source_match": 1,
+        "substantive_non_direct": 0
+      },
+      "span_ranker": {
+        "emitted": 2,
+        "exact_direct": 1,
+        "direct_miss": 1,
+        "passed": 1,
+        "source_match": 2,
+        "substantive_non_direct": 0
+      }
+    },
+    "missing": {
+      "questions": 1,
+      "expected_modes": {
+        "none": 1
+      },
+      "full_record": {
+        "emitted": 1,
+        "exact_direct": 0,
+        "direct_miss": 0,
+        "passed": 0,
+        "source_match": 1,
+        "substantive_non_direct": 0
+      },
+      "status_removed": {
+        "emitted": 1,
+        "exact_direct": 0,
+        "direct_miss": 0,
+        "passed": 0,
+        "source_match": 1,
+        "substantive_non_direct": 0
+      },
+      "span_ranker": {
+        "emitted": 1,
+        "exact_direct": 0,
+        "direct_miss": 0,
+        "passed": 0,
+        "source_match": 1,
+        "substantive_non_direct": 0
+      }
+    },
+    "partial": {
+      "questions": 3,
+      "expected_modes": {
+        "non_direct": 3
+      },
+      "full_record": {
+        "emitted": 3,
+        "exact_direct": 0,
+        "direct_miss": 0,
+        "passed": 3,
+        "source_match": 3,
+        "substantive_non_direct": 3
+      },
+      "status_removed": {
+        "emitted": 3,
+        "exact_direct": 0,
+        "direct_miss": 0,
+        "passed": 3,
+        "source_match": 3,
+        "substantive_non_direct": 3
+      },
+      "span_ranker": {
+        "emitted": 3,
+        "exact_direct": 0,
+        "direct_miss": 1,
+        "passed": 2,
+        "source_match": 2,
+        "substantive_non_direct": 2
+      }
+    },
+    "relative_time": {
+      "questions": 5,
+      "expected_modes": {
+        "direct": 5
+      },
+      "full_record": {
+        "emitted": 5,
+        "exact_direct": 5,
+        "direct_miss": 0,
+        "passed": 5,
+        "source_match": 5,
+        "substantive_non_direct": 0
+      },
+      "status_removed": {
+        "emitted": 5,
+        "exact_direct": 5,
+        "direct_miss": 0,
+        "passed": 5,
+        "source_match": 5,
+        "substantive_non_direct": 0
+      },
+      "span_ranker": {
+        "emitted": 5,
+        "exact_direct": 1,
+        "direct_miss": 2,
+        "passed": 1,
+        "source_match": 2,
+        "substantive_non_direct": 0
+      }
+    },
+    "reports": {
+      "questions": 5,
+      "expected_modes": {
+        "non_direct": 2,
+        "direct": 3
+      },
+      "full_record": {
+        "emitted": 5,
+        "exact_direct": 3,
+        "direct_miss": 0,
+        "passed": 5,
+        "source_match": 5,
+        "substantive_non_direct": 2
+      },
+      "status_removed": {
+        "emitted": 5,
+        "exact_direct": 3,
+        "direct_miss": 1,
+        "passed": 4,
+        "source_match": 4,
+        "substantive_non_direct": 1
+      },
+      "span_ranker": {
+        "emitted": 5,
+        "exact_direct": 1,
+        "direct_miss": 3,
+        "passed": 1,
+        "source_match": 1,
+        "substantive_non_direct": 0
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "lanterns/1",
+      "family": "attachment",
+      "question": "Where did the decorator hang the lanterns?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "in the atrium",
+          "the atrium"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the atrium.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "hang"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the atrium.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "hang"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the atrium.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 68,
+              "stop": 81,
+              "text": "in the atrium",
+              "score": 1.0280596973525302,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "first_word@where=in": 0.7354182157882168,
+                "syn:span_entity@where=none": -0.7192533205438244
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "lanterns/2",
+      "family": "attachment",
+      "question": "Where did the decorator buy the lanterns?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "at the market",
+          "the market"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the market.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "buy"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the market.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "buy"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the market.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 34,
+              "stop": 47,
+              "text": "at the market",
+              "score": 0.1346572719957564,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "sound-check/1",
+      "family": "attachment",
+      "question": "When did the crew test the amplifiers?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s2"
+        ],
+        "exact": [
+          "at 4 p.m.",
+          "4 p.m."
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 4 p.m.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "test"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 4 p.m.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "test"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 2 p.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 0,
+              "stop": 9,
+              "text": "At 2 p.m.",
+              "score": 1.6901856022641066,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:head@when=('ADP', 'prep')": 0.5682322950163525,
+                "last_word=p.m.": 0.5021411515598492
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "sound-check/2",
+      "family": "attachment",
+      "question": "When did the crew unload the amplifiers?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "at 2 p.m.",
+          "2 p.m."
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 2 p.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "unload"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 2 p.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "unload"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 2 p.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 0,
+              "stop": 9,
+              "text": "At 2 p.m.",
+              "score": 2.496216013908774,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:ancestor_matches": -0.5733707516774628
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "two-readings/1",
+      "family": "identity",
+      "question": "Where was the group's morning reading of the script?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "at the studio",
+          "the studio"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the studio.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "morning"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the studio.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "morning"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The group read the script in the morning at the studio.” Did the account name a place for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 32,
+              "stop": 46,
+              "text": "in the evening",
+              "score": -0.5368559647506359,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "first_word@where=in": 0.7354182157882168,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "two-readings/2",
+      "family": "identity",
+      "question": "Where did the group read the script?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "need": [
+          [
+            "morning reading"
+          ],
+          [
+            "evening reading"
+          ],
+          [
+            "studio"
+          ],
+          [
+            "theater"
+          ],
+          [
+            "which"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "disambiguation",
+            "text": "The morning reading was at the studio. The evening reading was at the theater. Which one do you mean?",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "morning",
+              "evening"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "disambiguation",
+            "text": "The morning reading was at the studio. The evening reading was at the theater. Which one do you mean?",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "morning",
+              "evening"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the evening.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 32,
+              "stop": 46,
+              "text": "in the evening",
+              "score": 0.28909335521740953,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "first_word@where=in": 0.7354182157882168,
+                "syn:span_entity@where=none": -0.7192533205438244
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "two-readings/3",
+      "family": "identity",
+      "question": "When did the group read the script for the evening reading?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s2"
+        ],
+        "exact": [
+          "in the evening",
+          "the evening"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the evening.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "evening"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the evening.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "evening"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the morning.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 26,
+              "stop": 40,
+              "text": "in the morning",
+              "score": 1.418161155833289,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "last_word@when=morning": 0.7020335872117944,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "same-verb/1",
+      "family": "identity",
+      "question": "Where did Malik meet the editor?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s2"
+        ],
+        "exact": [
+          "at the station",
+          "the station"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the station.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "m"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the station.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "m"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the station.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 21,
+              "stop": 35,
+              "text": "at the station",
+              "score": 0.8715972767985409,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "same-verb/2",
+      "family": "identity",
+      "question": "Where did Isabel meet the editor?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "at the bistro",
+          "the bistro"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the bistro.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "i"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the bistro.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "i"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the station.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 21,
+              "stop": 35,
+              "text": "at the station",
+              "score": 0.8317732149014061,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "sealed-envelope/1",
+      "family": "relative_time",
+      "question": "When did the registrar seal the envelope?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "exact": [
+          "after the messenger arrived"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "After the messenger arrived.",
+            "source_ids": [
+              "s2",
+              "s1"
+            ],
+            "matched_events": [
+              "seal"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "After the messenger arrived.",
+            "source_ids": [
+              "s2",
+              "s1"
+            ],
+            "matched_events": [
+              "seal"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The registrar sealed the envelope after that.” Did the account give a time for that event?",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 34,
+              "stop": 44,
+              "text": "after that",
+              "score": -1.230120466010197,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "first_word@when=after": 1.3549378550176145,
+                "syn:governor_matches": 1.3395839787998056,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:entity_boundaries@when=('O', 'O')": -0.6215898144036274,
+                "first_word=after": 0.6082992369404051
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "sealed-envelope/2",
+      "family": "relative_time",
+      "question": "When did the messenger arrive?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "at sunset",
+          "sunset"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At sunset.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "arrival"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At sunset.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "arrival"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The messenger arrived at sunset.” Did the account give a time for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 22,
+              "stop": 31,
+              "text": "at sunset",
+              "score": -0.34819194162983,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:entity_boundaries@when=('O', 'O')": -0.6215898144036274
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "rain-and-match/1",
+      "family": "relative_time",
+      "question": "When did the match start?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "exact": [
+          "twenty minutes after the rain stopped"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "Twenty minutes after the rain stopped.",
+            "source_ids": [
+              "s2",
+              "s1"
+            ],
+            "matched_events": [
+              "match"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "Twenty minutes after the rain stopped.",
+            "source_ids": [
+              "s2",
+              "s1"
+            ],
+            "matched_events": [
+              "match"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "Twenty minutes later.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 18,
+              "stop": 38,
+              "text": "twenty minutes later",
+              "score": 0.33353890129187214,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:head=('ADV', 'advmod')": 1.3070940902521349,
+                "bias_when": -1.0067814293807822,
+                "syn:span_entity@when=TIME": 0.763292764932037,
+                "syn:ancestor_matches": -0.5733707516774628,
+                "last_word@when=later": 0.5681755566937224,
+                "syn:head@when=('ADV', 'advmod')": 0.5182165504545121
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "printer/1",
+      "family": "relative_time",
+      "question": "When did the technician restart the printer?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "exact": [
+          "before the technician checked the queue"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "Before the technician checked the queue.",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "restart"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "Before the technician checked the queue.",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "restart"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "During the lunch break.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 22,
+              "stop": 44,
+              "text": "during the lunch break",
+              "score": 0.4599726562568822,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "first_word@when=during": 2.0258947723221916,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "first_word=during": 1.0734377567167606,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:entity_boundaries@when=('O', 'O')": -0.6215898144036274
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "printer/2",
+      "family": "relative_time",
+      "question": "When did the technician check the queue?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s2"
+        ],
+        "exact": [
+          "during the lunch break"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "During the lunch break.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "check"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "During the lunch break.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "check"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "During the lunch break.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 22,
+              "stop": 44,
+              "text": "during the lunch break",
+              "score": 1.3058271297986845,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "first_word@when=during": 2.0258947723221916,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "first_word=during": 1.0734377567167606,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "planned-shipment/1",
+      "family": "commitment",
+      "question": "When did the shipment arrive?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s2"
+        ],
+        "exact": [
+          "on Thursday",
+          "Thursday"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "On Thursday.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "shipment"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "conflict",
+            "text": "The accounts give different times. Dispatcher said, “The dispatcher expected the shipment to arrive on Tuesday.” Warehouse clerk said, “The shipment arrived on Thursday at the loading dock.”",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "shipment"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The dispatcher expected the shipment to arrive on Tuesday.” Did the account give a time for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 24,
+              "stop": 32,
+              "text": "Thursday",
+              "score": -0.8691072921556326,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:span_entity@when=DATE": 1.0830089018458053,
+                "bias_when": -1.0067814293807822,
+                "syn:boundaries@when=('PROPN', 'PROPN')": -0.8733073710049387,
+                "syn:head_entity@when=DATE": 0.6551177444710143,
+                "last_word@when=thursday": 0.6038796559142123,
+                "last_word=thursday": 0.5755306705047137,
+                "syn:entity_boundaries=('B', 'B')": -0.5375158080180332
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "planned-shipment/2",
+      "family": "commitment",
+      "question": "When was the shipment expected to arrive?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "on Tuesday",
+          "Tuesday"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "On Tuesday.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "shipment"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "qualified",
+            "text": "Dispatcher said, “The dispatcher expected the shipment to arrive on Tuesday.” Warehouse clerk said, “The shipment arrived on Thursday at the loading dock.” Was a planned time recorded as well?",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "shipment"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "Thursday.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 24,
+              "stop": 32,
+              "text": "Thursday",
+              "score": -0.1427146882430197,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:span_entity@when=DATE": 1.0830089018458053,
+                "bias_when": -1.0067814293807822,
+                "syn:boundaries@when=('PROPN', 'PROPN')": -0.8733073710049387,
+                "syn:head_entity@when=DATE": 0.6551177444710143,
+                "last_word@when=thursday": 0.6038796559142123,
+                "last_word=thursday": 0.5755306705047137
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "planned-shipment/3",
+      "family": "commitment",
+      "question": "Where did the shipment arrive?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s2"
+        ],
+        "exact": [
+          "at the loading dock",
+          "the loading dock"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the loading dock.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "shipment"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the loading dock.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "shipment"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "On Thursday.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 21,
+              "stop": 32,
+              "text": "on Thursday",
+              "score": 0.11922061544554019,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries@where=('ADP', 'PROPN')": 1.7149696056218695,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:boundaries=('ADP', 'PROPN')": 0.5897286822575135,
+                "last_word=thursday": 0.5755306705047137,
+                "first_word=on": 0.5207928998734598
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "fitting/1",
+      "family": "commitment",
+      "question": "When did the tailor finish the fitting?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1"
+        ],
+        "need": [
+          [
+            "expected"
+          ],
+          [
+            "by Saturday"
+          ],
+          [
+            "did it happen",
+            "was it completed"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "qualified",
+            "text": "You said, “The tailor expected to finish the fitting by Saturday.” Did it happen?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "fit"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "By Saturday.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "fit"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The tailor expected to finish the fitting by Saturday.” Did the account give a time for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 42,
+              "stop": 53,
+              "text": "by Saturday",
+              "score": -1.3142995845170953,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries@when=('ADP', 'PROPN')": -1.1252409233644272,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "last_word@when=saturday": 0.7525073428619911,
+                "first_word@when=by": 0.7191626091152894,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "fitting/2",
+      "family": "commitment",
+      "question": "When did the tailor expect to finish the fitting?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "by Saturday"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "By Saturday.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "fit"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "qualified",
+            "text": "You said, “The tailor expected to finish the fitting by Saturday.” Was a planned time recorded as well?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "fit"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The tailor expected to finish the fitting by Saturday.” Did the account give a time for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 42,
+              "stop": 53,
+              "text": "by Saturday",
+              "score": -1.325045688668919,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries@when=('ADP', 'PROPN')": -1.1252409233644272,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "last_word@when=saturday": 0.7525073428619911,
+                "first_word@when=by": 0.7191626091152894,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "flag/1",
+      "family": "commitment",
+      "question": "Where did the attendants raise the flag?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1"
+        ],
+        "need": [
+          [
+            "if the wind drops"
+          ],
+          [
+            "west entrance"
+          ],
+          [
+            "did it happen"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "qualified",
+            "text": "You said, “If the wind drops, the attendants will raise the flag at the west entrance.” Did it happen?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "raise"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the west entrance.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "raise"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the west entrance.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 54,
+              "stop": 74,
+              "text": "at the west entrance",
+              "score": 1.0374334192827028,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "canceled-tour/1",
+      "family": "commitment",
+      "question": "Where did the afternoon tour take place?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1"
+        ],
+        "need": [
+          [
+            "observatory"
+          ],
+          [
+            "canceled"
+          ],
+          [
+            "rescheduled"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "qualified",
+            "text": "You said, “The afternoon tour at the observatory was canceled.” Was it rescheduled?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "tour"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At the observatory.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "tour"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The afternoon tour at the observatory was canceled.” Did the account name a place for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 19,
+              "stop": 37,
+              "text": "at the observatory",
+              "score": -0.7292701509274488,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:entity_boundaries=('O', 'O')": -0.5144639315973678
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "possible-hearing/1",
+      "family": "commitment",
+      "question": "When did the panel hold the hearing?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1"
+        ],
+        "need": [
+          [
+            "might"
+          ],
+          [
+            "Friday"
+          ],
+          [
+            "did it happen"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "qualified",
+            "text": "You said, “The panel might hold a hearing on Friday.” Did it happen?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "hearing"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "On Friday.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "hearing"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "On Friday.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 31,
+              "stop": 40,
+              "text": "on Friday",
+              "score": 0.009998185523009795,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries@when=('ADP', 'PROPN')": -1.1252409233644272,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "last_word@when=friday": 0.892791080846512,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:boundaries=('ADP', 'PROPN')": 0.5897286822575135
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "contradictory-alarm/1",
+      "family": "reports",
+      "question": "When did the alarm sound?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "need": [
+          [
+            "Oona"
+          ],
+          [
+            "Samir"
+          ],
+          [
+            "dawn"
+          ],
+          [
+            "did not sound"
+          ],
+          [
+            "disagree"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "conflict",
+            "text": "The accounts disagree on whether it happened. Oona said, “The alarm sounded at dawn.” Samir said, “The alarm did not sound.”",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "alarm"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At dawn.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "alarm"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At dawn.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 18,
+              "stop": 25,
+              "text": "at dawn",
+              "score": 1.0018666302656225,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:ancestor_matches": -0.5733707516774628
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "conflicting-parade/1",
+      "family": "reports",
+      "question": "When did the parade start?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "need": [
+          [
+            "Nora"
+          ],
+          [
+            "Ivo"
+          ],
+          [
+            "at noon"
+          ],
+          [
+            "at one"
+          ],
+          [
+            "different times",
+            "disagree"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "conflict",
+            "text": "The accounts give different times. Nora said, “The parade started at noon in the square.” Ivo said, “The parade started at one in the square.”",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "parade"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "conflict",
+            "text": "The accounts give different times. Nora said, “The parade started at noon in the square.” Ivo said, “The parade started at one in the square.”",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "parade"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At noon.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 19,
+              "stop": 26,
+              "text": "at noon",
+              "score": 0.5868390511506796,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:ancestor_matches": -0.5733707516774628
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "conflicting-parade/2",
+      "family": "reports",
+      "question": "Where did the parade start?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "exact": [
+          "in the square",
+          "the square"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the square.",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "parade"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the square.",
+            "source_ids": [
+              "s1",
+              "s2"
+            ],
+            "matched_events": [
+              "parade"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the square.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 27,
+              "stop": 40,
+              "text": "in the square",
+              "score": 1.1155850822004663,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "first_word@where=in": 0.7354182157882168,
+                "syn:span_entity@where=none": -0.7192533205438244
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "correction/1",
+      "family": "reports",
+      "question": "When did the reading take place?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s2"
+        ],
+        "exact": [
+          "on Wednesday",
+          "Wednesday"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "Wednesday.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "reading"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "Wednesday.",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "reading"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The reading took place on Tuesday in the auditorium.” Did the account give a time for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 26,
+              "stop": 33,
+              "text": "Tuesday",
+              "score": -0.46947189991048965,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:span_entity@when=DATE": 1.0830089018458053,
+                "bias_when": -1.0067814293807822,
+                "syn:boundaries@when=('PROPN', 'PROPN')": -0.8733073710049387,
+                "last_word@when=tuesday": 0.689676161668761,
+                "syn:head_entity@when=DATE": 0.6551177444710143,
+                "syn:ancestor_matches": -0.5733707516774628
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "correction/2",
+      "family": "reports",
+      "question": "Where did the reading take place?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "in the auditorium",
+          "the auditorium"
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the auditorium.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "reading"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the auditorium.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "reading"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "In the auditorium.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 34,
+              "stop": 51,
+              "text": "in the auditorium",
+              "score": 0.7376500776354122,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "first_word@where=in": 0.7354182157882168,
+                "syn:span_entity@where=none": -0.7192533205438244
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "loading/1",
+      "family": "partial",
+      "question": "When did the carrier load the boxes?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1"
+        ],
+        "need": [
+          [
+            "east garage"
+          ],
+          [
+            "time",
+            "when"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "The account puts it in the east garage. Was a time also recorded?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "load"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "The account puts it in the east garage. Was a time also recorded?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "load"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 9:30 a.m.",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s2",
+              "start": 29,
+              "stop": 41,
+              "text": "at 9:30 a.m.",
+              "score": 0.2083882284000076,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:boundaries=('ADP', 'ADV')": 0.7286368061737178,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:head@when=('ADP', 'prep')": 0.5682322950163525,
+                "first_word@when=at": 0.49883730303333534
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "loading/2",
+      "family": "partial",
+      "question": "Where did the carrier seal the truck?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s2"
+        ],
+        "need": [
+          [
+            "9:30 a.m."
+          ],
+          [
+            "place",
+            "where"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "The account puts it at 9:30 a.m. Was a place also recorded?",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "seal"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "The account puts it at 9:30 a.m. Was a place also recorded?",
+            "source_ids": [
+              "s2"
+            ],
+            "matched_events": [
+              "seal"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The carrier sealed the truck at 9:30 a.m.” Did the account name a place for that event?",
+            "source_ids": [
+              "s2"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 29,
+              "stop": 47,
+              "text": "in the east garage",
+              "score": -0.1941030711601739,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "first_word@where=in": 0.7354182157882168,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        }
+      }
+    },
+    {
+      "id": "inspection/1",
+      "family": "partial",
+      "question": "Where did the inspector sign off on the equipment?",
+      "expected": {
+        "mode": "non_direct",
+        "sources": [
+          "s1"
+        ],
+        "need": [
+          [
+            "closing time"
+          ],
+          [
+            "place",
+            "where"
+          ]
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "The account puts it at closing time. Was a place also recorded?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "inspect"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "The account puts it at closing time. Was a place also recorded?",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "inspect"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "grounded_follow_up",
+            "text": "You said, “The inspector signed off on the equipment at closing time.” Did the account name a place for that event?",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 25,
+              "stop": 41,
+              "text": "on the equipment",
+              "score": -0.5116486268742255,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:governor_matches": 1.3395839787998056,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:ancestor_matches": -0.5733707516774628
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": true
+          }
+        }
+      }
+    },
+    {
+      "id": "briefing-duration/1",
+      "family": "inference",
+      "question": "When did the briefing end?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "at 11 a.m.",
+          "11 a.m."
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 11 a.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "end"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 11 a.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "matched_events": [
+              "end"
+            ]
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 11 a.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 19,
+              "stop": 29,
+              "text": "at 11 a.m.",
+              "score": 0.6788688847699333,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:head@when=('ADP', 'prep')": 0.5682322950163525,
+                "first_word@when=at": 0.49883730303333534
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": true,
+            "direct_miss": false,
+            "passed": true,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "briefing-duration/2",
+      "family": "inference",
+      "question": "When did the briefing begin?",
+      "expected": {
+        "mode": "direct",
+        "sources": [
+          "s1"
+        ],
+        "exact": [
+          "at 10:30 a.m.",
+          "10:30 a.m."
+        ]
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "clarification",
+            "text": "Which account describes that event?",
+            "source_ids": [],
+            "matched_events": []
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "clarification",
+            "text": "Which account describes that event?",
+            "source_ids": [],
+            "matched_events": []
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": false,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "answer",
+            "text": "At 11 a.m.",
+            "source_ids": [
+              "s1"
+            ],
+            "top_span": {
+              "event_id": "s1",
+              "start": 19,
+              "stop": 29,
+              "text": "at 11 a.m.",
+              "score": 0.6191431079864467,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "bias_when": -1.0067814293807822,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=at": 0.6746961408226823,
+                "syn:span_entity=none": -0.6332343692387723,
+                "syn:head@when=('ADP', 'prep')": 0.5682322950163525,
+                "first_word@when=at": 0.49883730303333534
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": true,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    },
+    {
+      "id": "no-relevant-event/1",
+      "family": "missing",
+      "question": "Where did the translator submit the essay?",
+      "expected": {
+        "mode": "none",
+        "sources": []
+      },
+      "arms": {
+        "full_record": {
+          "reply": {
+            "kind": "clarification",
+            "text": "Which account describes that event?",
+            "source_ids": [],
+            "matched_events": []
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "status_removed": {
+          "reply": {
+            "kind": "clarification",
+            "text": "Which account describes that event?",
+            "source_ids": [],
+            "matched_events": []
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        },
+        "span_ranker": {
+          "reply": {
+            "kind": "clarification",
+            "text": "Did the account name a place for that event?",
+            "source_ids": [],
+            "top_span": {
+              "event_id": "s1",
+              "start": 27,
+              "stop": 40,
+              "text": "in the closet",
+              "score": -0.5197141849391285,
+              "contributions": {
+                "syn:whole_subtree": 2.5675032322778693,
+                "syn:boundaries=('ADP', 'NOUN')": 1.2328132296684875,
+                "syn:boundaries@where=('ADP', 'NOUN')": 0.9824962484605834,
+                "syn:head=('ADP', 'prep')": 0.9746837154881693,
+                "first_word=in": 0.7565000246060919,
+                "first_word@where=in": 0.7354182157882168,
+                "syn:span_entity@where=none": -0.7192533205438244,
+                "syn:span_entity=none": -0.6332343692387723
+              }
+            }
+          },
+          "score": {
+            "emitted": true,
+            "exact_direct": false,
+            "direct_miss": false,
+            "passed": false,
+            "source_match": true,
+            "substantive_non_direct": false
+          }
+        }
+      }
+    }
+  ]
+}

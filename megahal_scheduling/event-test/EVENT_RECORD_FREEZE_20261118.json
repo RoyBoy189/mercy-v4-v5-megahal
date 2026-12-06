@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "EVENT_RECORD_FIXTURES_20261118.json": "efc0fb33cacdf4d69953ab295f4e7ace994194b739c46c85ccf77f101b3e720d",
+    "EVENT_RECORD_PROTOCOL_20261118.md": "2208a35b138f15b514d2152dba12d6d41cde17a149c41095c3c5587df1faedcf",
+    "event_query.py": "9ffecb0c462c159daf1c3502f31262bc66efa1638a21423ce26c8efe7f0a78c9",
+    "run_event_test.py": "7e16533118bdb7a7f91be5326213b9e72a53a39cbdb3509d9617bdbecc2ed9ad",
+    "span_ranker.py": "c51b7ceb86f1d189bf5a1451268005a0fe0532d4221768c9f4736a94782e1289",
+    "SPAN_RANKER_WEIGHTS_20261118.json": "67da8954aa52a3b18343b0ba2cf8620a6230449dc1a86755075efa1973ca98cc"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "spacy": "3.8.18",
+    "en_core_web_sm": "3.8.0"
+  }
+}

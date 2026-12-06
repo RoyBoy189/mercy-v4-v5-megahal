@@ -1,0 +1,343 @@
+{
+  "files": [
+    {
+      "bytes": 20435,
+      "file": "corpus/personality_default.txt",
+      "lines": 349,
+      "section": "seed",
+      "sha256": "0eba71383012cab3031349cefda2c01b833ec6037eed954a5b3ff4f0a25d5c53"
+    },
+    {
+      "bytes": 243946,
+      "file": "corpus/pool_cues_v1.jsonl",
+      "lines": 1534,
+      "section": "pool",
+      "sha256": "4fdfafd0c2e9863b249333dc4c4eed2996d6a5832318e822ff1e68ceec9df10d"
+    },
+    {
+      "bytes": 1243066,
+      "file": "corpus/pool_sample_v1.jsonl",
+      "lines": 7780,
+      "section": "pool",
+      "sha256": "335fb83540aae221f78482374d86d894c9a9ef1564001159e95ec1805dfa9bd6"
+    },
+    {
+      "bytes": 4335016,
+      "file": "corpus/pool_voicecheck_v1.jsonl",
+      "lines": 26878,
+      "section": "pool",
+      "sha256": "a937bcf248c3bc033855c4afd666d548e9cf69614aedb60af408ba69fb56964f"
+    }
+  ],
+  "format": "parta-corpus-manifest-v1",
+  "pool": {
+    "class_rule": "u odd -> seed (the replying side); u even -> partner:human. A test convention only; it does not decide proposal decision 4 (BUILD_SPEC S19.4, lead's ruling T8).",
+    "evidence": "the docstring of scripts/build_pool_sample.py; `--role-evidence` recounts it from the raw corpus files",
+    "file_form": "dialogues in rank order, lines in u order; one JSON object per line with keys corpus, dialogue_id, utt, class, text; json.dumps(sort_keys=True, separators=(',', ':'), ensure_ascii=False); UTF-8; LF",
+    "index_rule": {
+      "empatheticdialogues": {
+        "context": "u = turn_idx - 1",
+        "response": "u = turn_idx"
+      },
+      "personachat": {
+        "context": "u = turn_idx",
+        "response": "u = turn_idx + 1"
+      }
+    },
+    "line_rule": "one line per distinct utterance index u of a dialogue, in order of u; text is the pool's string unchanged; different text for one u stops the build; no dialogue is dropped for its first turn_idx",
+    "load_rule": "hash the raw bytes against this manifest, then decode UTF-8 and split on LF only (BUILD_SPEC S19.8)",
+    "outputs": {
+      "corpus/pool_cues_v1.jsonl": {
+        "by_corpus": {
+          "empatheticdialogues": {
+            "dialogues": 134,
+            "dialogues_with_such_lines": 0,
+            "direction": {
+              "speaker->listener": 273
+            },
+            "first_turn_idx": {
+              "1": 134
+            },
+            "lines": 546,
+            "lines_by_class": {
+              "partner:human": 273,
+              "seed": 273
+            },
+            "lines_whose_class_differs_from_list_position_parity": 0,
+            "lines_with_no_letter_or_digit": 0,
+            "neighbouring_rows_that_share_an_utterance": 0,
+            "pool_rows": 273,
+            "step_between_neighbouring_rows": {
+              "2": 139
+            }
+          },
+          "personachat": {
+            "dialogues": 66,
+            "dialogues_with_such_lines": 0,
+            "direction": {
+              "both": 922
+            },
+            "first_turn_idx": {
+              "0": 66
+            },
+            "lines": 988,
+            "lines_by_class": {
+              "partner:human": 494,
+              "seed": 494
+            },
+            "lines_whose_class_differs_from_list_position_parity": 0,
+            "lines_with_no_letter_or_digit": 0,
+            "neighbouring_rows_that_share_an_utterance": 856,
+            "pool_rows": 922,
+            "step_between_neighbouring_rows": {
+              "1": 856
+            }
+          }
+        },
+        "bytes": 243946,
+        "dialogues": 200,
+        "first_dialogue": {
+          "corpus": "empatheticdialogues",
+          "dialogue_id": "hit:2201_conv:4403",
+          "digest": "075875570583085324413ae66c4312c4ef6e6f07790ab80374ea2d3eba9120f4"
+        },
+        "last_dialogue": {
+          "corpus": "personachat",
+          "dialogue_id": "train_none_original:7686",
+          "digest": "08d7543459563d39be7c0c64955953a99192a11314fb5d73759c0f2cfabcc598"
+        },
+        "lines": 1534,
+        "lines_by_class": {
+          "partner:human": 767,
+          "seed": 767
+        },
+        "min_lines_required": 1000,
+        "ranks": [
+          1000,
+          1199
+        ],
+        "sha256": "4fdfafd0c2e9863b249333dc4c4eed2996d6a5832318e822ff1e68ceec9df10d",
+        "use": "cue dialogues; never taken in as corpus"
+      },
+      "corpus/pool_sample_v1.jsonl": {
+        "by_corpus": {
+          "empatheticdialogues": {
+            "dialogues": 658,
+            "dialogues_with_such_lines": 0,
+            "direction": {
+              "speaker->listener": 1364
+            },
+            "first_turn_idx": {
+              "1": 658
+            },
+            "lines": 2728,
+            "lines_by_class": {
+              "partner:human": 1364,
+              "seed": 1364
+            },
+            "lines_whose_class_differs_from_list_position_parity": 0,
+            "lines_with_no_letter_or_digit": 0,
+            "neighbouring_rows_that_share_an_utterance": 0,
+            "pool_rows": 1364,
+            "step_between_neighbouring_rows": {
+              "2": 706
+            }
+          },
+          "personachat": {
+            "dialogues": 342,
+            "dialogues_with_such_lines": 0,
+            "direction": {
+              "both": 4710
+            },
+            "first_turn_idx": {
+              "0": 342
+            },
+            "lines": 5052,
+            "lines_by_class": {
+              "partner:human": 2526,
+              "seed": 2526
+            },
+            "lines_whose_class_differs_from_list_position_parity": 0,
+            "lines_with_no_letter_or_digit": 0,
+            "neighbouring_rows_that_share_an_utterance": 4368,
+            "pool_rows": 4710,
+            "step_between_neighbouring_rows": {
+              "1": 4368
+            }
+          }
+        },
+        "bytes": 1243066,
+        "dialogues": 1000,
+        "first_dialogue": {
+          "corpus": "empatheticdialogues",
+          "dialogue_id": "hit:2851_conv:5702",
+          "digest": "0000e7b8cc0508d4767d57cce3897cb1062452c368754825709529d367372db4"
+        },
+        "last_dialogue": {
+          "corpus": "empatheticdialogues",
+          "dialogue_id": "hit:12344_conv:24689",
+          "digest": "074f81c62852729751af6b3e8c7db9a41e296c0c6ece86dc1f0d9c15f78ff1d8"
+        },
+        "lines": 7780,
+        "lines_by_class": {
+          "partner:human": 3890,
+          "seed": 3890
+        },
+        "min_lines_required": 0,
+        "ranks": [
+          0,
+          999
+        ],
+        "sha256": "335fb83540aae221f78482374d86d894c9a9ef1564001159e95ec1805dfa9bd6",
+        "use": "the scale corpus Q"
+      },
+      "corpus/pool_voicecheck_v1.jsonl": {
+        "by_corpus": {
+          "empatheticdialogues": {
+            "dialogues": 2470,
+            "dialogues_with_such_lines": 5,
+            "direction": {
+              "speaker->listener": 5083
+            },
+            "first_turn_idx": {
+              "1": 2464,
+              "2": 3,
+              "3": 1,
+              "4": 1,
+              "6": 1
+            },
+            "lines": 10166,
+            "lines_by_class": {
+              "partner:human": 5083,
+              "seed": 5083
+            },
+            "lines_whose_class_differs_from_list_position_parity": 10,
+            "lines_with_no_letter_or_digit": 0,
+            "neighbouring_rows_that_share_an_utterance": 0,
+            "pool_rows": 5083,
+            "step_between_neighbouring_rows": {
+              "2": 2613
+            }
+          },
+          "personachat": {
+            "dialogues": 1130,
+            "dialogues_with_such_lines": 0,
+            "direction": {
+              "both": 15582
+            },
+            "first_turn_idx": {
+              "0": 1130
+            },
+            "lines": 16712,
+            "lines_by_class": {
+              "partner:human": 8356,
+              "seed": 8356
+            },
+            "lines_whose_class_differs_from_list_position_parity": 0,
+            "lines_with_no_letter_or_digit": 0,
+            "neighbouring_rows_that_share_an_utterance": 14452,
+            "pool_rows": 15582,
+            "step_between_neighbouring_rows": {
+              "1": 14452
+            }
+          }
+        },
+        "bytes": 4335016,
+        "dialogues": 3600,
+        "first_dialogue": {
+          "corpus": "empatheticdialogues",
+          "dialogue_id": "hit:11137_conv:22275",
+          "digest": "08d91fc319b88199e3bbf3d967bf877f74b83e6ac3286f7c3eef2f5d262d63cd"
+        },
+        "last_dialogue": {
+          "corpus": "personachat",
+          "dialogue_id": "train_none_original:721",
+          "digest": "247ee45a293903b4cdec30777fceba38c719b80fc80f71a4a8c52d2978cb6e5e"
+        },
+        "lines": 26878,
+        "lines_by_class": {
+          "partner:human": 13439,
+          "seed": 13439
+        },
+        "min_lines_required": 0,
+        "ranks": [
+          1200,
+          4799
+        ],
+        "sha256": "a937bcf248c3bc033855c4afd666d548e9cf69614aedb60af408ba69fb56964f",
+        "use": "voice-check blocks; one block is one dialogue"
+      }
+    },
+    "rank_rule": "digest = sha256(\"parta-pool-sample-v1|\" + corpus + \"|\" + dialogue_id) over UTF-8 bytes, in hex; dialogues sorted by (digest, corpus, dialogue_id), smallest first; rank counts from 0",
+    "source": "mercy_model_v4/experiments/ctp/pool/pool.jsonl",
+    "source_bytes": 49537811,
+    "source_dialogues": 33985,
+    "source_rows": 198740,
+    "source_sha256": "877cca2a66d9c64790b36676feb376abd36e21260d25cbb7ce997ac88af45945",
+    "whole_pool": {
+      "empatheticdialogues": {
+        "dialogues": 23078,
+        "dialogues_with_such_lines": 28,
+        "direction": {
+          "speaker->listener": 47583
+        },
+        "first_turn_idx": {
+          "1": 23041,
+          "2": 21,
+          "3": 9,
+          "4": 6,
+          "6": 1
+        },
+        "lines": 95166,
+        "lines_by_class": {
+          "partner:human": 47583,
+          "seed": 47583
+        },
+        "lines_whose_class_differs_from_list_position_parity": 64,
+        "lines_with_no_letter_or_digit": 3,
+        "neighbouring_rows_that_share_an_utterance": 0,
+        "pool_rows": 47583,
+        "step_between_neighbouring_rows": {
+          "2": 24505
+        }
+      },
+      "personachat": {
+        "dialogues": 10907,
+        "dialogues_with_such_lines": 0,
+        "direction": {
+          "both": 151157
+        },
+        "first_turn_idx": {
+          "0": 10907
+        },
+        "lines": 162064,
+        "lines_by_class": {
+          "partner:human": 81032,
+          "seed": 81032
+        },
+        "lines_whose_class_differs_from_list_position_parity": 0,
+        "lines_with_no_letter_or_digit": 1,
+        "neighbouring_rows_that_share_an_utterance": 140250,
+        "pool_rows": 151157,
+        "step_between_neighbouring_rows": {
+          "1": 140250
+        }
+      }
+    },
+    "written_by": "scripts/build_pool_sample.py"
+  },
+  "seed": {
+    "ascii_only": true,
+    "bare_lf": 0,
+    "blank_lines": 0,
+    "chars_without_line_ends": 19737,
+    "class_rule": "every line is class seed, learn now, session seed:megahal_personality, turn = line index from 0 (BUILD_SPEC S19.2)",
+    "crlf": 349,
+    "file": "corpus/personality_default.txt",
+    "line_ends": "CRLF",
+    "lines": 349,
+    "load_rule": "hash the raw bytes, then decode UTF-8 and split with splitlines() (BUILD_SPEC S19.1)",
+    "source": "megahal_study_20261115/fixtures/personality_default.txt",
+    "written_by": "scripts/vendor_copy.py"
+  }
+}

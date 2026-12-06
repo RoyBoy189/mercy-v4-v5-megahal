@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "RESPONSE_FIXTURES_20261118.json": "11043ad8783ba58e18c82cebcc82744a4f23dffa4b28dc27db421dee56a322a5",
+    "evaluate_response.py": "1e8bc83cb10d16fa311382ac92e632c62f4e03195189b895974164ff2582df38",
+    "structured_qa_response.py": "6f43970a618d447992e8c69724375d128ccb23f258e23bf4b2164c3f8655a46e",
+    "structured_qa_current.py": "073cdcef604dc5f0853e74089289aedd81a7be716e5b619a7dff58589c9e091c",
+    "structured_qa_controlled_v2.py": "bfee3ade3fc93dd5c5e6f8d693efa9f5d640a3e9b3f339427a3f8d71c91ab5f3",
+    "structured_qa_diagnostic.py": "c47ceb4573403746a901c0d9ff15b33a37a103c99558d4b48449fb738083cea6"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "spacy": "3.8.18",
+    "en_core_web_sm": "3.8.0"
+  }
+}

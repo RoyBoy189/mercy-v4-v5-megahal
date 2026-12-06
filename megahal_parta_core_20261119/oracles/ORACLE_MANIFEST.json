@@ -1,0 +1,535 @@
+{
+  "step": "0a",
+  "notes": [
+    "Files with role 'executed' are the only ones the checks import or run.",
+    "oracles/ref2.py is the copy kept beside the proposal (megahal_study_20261115/proposal_ref). oracles/evidence/proposal_ref/ref2.py is the temp copy; the two differ only in the docstring on line 1 (reported by a reviewer on 2026-11-19, not re-checked here).",
+    "The attack*.py scripts exec ref2.py from a hard-coded absolute path and print at module level, so they are kept as evidence and never imported."
+  ],
+  "files": [
+    {
+      "file": "oracles/ref2.py",
+      "source": "C:/Users/roypo/OneDrive/Desktop/IdenityExperiments/megahal_study_20261115/proposal_ref/ref2.py",
+      "sha256": "072bdebc23f4b97cbc081923ce319fed77f4e51f584f530c909896b46e7df95e",
+      "bytes": 14978,
+      "role": "executed"
+    },
+    {
+      "file": "oracles/ref2_output.txt",
+      "source": "C:/Users/roypo/OneDrive/Desktop/IdenityExperiments/megahal_study_20261115/proposal_ref/ref2_output.txt",
+      "sha256": "170aac2b04813773e7f331e3c3db4074582bdddf145a7307f0875cac284b1be5",
+      "bytes": 4741,
+      "role": "executed"
+    },
+    {
+      "file": "oracles/v3check_rederive3/core.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/core.py",
+      "sha256": "41f1df18ffece858d58761879155383097f952881e1e7954b76f9b6379580187",
+      "bytes": 10904,
+      "role": "executed"
+    },
+    {
+      "file": "oracles/v3check_rederive3/walks.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/walks.py",
+      "sha256": "f76cd3fb8109e438b882c60c6b640b11419bfb4016f4ffb1b824392dafbfd7fd",
+      "bytes": 12994,
+      "role": "executed"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/core.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/core.py",
+      "sha256": "41f1df18ffece858d58761879155383097f952881e1e7954b76f9b6379580187",
+      "bytes": 10904,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/extra.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/extra.py",
+      "sha256": "bbb80d5b901d3359e81104eec47668d7abb3a3a6baeb5735dc003854cdb4f1cd",
+      "bytes": 2764,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/fixtures.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/fixtures.py",
+      "sha256": "4814df3a9cc56d406913cc1c8490abea184a66d29598c57ff15f77c7c88a452c",
+      "bytes": 3705,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/pool_out.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/pool_out.txt",
+      "sha256": "e6b33fa18a460b4d2d4c115f42141ed6c1a4dcd3d2e4771c5a0b22aa491263ee",
+      "bytes": 26559,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/small.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/small.py",
+      "sha256": "bc78e84941c2017cc59b440a247a976c0ae177a727d1ac983e8f193e5cb67f6c",
+      "bytes": 4471,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/small2.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/small2.py",
+      "sha256": "2fdeed2423ca4ee16861fe61adb58d502b54c6843ce3570cdd8ae505b4964dd7",
+      "bytes": 1790,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/small_walks_out.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/small_walks_out.txt",
+      "sha256": "da592b085642e4a809215f4b9c613d6e9c7cbac9a07ce8b160fba8d702c3bef8",
+      "bytes": 20555,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_rederive3/walks.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_rederive3/walks.py",
+      "sha256": "f76cd3fb8109e438b882c60c6b640b11419bfb4016f4ffb1b824392dafbfd7fd",
+      "bytes": 12994,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/attack.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/attack.py",
+      "sha256": "355c2131828fdcad41138cfa51d384e72199751d1ba0e527b63ee06a23872528",
+      "bytes": 13838,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/attack2.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/attack2.py",
+      "sha256": "b9959fc2e42998c2b3a16591683d173603a9e94945f54c0f048083245228856d",
+      "bytes": 2779,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/attack2_output.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/attack2_output.txt",
+      "sha256": "d760b99ff957f5104a6cc876a8ed2d679b4a0e253b41238883667007be5819af",
+      "bytes": 250,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/attack3.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/attack3.py",
+      "sha256": "9bb7126e3f4019f10061311b2ee73ec00e22042bc659863035d5b216c2bb0851",
+      "bytes": 1672,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/attack3_output.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/attack3_output.txt",
+      "sha256": "315ff83ab3e9becb85f0dd8db660a47bc488fb2b6613b58c9a24ff41420634c2",
+      "bytes": 239,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/attack_output.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/attack_output.txt",
+      "sha256": "133bb95ab78937d712550ffe2c9468cd96ac44e06f6d201e6eb7a34cb42558c1",
+      "bytes": 10583,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/d6_output.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/d6_output.txt",
+      "sha256": "0c49c91dd0d5e6a985bbf1d2c6e233dab0b7748dc2c336bd373399950aa3d48c",
+      "bytes": 116,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v3check_adversarial3/rerun.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v3check_adversarial3/rerun.txt",
+      "sha256": "170aac2b04813773e7f331e3c3db4074582bdddf145a7307f0875cac284b1be5",
+      "bytes": 4741,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_rederive2/core.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_rederive2/core.py",
+      "sha256": "bac77c059d4ad2201427554b40c6e130f2b272b9e37c736d194a29ef9f62bdee",
+      "bytes": 3218,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_rederive2/extra.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_rederive2/extra.py",
+      "sha256": "f1fc7e5617c5e046848e495020e77cc28e759c384b035cdde2ad108c69570e33",
+      "bytes": 3945,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_rederive2/partb.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_rederive2/partb.py",
+      "sha256": "a9b1423c56bfc72383e27c1a5fa82c25a940f31098198b64ebac6c121393e715",
+      "bytes": 5357,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_rederive2/pool_mix.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_rederive2/pool_mix.py",
+      "sha256": "3589dfb783d81c5d08117bfb044114a289d1bb922aafbad0ee5b8a8193d97ed8",
+      "bytes": 6618,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_rederive2/tiny.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_rederive2/tiny.py",
+      "sha256": "242ea6cc8e65c23dbd9e9acd6c3dc539865829c72027dae96c03607b06178195",
+      "bytes": 7334,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_consistency2/boot_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_consistency2/boot_check.py",
+      "sha256": "ce382cdf3362990c694acf8d320e5af7ef3d7498bac7693f65bce3a7ed121df9",
+      "bytes": 9268,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_consistency2/boot_out.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_consistency2/boot_out.txt",
+      "sha256": "a439f2993b3752f233ca04b4e5dcc8ba454048ee41075d4f2650d4aa3fa7a926",
+      "bytes": 4793,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_consistency2/example_class_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_consistency2/example_class_check.py",
+      "sha256": "3f1dade11c3fee33827e1ade028780b690f1bfe9d211eb3aba831a4a1ca969a9",
+      "bytes": 1367,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_consistency2/fit4_out.txt",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_consistency2/fit4_out.txt",
+      "sha256": "c065d7bcacc0d3a7d81a1150f8937c9f53d7ef8199acd1ff569b520b1b94a775",
+      "bytes": 2792,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_consistency2/fix_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_consistency2/fix_check.py",
+      "sha256": "fc177a33c29bb0f665832b64a96360692a196eb3d558839acecc07ec8cf85cd6",
+      "bytes": 1473,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_consistency2/hardneg_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_consistency2/hardneg_check.py",
+      "sha256": "bce59920549f0bbba252f52dbeda3875a2c19df37732d4f16792e2d52f72ea18",
+      "bytes": 5898,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/v2check_consistency2/tiny_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/v2check_consistency2/tiny_check.py",
+      "sha256": "2ecdf766f0e36bcbbf557b522aaf99f4f1780d3d49a9e9af7a81749852bde1bc",
+      "bytes": 2729,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/rederive_lens/big.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/rederive_lens/big.py",
+      "sha256": "9e5e402d8069d72a890a600beaf1972c99543ef6a99bd615ae97bb883903f9c2",
+      "bytes": 8361,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/rederive_lens/core.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/rederive_lens/core.py",
+      "sha256": "c1809ca79ca11067c90399c2fe66c7366d11e009f5299bd3707a55f1abe428cc",
+      "bytes": 8197,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/rederive_lens/e_voice.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/rederive_lens/e_voice.py",
+      "sha256": "b1f3bca47e4df40020dbfe252f71e9c6807cbd52aa7277928d8f86aa2314a013",
+      "bytes": 6367,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/rederive_lens/f_rel.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/rederive_lens/f_rel.py",
+      "sha256": "0ff8405a8caf325a3c5ca92f6f58169267501812e9ee1779ac0496f7de20d6b3",
+      "bytes": 4323,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/rederive_lens/tiny.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/rederive_lens/tiny.py",
+      "sha256": "f5b7612628a51dae8341ababc1b3207206676b90a6ab18964bd861350a620738",
+      "bytes": 6720,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/d_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/d_check.py",
+      "sha256": "73b50662914fb8aa9b3c0c8b4666c91c91e8555446029842630ddd6a2b56fb92",
+      "bytes": 3984,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/h4_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/h4_check.py",
+      "sha256": "f5f36c256e91d5d133123dbdfd3a9534fda872aae269f9e30dfa8ce5eb83659e",
+      "bytes": 3190,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/lp/alphabet.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/lp/alphabet.py",
+      "sha256": "2288a63256375a5b8ccf1a6def135db10ef87ffa7264bf1656ccda4ce499e27c",
+      "bytes": 1044,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/lp/letter_prior.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/lp/letter_prior.py",
+      "sha256": "03822730609b9694466cc02aff889ea32a52231878d52cbf47dcc38020bba528",
+      "bytes": 5270,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/pool_checks.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/pool_checks.py",
+      "sha256": "9726ed469d393a8b588f702125bfd77a2e5339b049836d535fbf68c741844a38",
+      "bytes": 12648,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/pool_checks2.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/pool_checks2.py",
+      "sha256": "a7947874b2207a5d84314b8882ca99abbc1af6c5e6faf304606af88489dcd55b",
+      "bytes": 8521,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/pool_checks3.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/pool_checks3.py",
+      "sha256": "b1db550785c269f7bece1bc4d7cd428e422c209ed7da7c06725a93af77bb9b93",
+      "bytes": 5464,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/pool_checks4.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/pool_checks4.py",
+      "sha256": "c5d174b03480bf5ab612bd1920b51b2e0855462ca8bb299968837cde69519499",
+      "bytes": 7473,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/switch_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/switch_check.py",
+      "sha256": "41a7a6b8774fde3779d2a4c74161d36b30c1715e80bbb98d29e8720590817bea",
+      "bytes": 3312,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/switch_check_pers.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/switch_check_pers.py",
+      "sha256": "0d8d0687c5bbba24189d4a3f7b57957a9b08218b575d811c4adbd70663b3e9fe",
+      "bytes": 3227,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/adv_logic/tiny.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/adv_logic/tiny.py",
+      "sha256": "cb0b3e007ad13a96b2ad9e9e972fd1dd83100b730a7eb1ffb0d2088ccd0bd3f0",
+      "bytes": 5365,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/cold_reader_check/chk.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/cold_reader_check/chk.py",
+      "sha256": "c576f84e6fba224e625fb034d3c11fd46ae2c854774d592e7c92b0dace70ff61",
+      "bytes": 3125,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/cold_reader_check/chk2.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/cold_reader_check/chk2.py",
+      "sha256": "7515e7441620ce7c5d506065152ef2b151742c8c6f7a739ad457388bd3c9522f",
+      "bytes": 1630,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/proposal_ref/fit_check3.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/proposal_ref/fit_check3.py",
+      "sha256": "024c581b37a7c5af5da7737f46392579c75867af22c44f517cc7472eb75f4757",
+      "bytes": 3670,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/proposal_ref/fit_check4.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/proposal_ref/fit_check4.py",
+      "sha256": "272be43d19b8c75dc2b438f11d3218007b6913fd7a0b13a0da2818f3835183fe",
+      "bytes": 6962,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/proposal_ref/ref.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/proposal_ref/ref.py",
+      "sha256": "6384ccb08d89334a4ee6f6e0c10b7f0892ac2b8cfeb817d69d758cc2bca0b743",
+      "bytes": 4936,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/proposal_ref/ref2.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/proposal_ref/ref2.py",
+      "sha256": "69eaef8796a0fcad58be40d04ac6685cb5f3305351765f4f195d34d6253b9108",
+      "bytes": 14982,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_mech/c1_conservative.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_mech/c1_conservative.py",
+      "sha256": "337be4ee38af385fadc7a4fedea1a0ec2b1109a1f11e05470dd2bc87b62bf1e9",
+      "bytes": 3110,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_mech/c2_structure.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_mech/c2_structure.py",
+      "sha256": "c8a2cb44ced5affa65df7d4f2b3753e35437cc745e2b6e7f54480c8bcff556c9",
+      "bytes": 4638,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_mech/c3_memory.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_mech/c3_memory.py",
+      "sha256": "6153c5e0cbe74861f2e816c6b9d5d3cd6910585e3a3bac37155d72b3f908205a",
+      "bytes": 4351,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_mech/c4_bpc.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_mech/c4_bpc.py",
+      "sha256": "0b30c88f43ed366f9c5e66a934197f2fe33d0be6a1c1dab4cc2a1764c910961e",
+      "bytes": 1879,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_evidence/fit_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_evidence/fit_check.py",
+      "sha256": "e408b338ae914d5d5c21643d79f4281882fb0e7a9e7483da0ff5fb19bce1d712",
+      "bytes": 5000,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_evidence/fit_check2.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_evidence/fit_check2.py",
+      "sha256": "0288df402f8b4da524fd4a63b88b0a180fd22ee1d6d12e64dc8bedd1aa92a01c",
+      "bytes": 4951,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_evidence/unit_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_evidence/unit_check.py",
+      "sha256": "2c83d74577da3ee2434d01caa35b7477b04b46199060794bed857f8595d02791",
+      "bytes": 2489,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_build/fit_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_build/fit_check.py",
+      "sha256": "7cb58f89a21de3c71a80d646ee15fb02248c313927dc77e0e2ea34db89f2657d",
+      "bytes": 7096,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/critic_build/frames_check.py",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/critic_build/frames_check.py",
+      "sha256": "398d6cca336f1971cc9834b842a2805cf45ef5b31f57a50e5d8f3ee31ec98a7d",
+      "bytes": 3665,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/all.json",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/all.json",
+      "sha256": "67356b008ac2430a17444187d49e4910a0619e90ae044cd00acfc81c5e986bf0",
+      "bytes": 250281,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/critique_build.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/critique_build.md",
+      "sha256": "ef3524485f9d4cdfbcd0a219ae566d5d696c81bb7f1b5e2e8d162baf4c01aac3",
+      "bytes": 7808,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/critique_evidence.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/critique_evidence.md",
+      "sha256": "ae3da0ecf73aed2060ee9395b027061c7eed2d1b9aec74b130a0b02c86dce41f",
+      "bytes": 7322,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/critique_mechanism.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/critique_mechanism.md",
+      "sha256": "7ad84bb948c8832452d9f19b0569f964956a6d633b1b0ce907b2abe0d6d18094",
+      "bytes": 6153,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/design_conservative.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/design_conservative.md",
+      "sha256": "d020e2b9374a2791cbd2dd6eb8e84b0397444920b89a6084a7d5e25e201eb0d3",
+      "bytes": 9811,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/design_memory.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/design_memory.md",
+      "sha256": "986cd8a1bbc23d49e1e087c5d85efc24a04bcdef71bcea72a86aaa1981a14c7b",
+      "bytes": 8690,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/design_structure.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/design_structure.md",
+      "sha256": "d72e763f0c40c4f8960402d6e8fc62008d1dffa50266fba80ce4cc92484cbdd8",
+      "bytes": 9295,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/research_empirical.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/research_empirical.md",
+      "sha256": "60c169be74d6d82366a2f5d9ad6aca2c08dc172b1db3f8c8258078f4ae2a595b",
+      "bytes": 11371,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/research_literature.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/research_literature.md",
+      "sha256": "44d69725c5b4f66f6acfed609e919061805d01ba49be8ac990cc55e32f87b8fb",
+      "bytes": 23434,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/research_megahal_mistakes.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/research_megahal_mistakes.md",
+      "sha256": "3bb21e28e509c78ee0a38b94c3e9e6a453876fb4a85fe79734878f536d1f7852",
+      "bytes": 26896,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/research_mercy_lessons.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/research_mercy_lessons.md",
+      "sha256": "8454dc4191dc8f3def6ac56c29bd1dd4dcba4f633045b8d626a01b8d16afd469",
+      "bytes": 25788,
+      "role": "evidence only"
+    },
+    {
+      "file": "oracles/evidence/wf_out/research_reusable_code.md",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/scratchpad/wf_out/research_reusable_code.md",
+      "sha256": "01d3573e5a0f202a0c6757bcf110e2eb2de1e3f92ceb756e4ccd16d7c7e62e94",
+      "bytes": 25190,
+      "role": "evidence only"
+    }
+  ]
+}

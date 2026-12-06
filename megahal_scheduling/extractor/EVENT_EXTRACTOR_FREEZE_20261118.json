@@ -1,0 +1,36 @@
+{
+  "sha256": {
+    "EXTRACTOR_DIALOGUES_20261118.json": "a7415c2b5ed7cc0c6ee601b9d63c5068008b15dad8d924d8b39c49bd53346cfa",
+    "EVENT_EXTRACTOR_WEIGHTS_20261118.json": "5408a9d8be7c9fbfbd99af9e9f0a3e9bba4c98b402db56bee106a2a30890b7a4",
+    "SPAN_RANKER_WEIGHTS_20261118.json": "67da8954aa52a3b18343b0ba2cf8620a6230449dc1a86755075efa1973ca98cc",
+    "STANCE_FIXTURES_20261118.json": "28a8a0bcfcc5a882f9ddfc3b20cabdfabc9aca78ec76d651b04cade76afd79b6",
+    "EVENT_EXTRACTOR_PROTOCOL_20261118.md": "bd3b53e5509b0c36c8c42f6b1bf3fe501b3c58b125971642bf37e9e91a4d0ad0",
+    "event_extractor.py": "2054d58468d79fd93bf3d9c4e885e6da2ffcfabbe7a70ceec5a009e852e50813",
+    "fit_extractor.py": "4cbf044cc9326dcbb319f431217b7f5ba9fdc7572c702c7813c7e72e77a8c855",
+    "run_extractor_test.py": "5a8b6bef4e125e9b64f5287ef667c5d9eca6234ba29379dc01830919de12bd4a",
+    "span_ranker.py": "c51b7ceb86f1d189bf5a1451268005a0fe0532d4221768c9f4736a94782e1289",
+    "event_query.py": "9ffecb0c462c159daf1c3502f31262bc66efa1638a21423ce26c8efe7f0a78c9",
+    "mercy_reader/answer_types.py": "648eb84e09d70beadee7bf38f3f9916f6f6778d8385a43a1ac9c5e7cd2541602",
+    "mercy_reader/config.py": "15f30c8f0a122cd712ab2ccdad37e8e7a44e73d12e9a0ea6a07a8f4172730940",
+    "mercy_reader/read.py": "62a38972f66b503a49368a27dbee3c4056192e23c1154da6394d2767d4800ba8",
+    "mercy_reader/vendor/__init__.py": "6eb3b6ee6445a34fe4ceff449950419fc1fa5558213bd69fb36a98dc73be9737",
+    "mercy_reader/vendor/bm25.py": "c312e053dfea730a61710422ca0d8b6c96e85c88365decdcc48f0630a927530a",
+    "mercy_reader/vendor/text.py": "e7ed68b56294dd20ccec54efe67611ea1c701b6fd79eb2ca91791cb93e429f34"
+  },
+  "qa_srl_original_source": "https://qasrl.org/data/qasrl-v2.tar",
+  "qa_srl_gzip_sha256": {
+    "train.jsonl.gz": "836676f1dd6722fd299baa13a19654ab0d6ee9c49f15fedb8c2047d9ac935470",
+    "dev.jsonl.gz": "c186acf2bfd4a211ed1ff31bbae4fbe39c53f9a4d5c802c942e716c53baed1bb"
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "spacy": "3.8.18",
+    "en_core_web_sm": "3.8.0",
+    "numpy": "2.3.2"
+  },
+  "fitting": {
+    "scikit_learn": "1.7.2",
+    "scipy": "1.16.3",
+    "openblas_num_threads": 1
+  }
+}

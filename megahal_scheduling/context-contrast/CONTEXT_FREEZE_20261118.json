@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "CONTEXT_PAIRS_20261118.json": "df82273744f5dd414f9bfa0a96dade3fd667d63027fa257cef819dd6c22b6370",
+    "CONTEXT_PROTOCOL_20261118.md": "5bd44768bf8715793e2fed7edbc143d4fdb8761be99b908f8c009f018ba19fe2",
+    "run_context_test.py": "a9b9b6d4f68e2b86f2b9bd6a3835fc0370d06645a3a79f0c76f5591140f124cf"
+  },
+  "runtime": {
+    "conversation.py": "406c0ddfcbf4a13938d896706f99135fdc33e7ea129161fc994412732594274b",
+    "event_extractor.py": "2054d58468d79fd93bf3d9c4e885e6da2ffcfabbe7a70ceec5a009e852e50813",
+    "event_query.py": "9ffecb0c462c159daf1c3502f31262bc66efa1638a21423ce26c8efe7f0a78c9",
+    "span_ranker.py": "c51b7ceb86f1d189bf5a1451268005a0fe0532d4221768c9f4736a94782e1289",
+    "EVENT_EXTRACTOR_WEIGHTS_20261118.json": "5408a9d8be7c9fbfbd99af9e9f0a3e9bba4c98b402db56bee106a2a30890b7a4",
+    "mercy_reader/read.py": "62a38972f66b503a49368a27dbee3c4056192e23c1154da6394d2767d4800ba8",
+    "mercy_reader/config.py": "15f30c8f0a122cd712ab2ccdad37e8e7a44e73d12e9a0ea6a07a8f4172730940",
+    "mercy_reader/answer_types.py": "648eb84e09d70beadee7bf38f3f9916f6f6778d8385a43a1ac9c5e7cd2541602",
+    "mercy_reader/vendor/__init__.py": "6eb3b6ee6445a34fe4ceff449950419fc1fa5558213bd69fb36a98dc73be9737",
+    "mercy_reader/vendor/bm25.py": "c312e053dfea730a61710422ca0d8b6c96e85c88365decdcc48f0630a927530a",
+    "mercy_reader/vendor/text.py": "e7ed68b56294dd20ccec54efe67611ea1c701b6fd79eb2ca91791cb93e429f34"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "spacy": "3.8.18",
+    "en_core_web_sm": "3.8.0",
+    "numpy": "2.3.2"
+  }
+}

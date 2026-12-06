@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "train/occurred/0/0",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The mechanic replaced the hinge on Tuesday.",
+    "trigger": {
+      "start": 13,
+      "text": "replaced"
+    }
+  },
+  {
+    "id": "train/occurred/0/1",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The guide visited the tower at noon.",
+    "trigger": {
+      "start": 10,
+      "text": "visited"
+    }
+  },
+  {
+    "id": "train/occurred/0/2",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The crew moved the cabinets on Friday.",
+    "trigger": {
+      "start": 9,
+      "text": "moved"
+    }
+  },
+  {
+    "id": "train/occurred/0/3",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The gardener trimmed the hedge at sunrise.",
+    "trigger": {
+      "start": 13,
+      "text": "trimmed"
+    }
+  },
+  {
+    "id": "train/occurred/0/4",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The nurse checked the chart at midnight.",
+    "trigger": {
+      "start": 10,
+      "text": "checked"
+    }
+  },
+  {
+    "id": "train/occurred/0/5",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The artist unveiled the mural on Monday.",
+    "trigger": {
+      "start": 11,
+      "text": "unveiled"
+    }
+  },
+  {
+    "id": "train/occurred/0/6",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The surveyor measured the lot at dusk.",
+    "trigger": {
+      "start": 13,
+      "text": "measured"
+    }
+  },
+  {
+    "id": "train/occurred/0/7",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The clerk delivered the notice in the morning.",
+    "trigger": {
+      "start": 10,
+      "text": "delivered"
+    }
+  },
+  {
+    "id": "train/occurred/0/8",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The baker cooled the bread in the kitchen.",
+    "trigger": {
+      "start": 10,
+      "text": "cooled"
+    }
+  },
+  {
+    "id": "train/occurred/0/9",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The keeper unlocked the gate at ten.",
+    "trigger": {
+      "start": 11,
+      "text": "unlocked"
+    }
+  },
+  {
+    "id": "train/occurred/0/10",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The inspector surveyed the bridge on Wednesday.",
+    "trigger": {
+      "start": 14,
+      "text": "surveyed"
+    }
+  },
+  {
+    "id": "train/occurred/0/11",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The diver opened the valve at the dock.",
+    "trigger": {
+      "start": 10,
+      "text": "opened"
+    }
+  },
+  {
+    "id": "train/occurred/1/0",
+    "split": "train",
+    "stance": "occurred",
+    "text": "On Tuesday, the mechanic replaced the hinge.",
+    "trigger": {
+      "start": 25,
+      "text": "replaced"
+    }
+  },
+  {
+    "id": "train/occurred/1/1",
+    "split": "train",
+    "stance": "occurred",
+    "text": "At noon, the guide visited the tower.",
+    "trigger": {
+      "start": 19,
+      "text": "visited"
+    }
+  },
+  {
+    "id": "train/occurred/1/2",
+    "split": "train",
+    "stance": "occurred",
+    "text": "On Friday, the crew moved the cabinets.",
+    "trigger": {
+      "start": 20,
+      "text": "moved"
+    }
+  },
+  {
+    "id": "train/occurred/1/3",
+    "split": "train",
+    "stance": "occurred",
+    "text": "At sunrise, the gardener trimmed the hedge.",
+    "trigger": {
+      "start": 25,
+      "text": "trimmed"
+    }
+  },
+  {
+    "id": "train/occurred/1/4",
+    "split": "train",
+    "stance": "occurred",
+    "text": "At midnight, the nurse checked the chart.",
+    "trigger": {
+      "start": 23,
+      "text": "checked"
+    }
+  },
+  {
+    "id": "train/occurred/1/5",
+    "split": "train",
+    "stance": "occurred",
+    "text": "On Monday, the artist unveiled the mural.",
+    "trigger": {
+      "start": 22,
+      "text": "unveiled"
+    }
+  },
+  {
+    "id": "train/occurred/1/6",
+    "split": "train",
+    "stance": "occurred",
+    "text": "At dusk, the surveyor measured the lot.",
+    "trigger": {
+      "start": 22,
+      "text": "measured"
+    }
+  },
+  {
+    "id": "train/occurred/1/7",
+    "split": "train",
+    "stance": "occurred",
+    "text": "In the morning, the clerk delivered the notice.",
+    "trigger": {
+      "start": 26,
+      "text": "delivered"
+    }
+  },
+  {
+    "id": "train/occurred/1/8",
+    "split": "train",
+    "stance": "occurred",
+    "text": "In the kitchen, the baker cooled the bread.",
+    "trigger": {
+      "start": 26,
+      "text": "cooled"
+    }
+  },
+  {
+    "id": "train/occurred/1/9",
+    "split": "train",
+    "stance": "occurred",
+    "text": "At ten, the keeper unlocked the gate.",
+    "trigger": {
+      "start": 19,
+      "text": "unlocked"
+    }
+  },
+  {
+    "id": "train/occurred/1/10",
+    "split": "train",
+    "stance": "occurred",
+    "text": "On Wednesday, the inspector surveyed the bridge.",
+    "trigger": {
+      "start": 28,
+      "text": "surveyed"
+    }
+  },
+  {
+    "id": "train/occurred/1/11",
+    "split": "train",
+    "stance": "occurred",
+    "text": "At the dock, the diver opened the valve.",
+    "trigger": {
+      "start": 23,
+      "text": "opened"
+    }
+  },
+  {
+    "id": "train/occurred/2/0",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the mechanic replaced the hinge on Tuesday.",
+    "trigger": {
+      "start": 41,
+      "text": "replaced"
+    }
+  },
+  {
+    "id": "train/occurred/2/1",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the guide visited the tower at noon.",
+    "trigger": {
+      "start": 38,
+      "text": "visited"
+    }
+  },
+  {
+    "id": "train/occurred/2/2",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the crew moved the cabinets on Friday.",
+    "trigger": {
+      "start": 37,
+      "text": "moved"
+    }
+  },
+  {
+    "id": "train/occurred/2/3",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the gardener trimmed the hedge at sunrise.",
+    "trigger": {
+      "start": 41,
+      "text": "trimmed"
+    }
+  },
+  {
+    "id": "train/occurred/2/4",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the nurse checked the chart at midnight.",
+    "trigger": {
+      "start": 38,
+      "text": "checked"
+    }
+  },
+  {
+    "id": "train/occurred/2/5",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the artist unveiled the mural on Monday.",
+    "trigger": {
+      "start": 39,
+      "text": "unveiled"
+    }
+  },
+  {
+    "id": "train/occurred/2/6",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the surveyor measured the lot at dusk.",
+    "trigger": {
+      "start": 41,
+      "text": "measured"
+    }
+  },
+  {
+    "id": "train/occurred/2/7",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the clerk delivered the notice in the morning.",
+    "trigger": {
+      "start": 38,
+      "text": "delivered"
+    }
+  },
+  {
+    "id": "train/occurred/2/8",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the baker cooled the bread in the kitchen.",
+    "trigger": {
+      "start": 38,
+      "text": "cooled"
+    }
+  },
+  {
+    "id": "train/occurred/2/9",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the keeper unlocked the gate at ten.",
+    "trigger": {
+      "start": 39,
+      "text": "unlocked"
+    }
+  },
+  {
+    "id": "train/occurred/2/10",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the inspector surveyed the bridge on Wednesday.",
+    "trigger": {
+      "start": 42,
+      "text": "surveyed"
+    }
+  },
+  {
+    "id": "train/occurred/2/11",
+    "split": "train",
+    "stance": "occurred",
+    "text": "The observer confirmed that the diver opened the valve at the dock.",
+    "trigger": {
+      "start": 38,
+      "text": "opened"
+    }
+  },
+  {
+    "id": "train/expected/0/0",
+    "split": "train",
+    "stance": "expected",
+    "text": "The mechanic expected to replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 25,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/expected/0/1",
+    "split": "train",
+    "stance": "expected",
+    "text": "The guide expected to visit the tower at noon.",
+    "trigger": {
+      "start": 22,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/expected/0/2",
+    "split": "train",
+    "stance": "expected",
+    "text": "The crew expected to move the cabinets on Friday.",
+    "trigger": {
+      "start": 21,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/expected/0/3",
+    "split": "train",
+    "stance": "expected",
+    "text": "The gardener expected to trim the hedge at sunrise.",
+    "trigger": {
+      "start": 25,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/expected/0/4",
+    "split": "train",
+    "stance": "expected",
+    "text": "The nurse expected to check the chart at midnight.",
+    "trigger": {
+      "start": 22,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/expected/0/5",
+    "split": "train",
+    "stance": "expected",
+    "text": "The artist expected to unveil the mural on Monday.",
+    "trigger": {
+      "start": 23,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/expected/0/6",
+    "split": "train",
+    "stance": "expected",
+    "text": "The surveyor expected to measure the lot at dusk.",
+    "trigger": {
+      "start": 25,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/expected/0/7",
+    "split": "train",
+    "stance": "expected",
+    "text": "The clerk expected to deliver the notice in the morning.",
+    "trigger": {
+      "start": 22,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/expected/0/8",
+    "split": "train",
+    "stance": "expected",
+    "text": "The baker expected to cool the bread in the kitchen.",
+    "trigger": {
+      "start": 22,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/expected/0/9",
+    "split": "train",
+    "stance": "expected",
+    "text": "The keeper expected to unlock the gate at ten.",
+    "trigger": {
+      "start": 23,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/expected/0/10",
+    "split": "train",
+    "stance": "expected",
+    "text": "The inspector expected to survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 26,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/expected/0/11",
+    "split": "train",
+    "stance": "expected",
+    "text": "The diver expected to open the valve at the dock.",
+    "trigger": {
+      "start": 22,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/expected/1/0",
+    "split": "train",
+    "stance": "expected",
+    "text": "The mechanic was expected to replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 29,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/expected/1/1",
+    "split": "train",
+    "stance": "expected",
+    "text": "The guide was expected to visit the tower at noon.",
+    "trigger": {
+      "start": 26,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/expected/1/2",
+    "split": "train",
+    "stance": "expected",
+    "text": "The crew was expected to move the cabinets on Friday.",
+    "trigger": {
+      "start": 25,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/expected/1/3",
+    "split": "train",
+    "stance": "expected",
+    "text": "The gardener was expected to trim the hedge at sunrise.",
+    "trigger": {
+      "start": 29,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/expected/1/4",
+    "split": "train",
+    "stance": "expected",
+    "text": "The nurse was expected to check the chart at midnight.",
+    "trigger": {
+      "start": 26,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/expected/1/5",
+    "split": "train",
+    "stance": "expected",
+    "text": "The artist was expected to unveil the mural on Monday.",
+    "trigger": {
+      "start": 27,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/expected/1/6",
+    "split": "train",
+    "stance": "expected",
+    "text": "The surveyor was expected to measure the lot at dusk.",
+    "trigger": {
+      "start": 29,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/expected/1/7",
+    "split": "train",
+    "stance": "expected",
+    "text": "The clerk was expected to deliver the notice in the morning.",
+    "trigger": {
+      "start": 26,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/expected/1/8",
+    "split": "train",
+    "stance": "expected",
+    "text": "The baker was expected to cool the bread in the kitchen.",
+    "trigger": {
+      "start": 26,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/expected/1/9",
+    "split": "train",
+    "stance": "expected",
+    "text": "The keeper was expected to unlock the gate at ten.",
+    "trigger": {
+      "start": 27,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/expected/1/10",
+    "split": "train",
+    "stance": "expected",
+    "text": "The inspector was expected to survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 30,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/expected/1/11",
+    "split": "train",
+    "stance": "expected",
+    "text": "The diver was expected to open the valve at the dock.",
+    "trigger": {
+      "start": 26,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/expected/2/0",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the mechanic would replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 49,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/expected/2/1",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the guide would visit the tower at noon.",
+    "trigger": {
+      "start": 46,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/expected/2/2",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the crew would move the cabinets on Friday.",
+    "trigger": {
+      "start": 45,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/expected/2/3",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the gardener would trim the hedge at sunrise.",
+    "trigger": {
+      "start": 49,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/expected/2/4",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the nurse would check the chart at midnight.",
+    "trigger": {
+      "start": 46,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/expected/2/5",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the artist would unveil the mural on Monday.",
+    "trigger": {
+      "start": 47,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/expected/2/6",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the surveyor would measure the lot at dusk.",
+    "trigger": {
+      "start": 49,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/expected/2/7",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the clerk would deliver the notice in the morning.",
+    "trigger": {
+      "start": 46,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/expected/2/8",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the baker would cool the bread in the kitchen.",
+    "trigger": {
+      "start": 46,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/expected/2/9",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the keeper would unlock the gate at ten.",
+    "trigger": {
+      "start": 47,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/expected/2/10",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the inspector would survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 50,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/expected/2/11",
+    "split": "train",
+    "stance": "expected",
+    "text": "The observer anticipated that the diver would open the valve at the dock.",
+    "trigger": {
+      "start": 46,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/planned/0/0",
+    "split": "train",
+    "stance": "planned",
+    "text": "The mechanic planned to replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 24,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/planned/0/1",
+    "split": "train",
+    "stance": "planned",
+    "text": "The guide planned to visit the tower at noon.",
+    "trigger": {
+      "start": 21,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/planned/0/2",
+    "split": "train",
+    "stance": "planned",
+    "text": "The crew planned to move the cabinets on Friday.",
+    "trigger": {
+      "start": 20,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/planned/0/3",
+    "split": "train",
+    "stance": "planned",
+    "text": "The gardener planned to trim the hedge at sunrise.",
+    "trigger": {
+      "start": 24,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/planned/0/4",
+    "split": "train",
+    "stance": "planned",
+    "text": "The nurse planned to check the chart at midnight.",
+    "trigger": {
+      "start": 21,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/planned/0/5",
+    "split": "train",
+    "stance": "planned",
+    "text": "The artist planned to unveil the mural on Monday.",
+    "trigger": {
+      "start": 22,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/planned/0/6",
+    "split": "train",
+    "stance": "planned",
+    "text": "The surveyor planned to measure the lot at dusk.",
+    "trigger": {
+      "start": 24,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/planned/0/7",
+    "split": "train",
+    "stance": "planned",
+    "text": "The clerk planned to deliver the notice in the morning.",
+    "trigger": {
+      "start": 21,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/planned/0/8",
+    "split": "train",
+    "stance": "planned",
+    "text": "The baker planned to cool the bread in the kitchen.",
+    "trigger": {
+      "start": 21,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/planned/0/9",
+    "split": "train",
+    "stance": "planned",
+    "text": "The keeper planned to unlock the gate at ten.",
+    "trigger": {
+      "start": 22,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/planned/0/10",
+    "split": "train",
+    "stance": "planned",
+    "text": "The inspector planned to survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 25,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/planned/0/11",
+    "split": "train",
+    "stance": "planned",
+    "text": "The diver planned to open the valve at the dock.",
+    "trigger": {
+      "start": 21,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/planned/1/0",
+    "split": "train",
+    "stance": "planned",
+    "text": "The mechanic intended to replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 25,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/planned/1/1",
+    "split": "train",
+    "stance": "planned",
+    "text": "The guide intended to visit the tower at noon.",
+    "trigger": {
+      "start": 22,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/planned/1/2",
+    "split": "train",
+    "stance": "planned",
+    "text": "The crew intended to move the cabinets on Friday.",
+    "trigger": {
+      "start": 21,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/planned/1/3",
+    "split": "train",
+    "stance": "planned",
+    "text": "The gardener intended to trim the hedge at sunrise.",
+    "trigger": {
+      "start": 25,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/planned/1/4",
+    "split": "train",
+    "stance": "planned",
+    "text": "The nurse intended to check the chart at midnight.",
+    "trigger": {
+      "start": 22,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/planned/1/5",
+    "split": "train",
+    "stance": "planned",
+    "text": "The artist intended to unveil the mural on Monday.",
+    "trigger": {
+      "start": 23,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/planned/1/6",
+    "split": "train",
+    "stance": "planned",
+    "text": "The surveyor intended to measure the lot at dusk.",
+    "trigger": {
+      "start": 25,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/planned/1/7",
+    "split": "train",
+    "stance": "planned",
+    "text": "The clerk intended to deliver the notice in the morning.",
+    "trigger": {
+      "start": 22,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/planned/1/8",
+    "split": "train",
+    "stance": "planned",
+    "text": "The baker intended to cool the bread in the kitchen.",
+    "trigger": {
+      "start": 22,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/planned/1/9",
+    "split": "train",
+    "stance": "planned",
+    "text": "The keeper intended to unlock the gate at ten.",
+    "trigger": {
+      "start": 23,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/planned/1/10",
+    "split": "train",
+    "stance": "planned",
+    "text": "The inspector intended to survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 26,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/planned/1/11",
+    "split": "train",
+    "stance": "planned",
+    "text": "The diver intended to open the valve at the dock.",
+    "trigger": {
+      "start": 22,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/planned/2/0",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the mechanic to replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 40,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/planned/2/1",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the guide to visit the tower at noon.",
+    "trigger": {
+      "start": 37,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/planned/2/2",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the crew to move the cabinets on Friday.",
+    "trigger": {
+      "start": 36,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/planned/2/3",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the gardener to trim the hedge at sunrise.",
+    "trigger": {
+      "start": 40,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/planned/2/4",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the nurse to check the chart at midnight.",
+    "trigger": {
+      "start": 37,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/planned/2/5",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the artist to unveil the mural on Monday.",
+    "trigger": {
+      "start": 38,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/planned/2/6",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the surveyor to measure the lot at dusk.",
+    "trigger": {
+      "start": 40,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/planned/2/7",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the clerk to deliver the notice in the morning.",
+    "trigger": {
+      "start": 37,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/planned/2/8",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the baker to cool the bread in the kitchen.",
+    "trigger": {
+      "start": 37,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/planned/2/9",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the keeper to unlock the gate at ten.",
+    "trigger": {
+      "start": 38,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/planned/2/10",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the inspector to survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 41,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/planned/2/11",
+    "split": "train",
+    "stance": "planned",
+    "text": "The schedule called for the diver to open the valve at the dock.",
+    "trigger": {
+      "start": 37,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/possible/0/0",
+    "split": "train",
+    "stance": "possible",
+    "text": "The mechanic might replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 19,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/possible/0/1",
+    "split": "train",
+    "stance": "possible",
+    "text": "The guide might visit the tower at noon.",
+    "trigger": {
+      "start": 16,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/possible/0/2",
+    "split": "train",
+    "stance": "possible",
+    "text": "The crew might move the cabinets on Friday.",
+    "trigger": {
+      "start": 15,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/possible/0/3",
+    "split": "train",
+    "stance": "possible",
+    "text": "The gardener might trim the hedge at sunrise.",
+    "trigger": {
+      "start": 19,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/possible/0/4",
+    "split": "train",
+    "stance": "possible",
+    "text": "The nurse might check the chart at midnight.",
+    "trigger": {
+      "start": 16,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/possible/0/5",
+    "split": "train",
+    "stance": "possible",
+    "text": "The artist might unveil the mural on Monday.",
+    "trigger": {
+      "start": 17,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/possible/0/6",
+    "split": "train",
+    "stance": "possible",
+    "text": "The surveyor might measure the lot at dusk.",
+    "trigger": {
+      "start": 19,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/possible/0/7",
+    "split": "train",
+    "stance": "possible",
+    "text": "The clerk might deliver the notice in the morning.",
+    "trigger": {
+      "start": 16,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/possible/0/8",
+    "split": "train",
+    "stance": "possible",
+    "text": "The baker might cool the bread in the kitchen.",
+    "trigger": {
+      "start": 16,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/possible/0/9",
+    "split": "train",
+    "stance": "possible",
+    "text": "The keeper might unlock the gate at ten.",
+    "trigger": {
+      "start": 17,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/possible/0/10",
+    "split": "train",
+    "stance": "possible",
+    "text": "The inspector might survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 20,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/possible/0/11",
+    "split": "train",
+    "stance": "possible",
+    "text": "The diver might open the valve at the dock.",
+    "trigger": {
+      "start": 16,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/possible/1/0",
+    "split": "train",
+    "stance": "possible",
+    "text": "The mechanic could replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 19,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/possible/1/1",
+    "split": "train",
+    "stance": "possible",
+    "text": "The guide could visit the tower at noon.",
+    "trigger": {
+      "start": 16,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/possible/1/2",
+    "split": "train",
+    "stance": "possible",
+    "text": "The crew could move the cabinets on Friday.",
+    "trigger": {
+      "start": 15,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/possible/1/3",
+    "split": "train",
+    "stance": "possible",
+    "text": "The gardener could trim the hedge at sunrise.",
+    "trigger": {
+      "start": 19,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/possible/1/4",
+    "split": "train",
+    "stance": "possible",
+    "text": "The nurse could check the chart at midnight.",
+    "trigger": {
+      "start": 16,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/possible/1/5",
+    "split": "train",
+    "stance": "possible",
+    "text": "The artist could unveil the mural on Monday.",
+    "trigger": {
+      "start": 17,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/possible/1/6",
+    "split": "train",
+    "stance": "possible",
+    "text": "The surveyor could measure the lot at dusk.",
+    "trigger": {
+      "start": 19,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/possible/1/7",
+    "split": "train",
+    "stance": "possible",
+    "text": "The clerk could deliver the notice in the morning.",
+    "trigger": {
+      "start": 16,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/possible/1/8",
+    "split": "train",
+    "stance": "possible",
+    "text": "The baker could cool the bread in the kitchen.",
+    "trigger": {
+      "start": 16,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/possible/1/9",
+    "split": "train",
+    "stance": "possible",
+    "text": "The keeper could unlock the gate at ten.",
+    "trigger": {
+      "start": 17,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/possible/1/10",
+    "split": "train",
+    "stance": "possible",
+    "text": "The inspector could survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 20,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/possible/1/11",
+    "split": "train",
+    "stance": "possible",
+    "text": "The diver could open the valve at the dock.",
+    "trigger": {
+      "start": 16,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/possible/2/0",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the mechanic will replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 38,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/possible/2/1",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the guide will visit the tower at noon.",
+    "trigger": {
+      "start": 35,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/possible/2/2",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the crew will move the cabinets on Friday.",
+    "trigger": {
+      "start": 34,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/possible/2/3",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the gardener will trim the hedge at sunrise.",
+    "trigger": {
+      "start": 38,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/possible/2/4",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the nurse will check the chart at midnight.",
+    "trigger": {
+      "start": 35,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/possible/2/5",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the artist will unveil the mural on Monday.",
+    "trigger": {
+      "start": 36,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/possible/2/6",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the surveyor will measure the lot at dusk.",
+    "trigger": {
+      "start": 38,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/possible/2/7",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the clerk will deliver the notice in the morning.",
+    "trigger": {
+      "start": 35,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/possible/2/8",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the baker will cool the bread in the kitchen.",
+    "trigger": {
+      "start": 35,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/possible/2/9",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the keeper will unlock the gate at ten.",
+    "trigger": {
+      "start": 36,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/possible/2/10",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the inspector will survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 39,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/possible/2/11",
+    "split": "train",
+    "stance": "possible",
+    "text": "It is possible that the diver will open the valve at the dock.",
+    "trigger": {
+      "start": 35,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/conditional/0/0",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the mechanic will replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 38,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/conditional/0/1",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the guide will visit the tower at noon.",
+    "trigger": {
+      "start": 35,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/conditional/0/2",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the crew will move the cabinets on Friday.",
+    "trigger": {
+      "start": 34,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/conditional/0/3",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the gardener will trim the hedge at sunrise.",
+    "trigger": {
+      "start": 38,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/conditional/0/4",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the nurse will check the chart at midnight.",
+    "trigger": {
+      "start": 35,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/conditional/0/5",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the artist will unveil the mural on Monday.",
+    "trigger": {
+      "start": 36,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/conditional/0/6",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the surveyor will measure the lot at dusk.",
+    "trigger": {
+      "start": 38,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/conditional/0/7",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the clerk will deliver the notice in the morning.",
+    "trigger": {
+      "start": 35,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/conditional/0/8",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the baker will cool the bread in the kitchen.",
+    "trigger": {
+      "start": 35,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/conditional/0/9",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the keeper will unlock the gate at ten.",
+    "trigger": {
+      "start": 36,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/conditional/0/10",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the inspector will survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 39,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/conditional/0/11",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the road clears, the diver will open the valve at the dock.",
+    "trigger": {
+      "start": 35,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/conditional/1/0",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The mechanic will replace the hinge on Tuesday if the permit arrives.",
+    "trigger": {
+      "start": 18,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/conditional/1/1",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The guide will visit the tower at noon if the permit arrives.",
+    "trigger": {
+      "start": 15,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/conditional/1/2",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The crew will move the cabinets on Friday if the permit arrives.",
+    "trigger": {
+      "start": 14,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/conditional/1/3",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The gardener will trim the hedge at sunrise if the permit arrives.",
+    "trigger": {
+      "start": 18,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/conditional/1/4",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The nurse will check the chart at midnight if the permit arrives.",
+    "trigger": {
+      "start": 15,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/conditional/1/5",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The artist will unveil the mural on Monday if the permit arrives.",
+    "trigger": {
+      "start": 16,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/conditional/1/6",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The surveyor will measure the lot at dusk if the permit arrives.",
+    "trigger": {
+      "start": 18,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/conditional/1/7",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The clerk will deliver the notice in the morning if the permit arrives.",
+    "trigger": {
+      "start": 15,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/conditional/1/8",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The baker will cool the bread in the kitchen if the permit arrives.",
+    "trigger": {
+      "start": 15,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/conditional/1/9",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The keeper will unlock the gate at ten if the permit arrives.",
+    "trigger": {
+      "start": 16,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/conditional/1/10",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The inspector will survey the bridge on Wednesday if the permit arrives.",
+    "trigger": {
+      "start": 19,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/conditional/1/11",
+    "split": "train",
+    "stance": "conditional",
+    "text": "The diver will open the valve at the dock if the permit arrives.",
+    "trigger": {
+      "start": 15,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/conditional/2/0",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the mechanic would replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 42,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/conditional/2/1",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the guide would visit the tower at noon.",
+    "trigger": {
+      "start": 39,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/conditional/2/2",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the crew would move the cabinets on Friday.",
+    "trigger": {
+      "start": 38,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/conditional/2/3",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the gardener would trim the hedge at sunrise.",
+    "trigger": {
+      "start": 42,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/conditional/2/4",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the nurse would check the chart at midnight.",
+    "trigger": {
+      "start": 39,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/conditional/2/5",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the artist would unveil the mural on Monday.",
+    "trigger": {
+      "start": 40,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/conditional/2/6",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the surveyor would measure the lot at dusk.",
+    "trigger": {
+      "start": 42,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/conditional/2/7",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the clerk would deliver the notice in the morning.",
+    "trigger": {
+      "start": 39,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/conditional/2/8",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the baker would cool the bread in the kitchen.",
+    "trigger": {
+      "start": 39,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/conditional/2/9",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the keeper would unlock the gate at ten.",
+    "trigger": {
+      "start": 40,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/conditional/2/10",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the inspector would survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 43,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/conditional/2/11",
+    "split": "train",
+    "stance": "conditional",
+    "text": "If the forecast holds, the diver would open the valve at the dock.",
+    "trigger": {
+      "start": 39,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/canceled/0/0",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The mechanic canceled the plan to replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 34,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/canceled/0/1",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The guide canceled the plan to visit the tower at noon.",
+    "trigger": {
+      "start": 31,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/canceled/0/2",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The crew canceled the plan to move the cabinets on Friday.",
+    "trigger": {
+      "start": 30,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/canceled/0/3",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The gardener canceled the plan to trim the hedge at sunrise.",
+    "trigger": {
+      "start": 34,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/canceled/0/4",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The nurse canceled the plan to check the chart at midnight.",
+    "trigger": {
+      "start": 31,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/canceled/0/5",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The artist canceled the plan to unveil the mural on Monday.",
+    "trigger": {
+      "start": 32,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/canceled/0/6",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The surveyor canceled the plan to measure the lot at dusk.",
+    "trigger": {
+      "start": 34,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/canceled/0/7",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The clerk canceled the plan to deliver the notice in the morning.",
+    "trigger": {
+      "start": 31,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/canceled/0/8",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The baker canceled the plan to cool the bread in the kitchen.",
+    "trigger": {
+      "start": 31,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/canceled/0/9",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The keeper canceled the plan to unlock the gate at ten.",
+    "trigger": {
+      "start": 32,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/canceled/0/10",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The inspector canceled the plan to survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 35,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/canceled/0/11",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The diver canceled the plan to open the valve at the dock.",
+    "trigger": {
+      "start": 31,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/canceled/1/0",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to replace the hinge on Tuesday was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/canceled/1/1",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to visit the tower at noon was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/canceled/1/2",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to move the cabinets on Friday was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/canceled/1/3",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to trim the hedge at sunrise was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/canceled/1/4",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to check the chart at midnight was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/canceled/1/5",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to unveil the mural on Monday was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/canceled/1/6",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to measure the lot at dusk was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/canceled/1/7",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to deliver the notice in the morning was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/canceled/1/8",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to cool the bread in the kitchen was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/canceled/1/9",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to unlock the gate at ten was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/canceled/1/10",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to survey the bridge on Wednesday was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/canceled/1/11",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The plan to open the valve at the dock was called off.",
+    "trigger": {
+      "start": 12,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/canceled/2/0",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to replace the hinge on Tuesday was scrapped by the mechanic.",
+    "trigger": {
+      "start": 16,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/canceled/2/1",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to visit the tower at noon was scrapped by the guide.",
+    "trigger": {
+      "start": 16,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/canceled/2/2",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to move the cabinets on Friday was scrapped by the crew.",
+    "trigger": {
+      "start": 16,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/canceled/2/3",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to trim the hedge at sunrise was scrapped by the gardener.",
+    "trigger": {
+      "start": 16,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/canceled/2/4",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to check the chart at midnight was scrapped by the nurse.",
+    "trigger": {
+      "start": 16,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/canceled/2/5",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to unveil the mural on Monday was scrapped by the artist.",
+    "trigger": {
+      "start": 16,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/canceled/2/6",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to measure the lot at dusk was scrapped by the surveyor.",
+    "trigger": {
+      "start": 16,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/canceled/2/7",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to deliver the notice in the morning was scrapped by the clerk.",
+    "trigger": {
+      "start": 16,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/canceled/2/8",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to cool the bread in the kitchen was scrapped by the baker.",
+    "trigger": {
+      "start": 16,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/canceled/2/9",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to unlock the gate at ten was scrapped by the keeper.",
+    "trigger": {
+      "start": 16,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/canceled/2/10",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to survey the bridge on Wednesday was scrapped by the inspector.",
+    "trigger": {
+      "start": 16,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/canceled/2/11",
+    "split": "train",
+    "stance": "canceled",
+    "text": "The proposal to open the valve at the dock was scrapped by the diver.",
+    "trigger": {
+      "start": 16,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/denied/0/0",
+    "split": "train",
+    "stance": "denied",
+    "text": "The mechanic did not replace the hinge on Tuesday.",
+    "trigger": {
+      "start": 21,
+      "text": "replace"
+    }
+  },
+  {
+    "id": "train/denied/0/1",
+    "split": "train",
+    "stance": "denied",
+    "text": "The guide did not visit the tower at noon.",
+    "trigger": {
+      "start": 18,
+      "text": "visit"
+    }
+  },
+  {
+    "id": "train/denied/0/2",
+    "split": "train",
+    "stance": "denied",
+    "text": "The crew did not move the cabinets on Friday.",
+    "trigger": {
+      "start": 17,
+      "text": "move"
+    }
+  },
+  {
+    "id": "train/denied/0/3",
+    "split": "train",
+    "stance": "denied",
+    "text": "The gardener did not trim the hedge at sunrise.",
+    "trigger": {
+      "start": 21,
+      "text": "trim"
+    }
+  },
+  {
+    "id": "train/denied/0/4",
+    "split": "train",
+    "stance": "denied",
+    "text": "The nurse did not check the chart at midnight.",
+    "trigger": {
+      "start": 18,
+      "text": "check"
+    }
+  },
+  {
+    "id": "train/denied/0/5",
+    "split": "train",
+    "stance": "denied",
+    "text": "The artist did not unveil the mural on Monday.",
+    "trigger": {
+      "start": 19,
+      "text": "unveil"
+    }
+  },
+  {
+    "id": "train/denied/0/6",
+    "split": "train",
+    "stance": "denied",
+    "text": "The surveyor did not measure the lot at dusk.",
+    "trigger": {
+      "start": 21,
+      "text": "measure"
+    }
+  },
+  {
+    "id": "train/denied/0/7",
+    "split": "train",
+    "stance": "denied",
+    "text": "The clerk did not deliver the notice in the morning.",
+    "trigger": {
+      "start": 18,
+      "text": "deliver"
+    }
+  },
+  {
+    "id": "train/denied/0/8",
+    "split": "train",
+    "stance": "denied",
+    "text": "The baker did not cool the bread in the kitchen.",
+    "trigger": {
+      "start": 18,
+      "text": "cool"
+    }
+  },
+  {
+    "id": "train/denied/0/9",
+    "split": "train",
+    "stance": "denied",
+    "text": "The keeper did not unlock the gate at ten.",
+    "trigger": {
+      "start": 19,
+      "text": "unlock"
+    }
+  },
+  {
+    "id": "train/denied/0/10",
+    "split": "train",
+    "stance": "denied",
+    "text": "The inspector did not survey the bridge on Wednesday.",
+    "trigger": {
+      "start": 22,
+      "text": "survey"
+    }
+  },
+  {
+    "id": "train/denied/0/11",
+    "split": "train",
+    "stance": "denied",
+    "text": "The diver did not open the valve at the dock.",
+    "trigger": {
+      "start": 18,
+      "text": "open"
+    }
+  },
+  {
+    "id": "train/denied/1/0",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the mechanic replaced the hinge on Tuesday.",
+    "trigger": {
+      "start": 38,
+      "text": "replaced"
+    }
+  },
+  {
+    "id": "train/denied/1/1",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the guide visited the tower at noon.",
+    "trigger": {
+      "start": 35,
+      "text": "visited"
+    }
+  },
+  {
+    "id": "train/denied/1/2",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the crew moved the cabinets on Friday.",
+    "trigger": {
+      "start": 34,
+      "text": "moved"
+    }
+  },
+  {
+    "id": "train/denied/1/3",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the gardener trimmed the hedge at sunrise.",
+    "trigger": {
+      "start": 38,
+      "text": "trimmed"
+    }
+  },
+  {
+    "id": "train/denied/1/4",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the nurse checked the chart at midnight.",
+    "trigger": {
+      "start": 35,
+      "text": "checked"
+    }
+  },
+  {
+    "id": "train/denied/1/5",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the artist unveiled the mural on Monday.",
+    "trigger": {
+      "start": 36,
+      "text": "unveiled"
+    }
+  },
+  {
+    "id": "train/denied/1/6",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the surveyor measured the lot at dusk.",
+    "trigger": {
+      "start": 38,
+      "text": "measured"
+    }
+  },
+  {
+    "id": "train/denied/1/7",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the clerk delivered the notice in the morning.",
+    "trigger": {
+      "start": 35,
+      "text": "delivered"
+    }
+  },
+  {
+    "id": "train/denied/1/8",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the baker cooled the bread in the kitchen.",
+    "trigger": {
+      "start": 35,
+      "text": "cooled"
+    }
+  },
+  {
+    "id": "train/denied/1/9",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the keeper unlocked the gate at ten.",
+    "trigger": {
+      "start": 36,
+      "text": "unlocked"
+    }
+  },
+  {
+    "id": "train/denied/1/10",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the inspector surveyed the bridge on Wednesday.",
+    "trigger": {
+      "start": 39,
+      "text": "surveyed"
+    }
+  },
+  {
+    "id": "train/denied/1/11",
+    "split": "train",
+    "stance": "denied",
+    "text": "The observer denied that the diver opened the valve at the dock.",
+    "trigger": {
+      "start": 35,
+      "text": "opened"
+    }
+  },
+  {
+    "id": "train/denied/2/0",
+    "split": "train",
+    "stance": "denied",
+    "text": "The mechanic never replaced the hinge on Tuesday.",
+    "trigger": {
+      "start": 19,
+      "text": "replaced"
+    }
+  },
+  {
+    "id": "train/denied/2/1",
+    "split": "train",
+    "stance": "denied",
+    "text": "The guide never visited the tower at noon.",
+    "trigger": {
+      "start": 16,
+      "text": "visited"
+    }
+  },
+  {
+    "id": "train/denied/2/2",
+    "split": "train",
+    "stance": "denied",
+    "text": "The crew never moved the cabinets on Friday.",
+    "trigger": {
+      "start": 15,
+      "text": "moved"
+    }
+  },
+  {
+    "id": "train/denied/2/3",
+    "split": "train",
+    "stance": "denied",
+    "text": "The gardener never trimmed the hedge at sunrise.",
+    "trigger": {
+      "start": 19,
+      "text": "trimmed"
+    }
+  },
+  {
+    "id": "train/denied/2/4",
+    "split": "train",
+    "stance": "denied",
+    "text": "The nurse never checked the chart at midnight.",
+    "trigger": {
+      "start": 16,
+      "text": "checked"
+    }
+  },
+  {
+    "id": "train/denied/2/5",
+    "split": "train",
+    "stance": "denied",
+    "text": "The artist never unveiled the mural on Monday.",
+    "trigger": {
+      "start": 17,
+      "text": "unveiled"
+    }
+  },
+  {
+    "id": "train/denied/2/6",
+    "split": "train",
+    "stance": "denied",
+    "text": "The surveyor never measured the lot at dusk.",
+    "trigger": {
+      "start": 19,
+      "text": "measured"
+    }
+  },
+  {
+    "id": "train/denied/2/7",
+    "split": "train",
+    "stance": "denied",
+    "text": "The clerk never delivered the notice in the morning.",
+    "trigger": {
+      "start": 16,
+      "text": "delivered"
+    }
+  },
+  {
+    "id": "train/denied/2/8",
+    "split": "train",
+    "stance": "denied",
+    "text": "The baker never cooled the bread in the kitchen.",
+    "trigger": {
+      "start": 16,
+      "text": "cooled"
+    }
+  },
+  {
+    "id": "train/denied/2/9",
+    "split": "train",
+    "stance": "denied",
+    "text": "The keeper never unlocked the gate at ten.",
+    "trigger": {
+      "start": 17,
+      "text": "unlocked"
+    }
+  },
+  {
+    "id": "train/denied/2/10",
+    "split": "train",
+    "stance": "denied",
+    "text": "The inspector never surveyed the bridge on Wednesday.",
+    "trigger": {
+      "start": 20,
+      "text": "surveyed"
+    }
+  },
+  {
+    "id": "train/denied/2/11",
+    "split": "train",
+    "stance": "denied",
+    "text": "The diver never opened the valve at the dock.",
+    "trigger": {
+      "start": 16,
+      "text": "opened"
+    }
+  },
+  {
+    "id": "dev/occurred/0/0",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "The record says the curator wrapped the vase on Thursday.",
+    "trigger": {
+      "start": 28,
+      "text": "wrapped"
+    }
+  },
+  {
+    "id": "dev/occurred/0/1",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "The record says the porter lifted the crate in the shed.",
+    "trigger": {
+      "start": 27,
+      "text": "lifted"
+    }
+  },
+  {
+    "id": "dev/occurred/0/2",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "The record says the technician tested the pump at three.",
+    "trigger": {
+      "start": 31,
+      "text": "tested"
+    }
+  },
+  {
+    "id": "dev/occurred/0/3",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "The record says the writer mailed the letter at night.",
+    "trigger": {
+      "start": 27,
+      "text": "mailed"
+    }
+  },
+  {
+    "id": "dev/occurred/0/4",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "The record says the weaver hung the fabric on Saturday.",
+    "trigger": {
+      "start": 27,
+      "text": "hung"
+    }
+  },
+  {
+    "id": "dev/occurred/0/5",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "The record says the carpenter polished the armrest in the shop.",
+    "trigger": {
+      "start": 30,
+      "text": "polished"
+    }
+  },
+  {
+    "id": "dev/occurred/1/0",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "In the end, the curator wrapped the vase on Thursday.",
+    "trigger": {
+      "start": 24,
+      "text": "wrapped"
+    }
+  },
+  {
+    "id": "dev/occurred/1/1",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "In the end, the porter lifted the crate in the shed.",
+    "trigger": {
+      "start": 23,
+      "text": "lifted"
+    }
+  },
+  {
+    "id": "dev/occurred/1/2",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "In the end, the technician tested the pump at three.",
+    "trigger": {
+      "start": 27,
+      "text": "tested"
+    }
+  },
+  {
+    "id": "dev/occurred/1/3",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "In the end, the writer mailed the letter at night.",
+    "trigger": {
+      "start": 23,
+      "text": "mailed"
+    }
+  },
+  {
+    "id": "dev/occurred/1/4",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "In the end, the weaver hung the fabric on Saturday.",
+    "trigger": {
+      "start": 23,
+      "text": "hung"
+    }
+  },
+  {
+    "id": "dev/occurred/1/5",
+    "split": "dev",
+    "stance": "occurred",
+    "text": "In the end, the carpenter polished the armrest in the shop.",
+    "trigger": {
+      "start": 26,
+      "text": "polished"
+    }
+  },
+  {
+    "id": "dev/expected/0/0",
+    "split": "dev",
+    "stance": "expected",
+    "text": "The observer expected the curator to wrap the vase on Thursday.",
+    "trigger": {
+      "start": 37,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/expected/0/1",
+    "split": "dev",
+    "stance": "expected",
+    "text": "The observer expected the porter to lift the crate in the shed.",
+    "trigger": {
+      "start": 36,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/expected/0/2",
+    "split": "dev",
+    "stance": "expected",
+    "text": "The observer expected the technician to test the pump at three.",
+    "trigger": {
+      "start": 40,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/expected/0/3",
+    "split": "dev",
+    "stance": "expected",
+    "text": "The observer expected the writer to mail the letter at night.",
+    "trigger": {
+      "start": 36,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/expected/0/4",
+    "split": "dev",
+    "stance": "expected",
+    "text": "The observer expected the weaver to hang the fabric on Saturday.",
+    "trigger": {
+      "start": 36,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/expected/0/5",
+    "split": "dev",
+    "stance": "expected",
+    "text": "The observer expected the carpenter to polish the armrest in the shop.",
+    "trigger": {
+      "start": 39,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/expected/1/0",
+    "split": "dev",
+    "stance": "expected",
+    "text": "According to the plan, the curator was expected to wrap the vase on Thursday.",
+    "trigger": {
+      "start": 51,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/expected/1/1",
+    "split": "dev",
+    "stance": "expected",
+    "text": "According to the plan, the porter was expected to lift the crate in the shed.",
+    "trigger": {
+      "start": 50,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/expected/1/2",
+    "split": "dev",
+    "stance": "expected",
+    "text": "According to the plan, the technician was expected to test the pump at three.",
+    "trigger": {
+      "start": 54,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/expected/1/3",
+    "split": "dev",
+    "stance": "expected",
+    "text": "According to the plan, the writer was expected to mail the letter at night.",
+    "trigger": {
+      "start": 50,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/expected/1/4",
+    "split": "dev",
+    "stance": "expected",
+    "text": "According to the plan, the weaver was expected to hang the fabric on Saturday.",
+    "trigger": {
+      "start": 50,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/expected/1/5",
+    "split": "dev",
+    "stance": "expected",
+    "text": "According to the plan, the carpenter was expected to polish the armrest in the shop.",
+    "trigger": {
+      "start": 53,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/planned/0/0",
+    "split": "dev",
+    "stance": "planned",
+    "text": "After the meeting, the curator intended to wrap the vase on Thursday.",
+    "trigger": {
+      "start": 43,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/planned/0/1",
+    "split": "dev",
+    "stance": "planned",
+    "text": "After the meeting, the porter intended to lift the crate in the shed.",
+    "trigger": {
+      "start": 42,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/planned/0/2",
+    "split": "dev",
+    "stance": "planned",
+    "text": "After the meeting, the technician intended to test the pump at three.",
+    "trigger": {
+      "start": 46,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/planned/0/3",
+    "split": "dev",
+    "stance": "planned",
+    "text": "After the meeting, the writer intended to mail the letter at night.",
+    "trigger": {
+      "start": 42,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/planned/0/4",
+    "split": "dev",
+    "stance": "planned",
+    "text": "After the meeting, the weaver intended to hang the fabric on Saturday.",
+    "trigger": {
+      "start": 42,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/planned/0/5",
+    "split": "dev",
+    "stance": "planned",
+    "text": "After the meeting, the carpenter intended to polish the armrest in the shop.",
+    "trigger": {
+      "start": 45,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/planned/1/0",
+    "split": "dev",
+    "stance": "planned",
+    "text": "They planned for the curator to wrap the vase on Thursday.",
+    "trigger": {
+      "start": 32,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/planned/1/1",
+    "split": "dev",
+    "stance": "planned",
+    "text": "They planned for the porter to lift the crate in the shed.",
+    "trigger": {
+      "start": 31,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/planned/1/2",
+    "split": "dev",
+    "stance": "planned",
+    "text": "They planned for the technician to test the pump at three.",
+    "trigger": {
+      "start": 35,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/planned/1/3",
+    "split": "dev",
+    "stance": "planned",
+    "text": "They planned for the writer to mail the letter at night.",
+    "trigger": {
+      "start": 31,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/planned/1/4",
+    "split": "dev",
+    "stance": "planned",
+    "text": "They planned for the weaver to hang the fabric on Saturday.",
+    "trigger": {
+      "start": 31,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/planned/1/5",
+    "split": "dev",
+    "stance": "planned",
+    "text": "They planned for the carpenter to polish the armrest in the shop.",
+    "trigger": {
+      "start": 34,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/possible/0/0",
+    "split": "dev",
+    "stance": "possible",
+    "text": "According to the observer, the curator might wrap the vase on Thursday.",
+    "trigger": {
+      "start": 45,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/possible/0/1",
+    "split": "dev",
+    "stance": "possible",
+    "text": "According to the observer, the porter might lift the crate in the shed.",
+    "trigger": {
+      "start": 44,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/possible/0/2",
+    "split": "dev",
+    "stance": "possible",
+    "text": "According to the observer, the technician might test the pump at three.",
+    "trigger": {
+      "start": 48,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/possible/0/3",
+    "split": "dev",
+    "stance": "possible",
+    "text": "According to the observer, the writer might mail the letter at night.",
+    "trigger": {
+      "start": 44,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/possible/0/4",
+    "split": "dev",
+    "stance": "possible",
+    "text": "According to the observer, the weaver might hang the fabric on Saturday.",
+    "trigger": {
+      "start": 44,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/possible/0/5",
+    "split": "dev",
+    "stance": "possible",
+    "text": "According to the observer, the carpenter might polish the armrest in the shop.",
+    "trigger": {
+      "start": 47,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/possible/1/0",
+    "split": "dev",
+    "stance": "possible",
+    "text": "The curator may wrap the vase on Thursday.",
+    "trigger": {
+      "start": 16,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/possible/1/1",
+    "split": "dev",
+    "stance": "possible",
+    "text": "The porter may lift the crate in the shed.",
+    "trigger": {
+      "start": 15,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/possible/1/2",
+    "split": "dev",
+    "stance": "possible",
+    "text": "The technician may test the pump at three.",
+    "trigger": {
+      "start": 19,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/possible/1/3",
+    "split": "dev",
+    "stance": "possible",
+    "text": "The writer may mail the letter at night.",
+    "trigger": {
+      "start": 15,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/possible/1/4",
+    "split": "dev",
+    "stance": "possible",
+    "text": "The weaver may hang the fabric on Saturday.",
+    "trigger": {
+      "start": 15,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/possible/1/5",
+    "split": "dev",
+    "stance": "possible",
+    "text": "The carpenter may polish the armrest in the shop.",
+    "trigger": {
+      "start": 18,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/conditional/0/0",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "The curator said they would wrap the vase on Thursday if the road opened.",
+    "trigger": {
+      "start": 28,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/conditional/0/1",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "The porter said they would lift the crate in the shed if the road opened.",
+    "trigger": {
+      "start": 27,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/conditional/0/2",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "The technician said they would test the pump at three if the road opened.",
+    "trigger": {
+      "start": 31,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/conditional/0/3",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "The writer said they would mail the letter at night if the road opened.",
+    "trigger": {
+      "start": 27,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/conditional/0/4",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "The weaver said they would hang the fabric on Saturday if the road opened.",
+    "trigger": {
+      "start": 27,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/conditional/0/5",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "The carpenter said they would polish the armrest in the shop if the road opened.",
+    "trigger": {
+      "start": 30,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/conditional/1/0",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "If approval comes through, the curator can wrap the vase on Thursday.",
+    "trigger": {
+      "start": 43,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/conditional/1/1",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "If approval comes through, the porter can lift the crate in the shed.",
+    "trigger": {
+      "start": 42,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/conditional/1/2",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "If approval comes through, the technician can test the pump at three.",
+    "trigger": {
+      "start": 46,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/conditional/1/3",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "If approval comes through, the writer can mail the letter at night.",
+    "trigger": {
+      "start": 42,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/conditional/1/4",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "If approval comes through, the weaver can hang the fabric on Saturday.",
+    "trigger": {
+      "start": 42,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/conditional/1/5",
+    "split": "dev",
+    "stance": "conditional",
+    "text": "If approval comes through, the carpenter can polish the armrest in the shop.",
+    "trigger": {
+      "start": 45,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/canceled/0/0",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "They called off the plan for the curator to wrap the vase on Thursday.",
+    "trigger": {
+      "start": 44,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/canceled/0/1",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "They called off the plan for the porter to lift the crate in the shed.",
+    "trigger": {
+      "start": 43,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/canceled/0/2",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "They called off the plan for the technician to test the pump at three.",
+    "trigger": {
+      "start": 47,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/canceled/0/3",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "They called off the plan for the writer to mail the letter at night.",
+    "trigger": {
+      "start": 43,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/canceled/0/4",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "They called off the plan for the weaver to hang the fabric on Saturday.",
+    "trigger": {
+      "start": 43,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/canceled/0/5",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "They called off the plan for the carpenter to polish the armrest in the shop.",
+    "trigger": {
+      "start": 46,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/canceled/1/0",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "The plan for the curator to wrap the vase on Thursday was canceled.",
+    "trigger": {
+      "start": 28,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/canceled/1/1",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "The plan for the porter to lift the crate in the shed was canceled.",
+    "trigger": {
+      "start": 27,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/canceled/1/2",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "The plan for the technician to test the pump at three was canceled.",
+    "trigger": {
+      "start": 31,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/canceled/1/3",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "The plan for the writer to mail the letter at night was canceled.",
+    "trigger": {
+      "start": 27,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/canceled/1/4",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "The plan for the weaver to hang the fabric on Saturday was canceled.",
+    "trigger": {
+      "start": 27,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/canceled/1/5",
+    "split": "dev",
+    "stance": "canceled",
+    "text": "The plan for the carpenter to polish the armrest in the shop was canceled.",
+    "trigger": {
+      "start": 30,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/denied/0/0",
+    "split": "dev",
+    "stance": "denied",
+    "text": "According to the observer, the curator did not wrap the vase on Thursday.",
+    "trigger": {
+      "start": 47,
+      "text": "wrap"
+    }
+  },
+  {
+    "id": "dev/denied/0/1",
+    "split": "dev",
+    "stance": "denied",
+    "text": "According to the observer, the porter did not lift the crate in the shed.",
+    "trigger": {
+      "start": 46,
+      "text": "lift"
+    }
+  },
+  {
+    "id": "dev/denied/0/2",
+    "split": "dev",
+    "stance": "denied",
+    "text": "According to the observer, the technician did not test the pump at three.",
+    "trigger": {
+      "start": 50,
+      "text": "test"
+    }
+  },
+  {
+    "id": "dev/denied/0/3",
+    "split": "dev",
+    "stance": "denied",
+    "text": "According to the observer, the writer did not mail the letter at night.",
+    "trigger": {
+      "start": 46,
+      "text": "mail"
+    }
+  },
+  {
+    "id": "dev/denied/0/4",
+    "split": "dev",
+    "stance": "denied",
+    "text": "According to the observer, the weaver did not hang the fabric on Saturday.",
+    "trigger": {
+      "start": 46,
+      "text": "hang"
+    }
+  },
+  {
+    "id": "dev/denied/0/5",
+    "split": "dev",
+    "stance": "denied",
+    "text": "According to the observer, the carpenter did not polish the armrest in the shop.",
+    "trigger": {
+      "start": 49,
+      "text": "polish"
+    }
+  },
+  {
+    "id": "dev/denied/1/0",
+    "split": "dev",
+    "stance": "denied",
+    "text": "The curator said they never wrapped the vase on Thursday.",
+    "trigger": {
+      "start": 28,
+      "text": "wrapped"
+    }
+  },
+  {
+    "id": "dev/denied/1/1",
+    "split": "dev",
+    "stance": "denied",
+    "text": "The porter said they never lifted the crate in the shed.",
+    "trigger": {
+      "start": 27,
+      "text": "lifted"
+    }
+  },
+  {
+    "id": "dev/denied/1/2",
+    "split": "dev",
+    "stance": "denied",
+    "text": "The technician said they never tested the pump at three.",
+    "trigger": {
+      "start": 31,
+      "text": "tested"
+    }
+  },
+  {
+    "id": "dev/denied/1/3",
+    "split": "dev",
+    "stance": "denied",
+    "text": "The writer said they never mailed the letter at night.",
+    "trigger": {
+      "start": 27,
+      "text": "mailed"
+    }
+  },
+  {
+    "id": "dev/denied/1/4",
+    "split": "dev",
+    "stance": "denied",
+    "text": "The weaver said they never hung the fabric on Saturday.",
+    "trigger": {
+      "start": 27,
+      "text": "hung"
+    }
+  },
+  {
+    "id": "dev/denied/1/5",
+    "split": "dev",
+    "stance": "denied",
+    "text": "The carpenter said they never polished the armrest in the shop.",
+    "trigger": {
+      "start": 30,
+      "text": "polished"
+    }
+  }
+]

@@ -1,0 +1,2 @@
+experiments/perception_conformance/corpus_v6/*.jsonl text eol=lf
+experiments/perception_conformance/corpus_v6/manifest.json text eol=lf

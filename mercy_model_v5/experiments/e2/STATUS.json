@@ -1,0 +1,7 @@
+{
+  "schema":"mercy.experiment-status.v1","experiment":"E2","status":"COMPLETE_WITH_HUMAN_AGREEMENT_UNAVAILABLE",
+  "human_agreement":"UNAVAILABLE_ROY_WAIVER_PRE_LABEL",
+  "build":{"status":"FROZEN","real_turns":200,"historical":100,"fl_ask":100,"controls":20,"population_sha256":"d10648dd95534dcc7f3eb56a08f1abf3dee0f6f92feb4c4065470a35d1a3f44f","blind_packet_sha256":"dcc2d8540411b56f2e34993991ab96b084703e4b55b8e61412824e4dde8a989b","reader_predictions_sha256":"cb73774abd7d5ba6f196a612f372e353adba3ea95fb582b2eddb8e657f6ddf75"},
+  "pending":[],
+  "result":{"verdict":"NO_ACT_VIEW","controls_passed":true,"fl_ask_macro_f1":0.2633765370555001,"agreed_subset_fl_ask_macro_f1":0.2878090856814261,"result_sha256":"18dff5b68737a9c40c83c8994f56a1879481e082ff64bd6d2a3bf825f9e60c09"}
+}

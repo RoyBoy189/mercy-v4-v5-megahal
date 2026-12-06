@@ -1,0 +1,23 @@
+{
+  "note": "per-op sampling weights for the training batch sampler (inverse frequency, clipped to [0.25, 3.0]); TRAINING_SPEC \u00a74",
+  "op_counts": {
+    "abstain": 604,
+    "clarify": 175,
+    "learn_pattern": 12,
+    "observe": 24735,
+    "query": 51,
+    "retract_last": 28,
+    "self_query": 27,
+    "valence": 195
+  },
+  "weights": {
+    "abstain": 3.0,
+    "clarify": 3.0,
+    "learn_pattern": 3.0,
+    "observe": 0.25,
+    "query": 3.0,
+    "retract_last": 3.0,
+    "self_query": 3.0,
+    "valence": 3.0
+  }
+}

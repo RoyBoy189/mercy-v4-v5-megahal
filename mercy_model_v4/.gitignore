@@ -1,0 +1,26 @@
+# Python bytecode / test caches — regenerated, never reviewed
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local state written by run.py (a being's memory is personal, not source)
+*.state.json
+*.traces.jsonl
+
+# Large external benchmark dump (download via experiments/benchmark/data/README.md)
+experiments/benchmark/data/longmemeval_oracle.json
+experiments/benchmark/cache/
+
+# LongMemEval-KU scored-run inputs/telemetry are local and frozen by hashes.
+# Sanitized manifests, hypotheses, judge labels, and summaries live under
+# experiments/longmemeval_ku/results/ and remain reviewable.
+experiments/longmemeval_ku/out/
+experiments/perception_conformance/out/
+experiments/stable_identity/out/
+experiments/stable_identity/_external/
+
+# Scratch corpus builds written during verification runs — regenerated, never reviewed
+logs/_*/
+
+# Local training runs (checkpoints are large and reproducible from the corpus + seed)
+runs/

@@ -1,0 +1,4 @@
+beta>0 walks 11996
+walks where a word drawn from HEARD lies in a run supported only by VOICE lines 3349
+walks where a word drawn from VOICE lies in a run supported only by HEARD lines 2999
+walks with a run supported by lines of BOTH classes 5048

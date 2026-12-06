@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "architecture_memo": {
+    "path": "../mercy_model_v4/docs/ARCHITECTURE_MEMO_VNEXT_20260928.md",
+    "sha256": "300fae8ccd428f0df8f492e2c161bbc55abd3314ae3f5413793cc99ca56b8f40"
+  },
+  "v4_sources": {
+    "experiments/dialogue/partner.py": "02a82f1335337e779957fdfc7547861afa27d24a5fa5496b46843220996fa4fb",
+    "experiments/rebound_live/run_rebound.py": "92ec44ec6dce2e2f385d3f7a54f4afa494ba25025cca7909f53100cc4c1b5be5",
+    "experiments/seedling/record.py": "032cd3fb05af0ed40803ba7709286d4059b1c9a60566f54c9ab9a3275f2cc7e0",
+    "experiments/things_first/things.py": "9c57065feacda716c0010ad437d6c9607dcc2ff6ae1e5c892b123f709f3eefa3",
+    "experiments/keyprobs/relprob.py": "fbc7194423c9a29c40c247c1263903fa193680070353ac82a7a994ae925cf899",
+    "src/mercy_v4/layer.py": "e56a102efd86a5812e5d97c1cac4f655cdbfc63d3015dd98c8de52f752a986bc",
+    "src/mercy_v4/keyprob.py": "4f19e3dd8f68096390732c49476c6eed94b37e98f487e711c67ef935cded6542",
+    "experiments/core_intake/ledger_examples.py": "7b4618682492d5d1ee2303f04db068e9ff8ac3c4539aabf01d029f84079d5b77",
+    "experiments/rebound_live/choice_replay.py": "af0dbb503cd8181b55e118259efe8e1372f411f546a8e4f5bed367f6a7f12974",
+    "experiments/naturalness/n4_endings.py": "5ee0c8358f5354ffc719432907900b743bda2a65e5f3ce515e0f5a9db12acf5d",
+    "experiments/rebound_live/record_agent.py": "e6a025c8280fd766e48a59a4245d2399df0582c5a278419c30d008d820a77bb9",
+    "experiments/core_intake/scored_C5.json": "d9c188c72f78259617b409e8e387224579c6a9c393362cfe51fdfce18928d73e",
+    "experiments/core_intake/scored_C6_goldB.json": "9190c285f701cc45a2d01f50236de8be151c9bb1a11c93d1f8e539e353ab4115"
+  }
+}
+

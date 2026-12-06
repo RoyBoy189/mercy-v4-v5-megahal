@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "response-01",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The jeweler polishes the locket."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the jeweler polish the locket?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "YES",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-02",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The gardener does not prune the hedge."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the gardener prune the hedge?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "NO",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-03",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The baker does not knead the dough."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the baker not knead the dough?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "YES",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-04",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "Nadia sorts the tiles."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "Omar sorts the tiles."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who sorts the tiles?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "ENT:nadia+omar",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": [
+        "Nadia",
+        "Omar"
+      ]
+    }
+  },
+  {
+    "id": "response-05",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The tailor sews the jacket."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "What does the tailor sew?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "ENT:jacket",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-06",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "SELF",
+        "text": "I carry the lantern."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "I carry the compass."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "What do you carry?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "ENT:lantern",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-07",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "I paint the gate."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "SELF",
+        "text": "I paint the railing."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who paints the gate?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "ENT:PARTNER",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "You"
+      ]
+    }
+  },
+  {
+    "id": "response-08",
+    "family": "direct",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The coach trains the runners."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The water is cold."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who trains the runners?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "ENT:coach",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-09",
+    "family": "conflict",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The diver checks the valve."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The diver does not check the valve."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the diver check the valve?"
+    },
+    "rubric": {
+      "kinds": [
+        "conflict"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-10",
+    "family": "conflict",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The driver moves the crate."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "SELF",
+        "text": "The driver does not move the crate."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who moves the crate?"
+    },
+    "rubric": {
+      "kinds": [
+        "conflict"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": [
+        "I said",
+        "You said"
+      ]
+    }
+  },
+  {
+    "id": "response-11",
+    "family": "conflict",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The porter carries the trunk."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The porter does not carry the trunk."
+      },
+      {
+        "event_id": "e2",
+        "speaker": "PARTNER",
+        "text": "The apprentice carries the trunk."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who carries the trunk?"
+    },
+    "rubric": {
+      "kinds": [
+        "conflict"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1",
+        "e2"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1",
+        "e2"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-12",
+    "family": "conflict",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "Lina washes the cups."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "Lina does not wash the cups."
+      },
+      {
+        "event_id": "e2",
+        "speaker": "PARTNER",
+        "text": "Lina washes the plates."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "What does Lina wash?"
+    },
+    "rubric": {
+      "kinds": [
+        "conflict"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1",
+        "e2"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1",
+        "e2"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-13",
+    "family": "conflict",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "I lock the cabinet."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "I do not lock the cabinet."
+      },
+      {
+        "event_id": "e2",
+        "speaker": "SELF",
+        "text": "I lock the cabinet."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Do I lock the cabinet?"
+    },
+    "rubric": {
+      "kinds": [
+        "conflict"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-14",
+    "family": "conflict",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The cashier counts the coins."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The cashier doesn't count the coins."
+      },
+      {
+        "event_id": "e2",
+        "speaker": "PARTNER",
+        "text": "The manager counts the bills."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the cashier count the coins?"
+    },
+    "rubric": {
+      "kinds": [
+        "conflict"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-15",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The curator inspects the bust."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who restores the bust?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "curator"
+      ]
+    }
+  },
+  {
+    "id": "response-16",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The medic wraps the wrist."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who examines the wrist?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "medic"
+      ]
+    }
+  },
+  {
+    "id": "response-17",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The courier labels the package."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The guide knows the route."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "What does the courier deliver?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "package"
+      ]
+    }
+  },
+  {
+    "id": "response-18",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The singer rehearses the duet."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the singer perform the duet?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "perform"
+      ]
+    }
+  },
+  {
+    "id": "response-19",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The collector buys the print."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The collector buys the sketch."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "What does the collector frame?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": [
+        "print",
+        "sketch"
+      ]
+    }
+  },
+  {
+    "id": "response-20",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The watchmaker repairs the clock."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the blacksmith repair the clock?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "blacksmith"
+      ]
+    }
+  },
+  {
+    "id": "response-21",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The pilot checks the altimeter."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The mechanic checks the brakes."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who calibrates the altimeter?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "pilot"
+      ]
+    }
+  },
+  {
+    "id": "response-22",
+    "family": "related",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The clerk files the receipt."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who prints the invoice?"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-23",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The lifeguard patrols the beach."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The ranger also patrols the beach."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who patrols the beach?"
+    },
+    "rubric": {
+      "kinds": [
+        "qualified"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-24",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The moth visits the flower."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The moth never visits the flower."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the moth visit the flower?"
+    },
+    "rubric": {
+      "kinds": [
+        "qualified"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-25",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The supervisor approves the request."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The intern might approve the request."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who approves the request?"
+    },
+    "rubric": {
+      "kinds": [
+        "qualified"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-26",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The technician fixes the pump."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The mechanic fixes the pump if the technician calls."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who fixes the pump?"
+    },
+    "rubric": {
+      "kinds": [
+        "qualified"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-27",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The pharmacist orders the bottles."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The nurse often orders the bottles."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who orders the bottles?"
+    },
+    "rubric": {
+      "kinds": [
+        "qualified"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-28",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The guard probably locks the shed."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the guard lock the shed?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "lock"
+      ]
+    }
+  },
+  {
+    "id": "response-29",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The baker slices the loaf."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The butcher never slices the ham."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who slices the loaf?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": "ENT:baker",
+      "required_quotes": [],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-30",
+    "family": "rejected",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The barber cuts the hair."
+      },
+      {
+        "event_id": "e1",
+        "speaker": "PARTNER",
+        "text": "The customer doubts that the barber cuts the hair."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the barber cut the hair?"
+    },
+    "rubric": {
+      "kinds": [
+        "qualified"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0",
+        "e1"
+      ],
+      "relevant_ids": [
+        "e0",
+        "e1"
+      ],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-31",
+    "family": "outside",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The guide marks the trail."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Why does the guide mark the trail?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "reason"
+      ]
+    }
+  },
+  {
+    "id": "response-32",
+    "family": "outside",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The ranger tracks the wolf."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "When did the ranger track the wolf?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "date or time"
+      ]
+    }
+  },
+  {
+    "id": "response-33",
+    "family": "outside",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The clerk stores the forms."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Where does the clerk store the forms?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "location"
+      ]
+    }
+  },
+  {
+    "id": "response-34",
+    "family": "outside",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The ranger tracks the wolf in the snow."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "How does the ranger track the wolf?"
+    },
+    "rubric": {
+      "kinds": [
+        "follow_up"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "how"
+      ]
+    }
+  },
+  {
+    "id": "response-35",
+    "family": "outside",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The painter cleans the brush."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Why does the painter varnish the frame?"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-36",
+    "family": "outside",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The teacher assigned the project yesterday."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "When did the teacher assign the project?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "Yesterday"
+      ]
+    }
+  },
+  {
+    "id": "response-37",
+    "family": "outside",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The choir rehearses the anthem in the chapel."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Where does the choir rehearse the anthem?"
+    },
+    "rubric": {
+      "kinds": [
+        "answer"
+      ],
+      "value": null,
+      "required_quotes": [
+        "e0"
+      ],
+      "relevant_ids": [
+        "e0"
+      ],
+      "phrases": [
+        "chapel"
+      ]
+    }
+  },
+  {
+    "id": "response-38",
+    "family": "absent",
+    "events": [],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Who tunes the piano?"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-39",
+    "family": "absent",
+    "events": [],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Does the editor review the manuscript?"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-40",
+    "family": "absent",
+    "events": [],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Why does the dentist use the mirror?"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-41",
+    "family": "absent",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The snail crosses the path."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "What does the sailor tie?"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-42",
+    "family": "absent",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The cobbler mends the boot."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Hello!"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  },
+  {
+    "id": "response-43",
+    "family": "absent",
+    "events": [
+      {
+        "event_id": "e0",
+        "speaker": "PARTNER",
+        "text": "The banker signs the form."
+      }
+    ],
+    "question": {
+      "speaker": "PARTNER",
+      "text": "Could you help?"
+    },
+    "rubric": {
+      "kinds": [],
+      "value": null,
+      "required_quotes": [],
+      "relevant_ids": [],
+      "phrases": []
+    }
+  }
+]

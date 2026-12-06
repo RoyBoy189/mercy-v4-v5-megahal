@@ -1,0 +1,2 @@
+voice positions of d: [] | heard positions of d: [('h1', 1)]
+voice n_1(d): 0 | G_V from d: None | heard n_1(d): 1

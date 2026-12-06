@@ -1,0 +1,159 @@
+{
+  "step": "0b",
+  "files": [
+    {
+      "file": "design/DRAFT_0B_SCRIPTS_AUTHOR_NOTES.md",
+      "source": "design/raw/drafts_0b_w5a80l4mq.output.json#scripts_summary",
+      "sha256": "c9eab85510cc024491d814731fa4b543ff4ed2edc9b526dab5a9f70677fdebdb",
+      "bytes": 16756,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/DRAFT_0B_SPEC_AUTHOR_NOTES.md",
+      "source": "design/raw/drafts_0b_w5a80l4mq.output.json#spec_summary",
+      "sha256": "9335247ef5d03d4ac705de5a48a818c6b9413a7924dd383c887f5186ee836004",
+      "bytes": 10224,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/drafts_0b_w5a80l4mq.output.json",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/tasks/w5a80l4mq.output",
+      "sha256": "72978b0320acc0f6877792ade8ae8db0535f9bb16f68120a39a67aa9e0af1a87",
+      "bytes": 36712,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/fix_round1_wg0hbqst0.output.json",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "2ad47a1ba1a30280e8bbfecdd25300d0de8c05455f2cb4bc8239ad3e0fc517a0",
+      "bytes": 66595,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/fix_round2_w9hexesw0.output.json",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "859950054c3b470af07fe14a8be221a7dc303b86d0489b8d19d5986f055ceb55",
+      "bytes": 15928,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/fix_round3_wd50zucyv.output.json",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "06f9452a284831541a6cf5f4c280787f24a9d7b84259ac139802801567c2cbd4",
+      "bytes": 39857,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/go_and_prefreeze_wj9pyu9pm.output.json",
+      "source": "2026-11-20 rounds (Roy's decisions, the go, pre-freeze check): workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "ac665eb9c3f86431faf0cf7c3d1a185f2b06f8f1a60d550f14019796258ee55e",
+      "bytes": 38736,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/part-a-prereg-go-and-prefreeze-wf_c9695816-6ed.js",
+      "source": "2026-11-20 rounds (Roy's decisions, the go, pre-freeze check): workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "e0effe33b26593d605b98d2181322b11e9f7135dc21e2b4b9280a798d9e3c5a6",
+      "bytes": 13817,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/part-a-prereg-roy-decisions-wf_59f3d07d-05b.js",
+      "source": "2026-11-20 rounds (Roy's decisions, the go, pre-freeze check): workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "50de89b31d26e6fea619b1ea78b1416a313defc5b61e176b3a369df97728d3cd",
+      "bytes": 12747,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/part-a-step-0b-drafts-wf_47768909-137.js",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "3c240a6c3d293385fb0dbd432bf3cc26d34561f4e0d20df3fb6efe0f2ae596e2",
+      "bytes": 25496,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/part-a-step-0b-fixes-round2-wf_60a17e9a-73c.js",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "a19ed3f5b2a8e3e5d6ab0d2d5162fdcde4b7e0b632f6d6d162b6905c1d3281ef",
+      "bytes": 14950,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/part-a-step-0b-fixes-round3-wf_cc0fb49e-f89.js",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "84204ea099504ca651a1ab37837ae68d15d429e69b6b80b60dd843c74ac1e312",
+      "bytes": 10302,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/part-a-step-0b-fixes-wf_aeb35bb2-41d.js",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "37744fc52e8b3d934c47b0305b70fa7a87a1fad1d4999e6b46e34646a28f1296",
+      "bytes": 16077,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/part-a-step-0b-review-wf_b1a3a6fa-e45.js",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "3810637a00d75df1938baab932317cd27bf38e608e932ead4aaa870d214f29a7",
+      "bytes": 11529,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/review_0b_wazp07g1h.output.json",
+      "source": "C:/Users/roypo/AppData/Local/Temp/claude/7781c27d8059ffa3/c14a4036-0e92-435e-a738-995438b52a45/tasks/wazp07g1h.output",
+      "sha256": "094c03ece3b80a9982d884733df812cd1939d78a7ddd53dbde4034cd321b3793",
+      "bytes": 94317,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/raw/roy_decisions_weriea64p.output.json",
+      "source": "2026-11-20 rounds (Roy's decisions, the go, pre-freeze check): workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "39c3c82c45189876fdf333a772ba23a167ecf2b799ca846bb309a75eb9cee67e",
+      "bytes": 35942,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/REVIEW_0B_PREREG_FIXTURES.md",
+      "source": "design/raw/review_0b_wazp07g1h.output.json#prereg_fixtures",
+      "sha256": "785dba5ffc23196c4d28e39e153aacc9101f52b8e55b138e147c1c4c5e1ab922",
+      "bytes": 28352,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/REVIEW_0B_ROUND2_VERIFIER_V0_V9.md",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "dd9d056914647b7429a9b7415f52dee56d64a5dd6a0675c12fa7f6044ea69e0b",
+      "bytes": 31620,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/REVIEW_0B_ROUND3_NOTES_N1_N8_AND_FINAL_W0_W7.md",
+      "source": "step 0b fix rounds: workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "bf8849fcafaa33b380bb9f833aaf09a8498871072dbe72981a653550d9da59fb",
+      "bytes": 32414,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/REVIEW_0B_SCRIPTS.md",
+      "source": "design/raw/review_0b_wazp07g1h.output.json#scripts",
+      "sha256": "1eb71e43d1a80540b323b6f6f9bcfac1f870f0bd19a5ec02cea6a3296bc0b8d2",
+      "bytes": 28231,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/REVIEW_0B_SPEC.md",
+      "source": "design/raw/review_0b_wazp07g1h.output.json#spec",
+      "sha256": "66a9a4fbca1b29d3431351401b548dd6b5a93c533028e4575e6c53488ee0b361",
+      "bytes": 23112,
+      "role": "step 0b record"
+    },
+    {
+      "file": "design/REVIEW_GO_X0_X9_AND_PREFREEZE_20261120.md",
+      "source": "2026-11-20 rounds (Roy's decisions, the go, pre-freeze check): workflow task output or workflow script, copied or extracted by the lead",
+      "sha256": "45b03afa0db96d6dbbcb4c7cb2ac211c813af2a966a66a0e06014e08b34706b1",
+      "bytes": 59321,
+      "role": "step 0b record"
+    }
+  ]
+}

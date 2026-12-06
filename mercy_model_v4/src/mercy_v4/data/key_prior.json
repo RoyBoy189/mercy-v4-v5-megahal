@@ -1,0 +1,1990 @@
+{
+"_about": "Frozen cold-start term->key prior. SUPPLIED KNOWLEDGE, not learning. Built by experiments/first_turns/build_prior.py from frozen gold pairs only.",
+"rules": {
+"min_count": 3,
+"margin": 2.0,
+"max_words": 4
+},
+"table": {
+"000": {
+"key": "mortgage pre-approval amount",
+"count": 4,
+"second": 2
+},
+"100": {
+"key": "apex legends goal level",
+"count": 4,
+"second": 0
+},
+"12345": {
+"key": "zip code",
+"count": 4,
+"second": 0
+},
+"1250": {
+"key": "instagram follower count",
+"count": 4,
+"second": 0
+},
+"1300": {
+"key": "instagram follower count",
+"count": 4,
+"second": 0
+},
+"150": {
+"key": "apex legends goal level",
+"count": 4,
+"second": 2
+},
+"2": {
+"key": "meetings with alex",
+"count": 4,
+"second": 2
+},
+"25": {
+"key": "to-watch list count",
+"count": 4,
+"second": 2
+},
+"3": {
+"key": "korean restaurants tried",
+"count": 4,
+"second": 2
+},
+"5": {
+"key": "number of engineers led",
+"count": 4,
+"second": 2
+},
+"500": {
+"key": "instagram followers",
+"count": 4,
+"second": 0
+},
+"600": {
+"key": "instagram followers",
+"count": 4,
+"second": 0
+},
+"78749": {
+"key": "zip code",
+"count": 4,
+"second": 0
+},
+"a cat": {
+"key": "pet",
+"count": 2001,
+"second": 0
+},
+"a dog": {
+"key": "pet",
+"count": 1984,
+"second": 2
+},
+"a ferret": {
+"key": "pet",
+"count": 2002,
+"second": 0
+},
+"a parrot": {
+"key": "pet",
+"count": 1252,
+"second": 0
+},
+"a positive": {
+"key": "blood type",
+"count": 48,
+"second": 0
+},
+"a tortoise": {
+"key": "pet",
+"count": 1231,
+"second": 0
+},
+"ab positive": {
+"key": "blood type",
+"count": 42,
+"second": 0
+},
+"accordion": {
+"key": "instrument",
+"count": 100,
+"second": 0
+},
+"active": {
+"key": "coffee subscription",
+"count": 4,
+"second": 0
+},
+"advanced": {
+"key": "fitness level running",
+"count": 4,
+"second": 1
+},
+"aegis": {
+"key": "name",
+"count": 15,
+"second": 0
+},
+"airbrush": {
+"key": "equipment",
+"count": 4,
+"second": 0
+},
+"ajax": {
+"key": "team",
+"count": 4346,
+"second": 0
+},
+"alex": {
+"key": "name",
+"count": 4104,
+"second": 0
+},
+"alien": {
+"key": "movie",
+"count": 4246,
+"second": 0
+},
+"amara": {
+"key": "middle name",
+"count": 84,
+"second": 0
+},
+"amber": {
+"key": "favorite color",
+"count": 986,
+"second": 0
+},
+"amelie": {
+"key": "movie",
+"count": 4190,
+"second": 0
+},
+"amethyst": {
+"key": "birthstone",
+"count": 84,
+"second": 0
+},
+"and": {
+"key": "shoe size",
+"count": 49,
+"second": 4
+},
+"anker": {
+"key": "cable organizer preference",
+"count": 4,
+"second": 0
+},
+"apartment": {
+"key": "city",
+"count": 3,
+"second": 0
+},
+"aquarius": {
+"key": "star sign",
+"count": 84,
+"second": 0
+},
+"arabic": {
+"key": "language",
+"count": 2306,
+"second": 0
+},
+"area": {
+"key": "location",
+"count": 8,
+"second": 0
+},
+"arsenal": {
+"key": "team",
+"count": 4228,
+"second": 0
+},
+"art": {
+"key": "art interest",
+"count": 4,
+"second": 0
+},
+"attack": {
+"key": "favorite band",
+"count": 1323,
+"second": 0
+},
+"attended": {
+"key": "bereavement support group attendance",
+"count": 4,
+"second": 0
+},
+"austin": {
+"key": "city",
+"count": 4436,
+"second": 0
+},
+"autumn": {
+"key": "season",
+"count": 3500,
+"second": 0
+},
+"away": {
+"key": "movie",
+"count": 1267,
+"second": 0
+},
+"b negative": {
+"key": "blood type",
+"count": 42,
+"second": 0
+},
+"backblaze": {
+"key": "backup software preference",
+"count": 8,
+"second": 0
+},
+"baker": {
+"key": "job",
+"count": 4174,
+"second": 0
+},
+"banjo": {
+"key": "instrument",
+"count": 84,
+"second": 0
+},
+"bay": {
+"key": "location",
+"count": 8,
+"second": 0
+},
+"bedroom": {
+"key": "painting ethereal dreams location",
+"count": 4,
+"second": 0
+},
+"beginner": {
+"key": "data science level",
+"count": 4,
+"second": 0
+},
+"bergen": {
+"key": "city",
+"count": 4344,
+"second": 0
+},
+"bird": {
+"key": "hobby",
+"count": 4,
+"second": 2
+},
+"black": {
+"key": "favorite color",
+"count": 4196,
+"second": 0
+},
+"blade": {
+"key": "movie",
+"count": 2188,
+"second": 0
+},
+"blade runner": {
+"key": "movie",
+"count": 2188,
+"second": 0
+},
+"blue": {
+"key": "favorite color",
+"count": 6183,
+"second": 4
+},
+"boards": {
+"key": "favorite band",
+"count": 2200,
+"second": 0
+},
+"boards of canada": {
+"key": "favorite band",
+"count": 2200,
+"second": 0
+},
+"books": {
+"key": "preference",
+"count": 117,
+"second": 43
+},
+"boston": {
+"key": "city",
+"count": 15,
+"second": 0
+},
+"brann": {
+"key": "team",
+"count": 1000,
+"second": 0
+},
+"bus": {
+"key": "commute",
+"count": 50,
+"second": 0
+},
+"buster": {
+"key": "dog's name",
+"count": 8,
+"second": 2
+},
+"by bike": {
+"key": "commute",
+"count": 48,
+"second": 0
+},
+"by bus": {
+"key": "commute",
+"count": 48,
+"second": 0
+},
+"by ferry": {
+"key": "commute",
+"count": 48,
+"second": 0
+},
+"by train": {
+"key": "commute",
+"count": 48,
+"second": 0
+},
+"by tram": {
+"key": "commute",
+"count": 48,
+"second": 0
+},
+"canada": {
+"key": "favorite band",
+"count": 2200,
+"second": 1010
+},
+"candles": {
+"key": "products",
+"count": 4,
+"second": 0
+},
+"cardamom": {
+"key": "favorite spice",
+"count": 84,
+"second": 0
+},
+"casey": {
+"key": "name",
+"count": 4096,
+"second": 0
+},
+"cat": {
+"key": "pet",
+"count": 2005,
+"second": 2
+},
+"cat named luna": {
+"key": "pet",
+"count": 4,
+"second": 0
+},
+"cats": {
+"key": "pet",
+"count": 1951,
+"second": 270
+},
+"cello": {
+"key": "instrument",
+"count": 84,
+"second": 0
+},
+"celtic": {
+"key": "team",
+"count": 4268,
+"second": 0
+},
+"chess": {
+"key": "hobby",
+"count": 4336,
+"second": 0
+},
+"chicago": {
+"key": "city",
+"count": 13,
+"second": 0
+},
+"chile": {
+"key": "country",
+"count": 3668,
+"second": 0
+},
+"chocolate": {
+"key": "drink",
+"count": 2296,
+"second": 0
+},
+"city": {
+"key": "favorite bbq sauce",
+"count": 4,
+"second": 1
+},
+"climbing": {
+"key": "hobby",
+"count": 2784,
+"second": 0
+},
+"clipless": {
+"key": "cycling shoes",
+"count": 4,
+"second": 0
+},
+"clipless pedals": {
+"key": "cycling shoes",
+"count": 4,
+"second": 0
+},
+"closet": {
+"key": "old sneakers storage",
+"count": 4,
+"second": 0
+},
+"coding": {
+"key": "hobby",
+"count": 2752,
+"second": 0
+},
+"coffee": {
+"key": "drink",
+"count": 4594,
+"second": 4
+},
+"coltrane": {
+"key": "favorite band",
+"count": 2696,
+"second": 0
+},
+"commuter": {
+"key": "bike ownership",
+"count": 8,
+"second": 0
+},
+"consistent": {
+"key": "sleep habits",
+"count": 4,
+"second": 0
+},
+"coursera": {
+"key": "learning platforms used",
+"count": 4,
+"second": 2
+},
+"crimson": {
+"key": "favorite color",
+"count": 2562,
+"second": 0
+},
+"cumin": {
+"key": "favorite spice",
+"count": 84,
+"second": 0
+},
+"curry": {
+"key": "favorite food",
+"count": 2594,
+"second": 0
+},
+"cusco": {
+"key": "city",
+"count": 2558,
+"second": 0
+},
+"cycling": {
+"key": "hobby",
+"count": 4480,
+"second": 2
+},
+"darkness": {
+"key": "favorite book",
+"count": 2087,
+"second": 0
+},
+"day": {
+"key": "market earnings",
+"count": 4,
+"second": 2
+},
+"deep": {
+"key": "favorite color",
+"count": 2047,
+"second": 0
+},
+"deep blue": {
+"key": "favorite color",
+"count": 2047,
+"second": 0
+},
+"designer": {
+"key": "job",
+"count": 2630,
+"second": 0
+},
+"devon": {
+"key": "name",
+"count": 1174,
+"second": 0
+},
+"dinner": {
+"key": "social commitments",
+"count": 4,
+"second": 0
+},
+"dispossessed": {
+"key": "favorite book",
+"count": 1323,
+"second": 1
+},
+"dog": {
+"key": "pet",
+"count": 1984,
+"second": 2
+},
+"downtown": {
+"key": "market earnings",
+"count": 4,
+"second": 2
+},
+"dozen": {
+"key": "egg stock",
+"count": 4,
+"second": 0
+},
+"driver": {
+"key": "job",
+"count": 2558,
+"second": 0
+},
+"dumplings": {
+"key": "favorite food",
+"count": 4256,
+"second": 0
+},
+"dune": {
+"key": "favorite book",
+"count": 4178,
+"second": 2
+},
+"dust": {
+"key": "allergy",
+"count": 84,
+"second": 0
+},
+"ebird": {
+"key": "birding app",
+"count": 4,
+"second": 0
+},
+"eight fifteen": {
+"key": "wake up time",
+"count": 48,
+"second": 0
+},
+"ellis": {
+"key": "name",
+"count": 4096,
+"second": 0
+},
+"else": {
+"key": "city",
+"count": 4,
+"second": 1
+},
+"emerald": {
+"key": "birthstone",
+"count": 84,
+"second": 0
+},
+"engineer": {
+"key": "job title",
+"count": 4,
+"second": 0
+},
+"entrepreneurship": {
+"key": "interest",
+"count": 4,
+"second": 0
+},
+"espresso": {
+"key": "favorite drink",
+"count": 3,
+"second": 0
+},
+"europe": {
+"key": "future trip",
+"count": 4,
+"second": 0
+},
+"every other week": {
+"key": "tennis frequency",
+"count": 4,
+"second": 0
+},
+"everything": {
+"key": "city",
+"count": 3,
+"second": 1
+},
+"farm": {
+"key": "assets",
+"count": 4,
+"second": 0
+},
+"farmer": {
+"key": "job",
+"count": 4292,
+"second": 0
+},
+"farmers": {
+"key": "market earnings",
+"count": 4,
+"second": 2
+},
+"federer": {
+"key": "favorite tennis player",
+"count": 4,
+"second": 0
+},
+"felix": {
+"key": "middle name",
+"count": 84,
+"second": 0
+},
+"ferret": {
+"key": "pet",
+"count": 2004,
+"second": 0
+},
+"ferry": {
+"key": "commute",
+"count": 49,
+"second": 0
+},
+"fifteen": {
+"key": "wake up time",
+"count": 48,
+"second": 0
+},
+"filters": {
+"key": "preferred filter system",
+"count": 4,
+"second": 0
+},
+"five": {
+"key": "wake up time",
+"count": 98,
+"second": 0
+},
+"five forty five": {
+"key": "wake up time",
+"count": 48,
+"second": 0
+},
+"foot": {
+"key": "commute",
+"count": 49,
+"second": 0
+},
+"ford": {
+"key": "current model project",
+"count": 4,
+"second": 0
+},
+"forty two": {
+"key": "shoe size",
+"count": 48,
+"second": 0
+},
+"foundation": {
+"key": "favorite book",
+"count": 2612,
+"second": 0
+},
+"four": {
+"key": "favorite band",
+"count": 2137,
+"second": 0
+},
+"four tet": {
+"key": "favorite band",
+"count": 2137,
+"second": 0
+},
+"francisco": {
+"key": "location",
+"count": 8,
+"second": 0
+},
+"freelancer": {
+"key": "occupation",
+"count": 4,
+"second": 0
+},
+"french": {
+"key": "language",
+"count": 3788,
+"second": 2
+},
+"friday": {
+"key": "cocktail class day",
+"count": 4,
+"second": 0
+},
+"friends": {
+"key": "social commitments",
+"count": 4,
+"second": 0
+},
+"galway": {
+"key": "city",
+"count": 2714,
+"second": 0
+},
+"gardening": {
+"key": "hobby",
+"count": 4312,
+"second": 1
+},
+"garnet": {
+"key": "birthstone",
+"count": 84,
+"second": 0
+},
+"gemini": {
+"key": "star sign",
+"count": 84,
+"second": 0
+},
+"german": {
+"key": "language",
+"count": 3716,
+"second": 0
+},
+"germany": {
+"key": "country",
+"count": 3770,
+"second": 0
+},
+"gluten": {
+"key": "allergy",
+"count": 84,
+"second": 0
+},
+"green": {
+"key": "favorite color",
+"count": 4117,
+"second": 2
+},
+"grey": {
+"key": "favorite color",
+"count": 3932,
+"second": 1
+},
+"hairy": {
+"key": "dog",
+"count": 4,
+"second": 0
+},
+"half": {
+"key": "shoe size",
+"count": 49,
+"second": 0
+},
+"hand": {
+"key": "favorite book",
+"count": 2087,
+"second": 0
+},
+"helsinki": {
+"key": "city",
+"count": 4184,
+"second": 0
+},
+"hendrick's": {
+"key": "favorite gin",
+"count": 4,
+"second": 0
+},
+"hiking": {
+"key": "hobby",
+"count": 4343,
+"second": 0
+},
+"horror": {
+"key": "genre preference",
+"count": 4,
+"second": 0
+},
+"hot": {
+"key": "drink",
+"count": 2296,
+"second": 0
+},
+"hot chocolate": {
+"key": "drink",
+"count": 2296,
+"second": 0
+},
+"hours": {
+"key": "abstract ocean sculpture time",
+"count": 4,
+"second": 2
+},
+"hybrid": {
+"key": "bike ownership",
+"count": 4,
+"second": 0
+},
+"i'm": {
+"key": "allergy",
+"count": 4,
+"second": 1
+},
+"iceland": {
+"key": "country",
+"count": 3716,
+"second": 0
+},
+"inception": {
+"key": "favorite movie",
+"count": 6,
+"second": 0
+},
+"ingrid": {
+"key": "middle name",
+"count": 84,
+"second": 0
+},
+"injera": {
+"key": "favorite food",
+"count": 4460,
+"second": 0
+},
+"ireland": {
+"key": "country",
+"count": 2318,
+"second": 0
+},
+"japan": {
+"key": "country",
+"count": 2294,
+"second": 4
+},
+"japanese": {
+"key": "language",
+"count": 2416,
+"second": 2
+},
+"jazz": {
+"key": "preference",
+"count": 274,
+"second": 110
+},
+"jersey": {
+"key": "city",
+"count": 4,
+"second": 0
+},
+"jogging": {
+"key": "hobby",
+"count": 4,
+"second": 0
+},
+"journaling": {
+"key": "sleep habits",
+"count": 4,
+"second": 0
+},
+"juice": {
+"key": "drink",
+"count": 511,
+"second": 0
+},
+"jules": {
+"key": "name",
+"count": 3940,
+"second": 0
+},
+"june": {
+"key": "middle name",
+"count": 84,
+"second": 0
+},
+"just": {
+"key": "city",
+"count": 9,
+"second": 2
+},
+"kai": {
+"key": "name",
+"count": 4060,
+"second": 0
+},
+"kansas": {
+"key": "favorite bbq sauce",
+"count": 4,
+"second": 0
+},
+"kansas city masterpiece": {
+"key": "favorite bbq sauce",
+"count": 4,
+"second": 0
+},
+"kenya": {
+"key": "country",
+"count": 3692,
+"second": 2
+},
+"kindred": {
+"key": "favorite book",
+"count": 4268,
+"second": 0
+},
+"kraftwerk": {
+"key": "favorite band",
+"count": 4418,
+"second": 0
+},
+"kyoto": {
+"key": "city",
+"count": 4250,
+"second": 0
+},
+"lactose": {
+"key": "allergy",
+"count": 84,
+"second": 0
+},
+"lee": {
+"key": "preferred filter system",
+"count": 4,
+"second": 0
+},
+"lee filters": {
+"key": "preferred filter system",
+"count": 4,
+"second": 0
+},
+"leeds": {
+"key": "city",
+"count": 4,
+"second": 0
+},
+"left": {
+"key": "favorite book",
+"count": 2087,
+"second": 0
+},
+"left hand of darkness": {
+"key": "favorite book",
+"count": 2087,
+"second": 0
+},
+"leica": {
+"key": "camera brand",
+"count": 4,
+"second": 2
+},
+"leipzig": {
+"key": "city",
+"count": 2738,
+"second": 0
+},
+"libra": {
+"key": "star sign",
+"count": 84,
+"second": 0
+},
+"light": {
+"key": "preference",
+"count": 111,
+"second": 43
+},
+"lisbon": {
+"key": "city",
+"count": 4310,
+"second": 2
+},
+"list": {
+"key": "mom grocery list method",
+"count": 4,
+"second": 2
+},
+"long": {
+"key": "preference",
+"count": 135,
+"second": 37
+},
+"long walks": {
+"key": "preference",
+"count": 135,
+"second": 37
+},
+"luna": {
+"key": "pet",
+"count": 4,
+"second": 2
+},
+"mar": {
+"key": "market earnings",
+"count": 4,
+"second": 0
+},
+"maria": {
+"key": "current tutor",
+"count": 4,
+"second": 0
+},
+"market": {
+"key": "market earnings",
+"count": 8,
+"second": 2
+},
+"massive": {
+"key": "favorite band",
+"count": 1323,
+"second": 0
+},
+"massive attack": {
+"key": "favorite band",
+"count": 1323,
+"second": 0
+},
+"masterpiece": {
+"key": "favorite bbq sauce",
+"count": 4,
+"second": 0
+},
+"mate": {
+"key": "drink",
+"count": 4682,
+"second": 0
+},
+"matrix": {
+"key": "movie",
+"count": 2117,
+"second": 2
+},
+"max": {
+"key": "dog",
+"count": 3,
+"second": 1
+},
+"may": {
+"key": "market earnings",
+"count": 6,
+"second": 2
+},
+"maybe": {
+"key": "favorite color",
+"count": 4,
+"second": 1
+},
+"mechanic": {
+"key": "job",
+"count": 2612,
+"second": 0
+},
+"meditation": {
+"key": "practice",
+"count": 4,
+"second": 0
+},
+"mercy": {
+"key": "name",
+"count": 3,
+"second": 0
+},
+"mild": {
+"key": "food preference",
+"count": 3,
+"second": 0
+},
+"mile": {
+"key": "jogging preference",
+"count": 4,
+"second": 0
+},
+"minimal": {
+"key": "jogging preference",
+"count": 4,
+"second": 0
+},
+"minutes": {
+"key": "5k personal best",
+"count": 4,
+"second": 2
+},
+"more": {
+"key": "favorite color",
+"count": 4,
+"second": 1
+},
+"morgan": {
+"key": "name",
+"count": 2620,
+"second": 0
+},
+"mountain": {
+"key": "bike ownership",
+"count": 8,
+"second": 0
+},
+"movie": {
+"key": "favorite movie",
+"count": 5,
+"second": 0
+},
+"nairobi": {
+"key": "city",
+"count": 4256,
+"second": 0
+},
+"named": {
+"key": "pet",
+"count": 4,
+"second": 1
+},
+"negative": {
+"key": "blood type",
+"count": 84,
+"second": 0
+},
+"new": {
+"key": "city",
+"count": 4,
+"second": 2
+},
+"nice": {
+"key": "jogging preference",
+"count": 4,
+"second": 0
+},
+"nikon": {
+"key": "future camera goal",
+"count": 4,
+"second": 2
+},
+"nina": {
+"key": "favorite band",
+"count": 1378,
+"second": 0
+},
+"nina simone": {
+"key": "favorite band",
+"count": 1378,
+"second": 0
+},
+"nine": {
+"key": "shoe size",
+"count": 96,
+"second": 0
+},
+"noa": {
+"key": "name",
+"count": 2572,
+"second": 0
+},
+"none": {
+"key": "spare screwdriver",
+"count": 4,
+"second": 2
+},
+"norway": {
+"key": "country",
+"count": 3752,
+"second": 0
+},
+"norwegian": {
+"key": "language",
+"count": 3794,
+"second": 0
+},
+"not": {
+"key": "allergy",
+"count": 4,
+"second": 2
+},
+"november": {
+"key": "trip date",
+"count": 4,
+"second": 0
+},
+"nurse": {
+"key": "job",
+"count": 4072,
+"second": 0
+},
+"o negative": {
+"key": "blood type",
+"count": 42,
+"second": 0
+},
+"oahu": {
+"key": "birthday trip destination",
+"count": 4,
+"second": 0
+},
+"oboe": {
+"key": "instrument",
+"count": 84,
+"second": 0
+},
+"october": {
+"key": "birthday trip date",
+"count": 4,
+"second": 0
+},
+"old": {
+"key": "preference",
+"count": 117,
+"second": 44
+},
+"old books": {
+"key": "preference",
+"count": 117,
+"second": 43
+},
+"olives": {
+"key": "favorite food",
+"count": 2720,
+"second": 0
+},
+"on foot": {
+"key": "commute",
+"count": 49,
+"second": 0
+},
+"onyx": {
+"key": "birthstone",
+"count": 84,
+"second": 0
+},
+"opal": {
+"key": "birthstone",
+"count": 84,
+"second": 0
+},
+"orange": {
+"key": "drink",
+"count": 511,
+"second": 0
+},
+"orange juice": {
+"key": "drink",
+"count": 511,
+"second": 0
+},
+"oslo": {
+"key": "city",
+"count": 4348,
+"second": 0
+},
+"other": {
+"key": "tennis frequency",
+"count": 4,
+"second": 0
+},
+"overstayed": {
+"key": "parents visa status",
+"count": 4,
+"second": 0
+},
+"owned": {
+"key": "bike computer",
+"count": 4,
+"second": 0
+},
+"painting": {
+"key": "hobby",
+"count": 4374,
+"second": 0
+},
+"paprika": {
+"key": "favorite spice",
+"count": 84,
+"second": 0
+},
+"parasite": {
+"key": "movie",
+"count": 4196,
+"second": 0
+},
+"parrot": {
+"key": "pet",
+"count": 1252,
+"second": 2
+},
+"peanuts": {
+"key": "allergy",
+"count": 87,
+"second": 0
+},
+"pedals": {
+"key": "cycling shoes",
+"count": 4,
+"second": 0
+},
+"per": {
+"key": "french press ratio",
+"count": 4,
+"second": 2
+},
+"period": {
+"key": "city",
+"count": 4,
+"second": 1
+},
+"peru": {
+"key": "country",
+"count": 3824,
+"second": 0
+},
+"pho": {
+"key": "favorite food",
+"count": 1010,
+"second": 0
+},
+"pine": {
+"key": "scent",
+"count": 4,
+"second": 0
+},
+"pisces": {
+"key": "star sign",
+"count": 84,
+"second": 0
+},
+"pizza": {
+"key": "favorite food",
+"count": 4342,
+"second": 0
+},
+"please": {
+"key": "name",
+"count": 7,
+"second": 2
+},
+"pluralsight": {
+"key": "learning resource",
+"count": 4,
+"second": 0
+},
+"pollen": {
+"key": "allergy",
+"count": 96,
+"second": 0
+},
+"porto": {
+"key": "city",
+"count": 2726,
+"second": 2
+},
+"portugal": {
+"key": "country",
+"count": 3710,
+"second": 0
+},
+"portuguese": {
+"key": "language",
+"count": 3914,
+"second": 0
+},
+"positive": {
+"key": "blood type",
+"count": 90,
+"second": 0
+},
+"pounds": {
+"key": "weight loss",
+"count": 4,
+"second": 0
+},
+"premier": {
+"key": "united status",
+"count": 4,
+"second": 0
+},
+"programmer": {
+"key": "job",
+"count": 4118,
+"second": 0
+},
+"purple": {
+"key": "favorite color",
+"count": 4462,
+"second": 0
+},
+"python": {
+"key": "preferred language",
+"count": 4,
+"second": 2
+},
+"rachel": {
+"key": "coworker",
+"count": 4,
+"second": 0
+},
+"rack": {
+"key": "old sneakers storage",
+"count": 4,
+"second": 0
+},
+"radiohead": {
+"key": "favorite band",
+"count": 4388,
+"second": 0
+},
+"rain": {
+"key": "preference",
+"count": 270,
+"second": 98
+},
+"ramen": {
+"key": "favorite food",
+"count": 4484,
+"second": 0
+},
+"reading": {
+"key": "hobby",
+"count": 2832,
+"second": 2
+},
+"red": {
+"key": "favorite color",
+"count": 6,
+"second": 0
+},
+"road": {
+"key": "bike ownership",
+"count": 12,
+"second": 0
+},
+"road bike": {
+"key": "bike ownership",
+"count": 4,
+"second": 0
+},
+"robin": {
+"key": "name",
+"count": 4138,
+"second": 0
+},
+"rock": {
+"key": "music preference",
+"count": 7,
+"second": 0
+},
+"roger": {
+"key": "favorite tennis player",
+"count": 4,
+"second": 0
+},
+"roger federer": {
+"key": "favorite tennis player",
+"count": 4,
+"second": 0
+},
+"roots": {
+"key": "favorite band",
+"count": 1315,
+"second": 0
+},
+"roy": {
+"key": "name",
+"count": 4124,
+"second": 0
+},
+"runner": {
+"key": "movie",
+"count": 2188,
+"second": 0
+},
+"running": {
+"key": "hobby",
+"count": 4408,
+"second": 0
+},
+"saffron": {
+"key": "favorite spice",
+"count": 84,
+"second": 0
+},
+"sam": {
+"key": "name",
+"count": 4252,
+"second": 0
+},
+"san": {
+"key": "location",
+"count": 8,
+"second": 0
+},
+"san francisco bay area": {
+"key": "location",
+"count": 8,
+"second": 0
+},
+"sasha": {
+"key": "name",
+"count": 4180,
+"second": 0
+},
+"scenery": {
+"key": "jogging preference",
+"count": 4,
+"second": 0
+},
+"schedule": {
+"key": "sleep habits",
+"count": 4,
+"second": 0
+},
+"scientist": {
+"key": "job",
+"count": 4124,
+"second": 0
+},
+"scorpio": {
+"key": "star sign",
+"count": 84,
+"second": 0
+},
+"season": {
+"key": "favorite season",
+"count": 3,
+"second": 0
+},
+"seconds": {
+"key": "5k personal best",
+"count": 4,
+"second": 0
+},
+"senior": {
+"key": "job title",
+"count": 4,
+"second": 0
+},
+"senior software engineer": {
+"key": "job title",
+"count": 4,
+"second": 0
+},
+"seven": {
+"key": "wake up time",
+"count": 96,
+"second": 2
+},
+"shellfish": {
+"key": "allergy",
+"count": 84,
+"second": 0
+},
+"shoe": {
+"key": "old sneakers storage",
+"count": 4,
+"second": 0
+},
+"shoe rack in closet": {
+"key": "old sneakers storage",
+"count": 4,
+"second": 0
+},
+"silence": {
+"key": "preference",
+"count": 258,
+"second": 74
+},
+"simone": {
+"key": "favorite band",
+"count": 1378,
+"second": 0
+},
+"six thirty": {
+"key": "wake up time",
+"count": 48,
+"second": 0
+},
+"soaps": {
+"key": "products",
+"count": 4,
+"second": 0
+},
+"software": {
+"key": "job title",
+"count": 4,
+"second": 0
+},
+"sol": {
+"key": "middle name",
+"count": 84,
+"second": 0
+},
+"solaris": {
+"key": "favorite book",
+"count": 4172,
+"second": 0
+},
+"sourdough": {
+"key": "favorite food",
+"count": 4340,
+"second": 0
+},
+"spanish": {
+"key": "language",
+"count": 3716,
+"second": 4
+},
+"spirited": {
+"key": "movie",
+"count": 1267,
+"second": 0
+},
+"spirited away": {
+"key": "movie",
+"count": 1267,
+"second": 0
+},
+"sport": {
+"key": "favorite sport",
+"count": 3,
+"second": 0
+},
+"spring": {
+"key": "season",
+"count": 3530,
+"second": 1
+},
+"stalker": {
+"key": "movie",
+"count": 2624,
+"second": 0
+},
+"stamps": {
+"key": "interest",
+"count": 4,
+"second": 0
+},
+"stars": {
+"key": "stars for gold",
+"count": 4,
+"second": 0
+},
+"stevia": {
+"key": "coffee sweetener",
+"count": 4,
+"second": 0
+},
+"strategy": {
+"key": "favorite game mechanics",
+"count": 4,
+"second": 0
+},
+"strava": {
+"key": "tracking app",
+"count": 4,
+"second": 0
+},
+"sumac": {
+"key": "favorite spice",
+"count": 84,
+"second": 0
+},
+"summer": {
+"key": "season",
+"count": 3468,
+"second": 2
+},
+"sunday": {
+"key": "dedicated writing day",
+"count": 4,
+"second": 0
+},
+"sushi": {
+"key": "favorite food",
+"count": 4265,
+"second": 0
+},
+"swahili": {
+"key": "language",
+"count": 1022,
+"second": 0
+},
+"swimming": {
+"key": "hobby",
+"count": 2860,
+"second": 2
+},
+"system": {
+"key": "name",
+"count": 5,
+"second": 0
+},
+"tacos": {
+"key": "favorite food",
+"count": 4388,
+"second": 0
+},
+"taurus": {
+"key": "star sign",
+"count": 96,
+"second": 4
+},
+"tbsp": {
+"key": "french press ratio",
+"count": 4,
+"second": 0
+},
+"tea": {
+"key": "drink",
+"count": 4516,
+"second": 283
+},
+"teacher": {
+"key": "job",
+"count": 4046,
+"second": 0
+},
+"teal": {
+"key": "favorite color",
+"count": 4180,
+"second": 1
+},
+"techcorp": {
+"key": "rachel's company",
+"count": 4,
+"second": 0
+},
+"ten": {
+"key": "shoe size",
+"count": 48,
+"second": 0
+},
+"ten and a half": {
+"key": "shoe size",
+"count": 48,
+"second": 0
+},
+"tet": {
+"key": "favorite band",
+"count": 2137,
+"second": 0
+},
+"that": {
+"key": "city",
+"count": 4,
+"second": 2
+},
+"the dispossessed": {
+"key": "favorite book",
+"count": 1323,
+"second": 1
+},
+"the matrix": {
+"key": "movie",
+"count": 2117,
+"second": 2
+},
+"the roots": {
+"key": "favorite band",
+"count": 1315,
+"second": 0
+},
+"the underdogs": {
+"key": "team",
+"count": 2161,
+"second": 0
+},
+"theo": {
+"key": "middle name",
+"count": 84,
+"second": 0
+},
+"thirty": {
+"key": "shoe size",
+"count": 96,
+"second": 48
+},
+"thirty eight": {
+"key": "shoe size",
+"count": 48,
+"second": 0
+},
+"thirty six": {
+"key": "shoe size",
+"count": 48,
+"second": 0
+},
+"this": {
+"key": "name",
+"count": 5,
+"second": 2
+},
+"tokyo": {
+"key": "future solo trip",
+"count": 4,
+"second": 0
+},
+"topaz": {
+"key": "birthstone",
+"count": 98,
+"second": 2
+},
+"tortoise": {
+"key": "pet",
+"count": 1233,
+"second": 0
+},
+"traffic": {
+"key": "jogging preference",
+"count": 4,
+"second": 0
+},
+"train": {
+"key": "commute",
+"count": 50,
+"second": 0
+},
+"trains": {
+"key": "preference",
+"count": 234,
+"second": 98
+},
+"tram": {
+"key": "commute",
+"count": 51,
+"second": 0
+},
+"tromso": {
+"key": "city",
+"count": 4250,
+"second": 0
+},
+"true": {
+"key": "owns blog",
+"count": 4,
+"second": 0
+},
+"trumpet": {
+"key": "instrument",
+"count": 84,
+"second": 0
+},
+"turmeric": {
+"key": "favorite spice",
+"count": 84,
+"second": 0
+},
+"two": {
+"key": "pet",
+"count": 1951,
+"second": 48
+},
+"two cats": {
+"key": "pet",
+"count": 1951,
+"second": 1
+},
+"ukulele": {
+"key": "instrument",
+"count": 84,
+"second": 0
+},
+"underdogs": {
+"key": "team",
+"count": 2161,
+"second": 0
+},
+"update": {
+"key": "name",
+"count": 3,
+"second": 1
+},
+"vallejo": {
+"key": "preferred paint brand",
+"count": 4,
+"second": 0
+},
+"vinyl": {
+"key": "preference",
+"count": 282,
+"second": 86
+},
+"walk": {
+"key": "commute",
+"count": 3,
+"second": 0
+},
+"walks": {
+"key": "preference",
+"count": 135,
+"second": 37
+},
+"water": {
+"key": "drink",
+"count": 4670,
+"second": 4
+},
+"weeks": {
+"key": "tidying routine duration",
+"count": 4,
+"second": 2
+},
+"what": {
+"key": "favorite movie",
+"count": 6,
+"second": 3
+},
+"white": {
+"key": "favorite color",
+"count": 2678,
+"second": 2
+},
+"winter": {
+"key": "season",
+"count": 1024,
+"second": 111
+},
+"winter light": {
+"key": "preference",
+"count": 111,
+"second": 43
+},
+"with": {
+"key": "social commitments",
+"count": 4,
+"second": 2
+},
+"writer": {
+"key": "job",
+"count": 2684,
+"second": 0
+},
+"writing": {
+"key": "therapeutic outlet",
+"count": 4,
+"second": 1
+},
+"wrong": {
+"key": "city",
+"count": 3,
+"second": 1
+},
+"yes": {
+"key": "startup",
+"count": 4,
+"second": 0
+},
+"york": {
+"key": "city",
+"count": 4,
+"second": 0
+}
+}
+}

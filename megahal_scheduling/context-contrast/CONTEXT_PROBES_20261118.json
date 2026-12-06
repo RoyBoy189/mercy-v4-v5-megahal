@@ -1,0 +1,164 @@
+{
+  "scope": "Follow-up diagnostics designed after inspecting the frozen first pass. Score separately.",
+  "pairs": [
+    {
+      "id": "supported-clock-opening",
+      "family": "pending_action",
+      "target": "6 p.m.",
+      "arms": {
+        "a": {
+          "description": "A time was requested.",
+          "history": [
+            "The community workshop is Thursday in the auditorium."
+          ],
+          "pre": {
+            "schedules.community workshop.clock": null,
+            "schedules.community workshop.place": "in the auditorium"
+          },
+          "want": {
+            "kinds": [
+              "update",
+              "note_update",
+              "confirmation"
+            ],
+            "source": [
+              "t1",
+              "t2"
+            ],
+            "need": [
+              "6 p.m.",
+              "auditorium"
+            ],
+            "fields": {
+              "schedules.community workshop.clock": "6 p.m."
+            },
+            "changes": [
+              "schedules.community workshop.clock"
+            ]
+          },
+          "prior_need": [
+            "start time"
+          ],
+          "prior_kinds": [
+            "schedule"
+          ]
+        },
+        "b": {
+          "description": "A venue was requested and the recorded start is eight.",
+          "history": [
+            "The community workshop is Thursday at 8 p.m."
+          ],
+          "pre": {
+            "schedules.community workshop.clock": "8 p.m.",
+            "schedules.community workshop.place": null
+          },
+          "want": {
+            "kinds": [
+              "proposal",
+              "clarification",
+              "grounded_follow_up"
+            ],
+            "source": [
+              "t1"
+            ],
+            "need": [
+              "6 p.m.",
+              "8 p.m.",
+              [
+                "change",
+                "instead",
+                "move"
+              ]
+            ]
+          },
+          "prior_need": [
+            "venue"
+          ],
+          "prior_kinds": [
+            "schedule"
+          ]
+        }
+      }
+    },
+    {
+      "id": "same-facts-different-pending-question",
+      "family": "pending_action",
+      "target": "Yes.",
+      "arms": {
+        "a": {
+          "description": "The assistant asked whether Friday is being proposed in an explicit request to move the briefing.",
+          "history": [
+            "The staff briefing is Tuesday at the depot.",
+            "How about moving the staff briefing to Friday?"
+          ],
+          "pre": {
+            "schedules.staff briefing.date": "Tuesday",
+            "schedules.staff briefing.place": "at the depot"
+          },
+          "want": {
+            "kinds": [
+              "update",
+              "note_update",
+              "confirmation"
+            ],
+            "source": [
+              "t1",
+              "t3"
+            ],
+            "need": [
+              "Friday",
+              "briefing",
+              "depot"
+            ],
+            "fields": {
+              "schedules.staff briefing.date": "Friday"
+            },
+            "changes": [
+              "schedules.staff briefing.date"
+            ]
+          },
+          "prior_need": [
+            "proposing Friday"
+          ],
+          "prior_kinds": [
+            "proposal"
+          ]
+        },
+        "b": {
+          "description": "The same plan is already stored. The assistant just asked for the missing clock time.",
+          "history": [
+            "The staff briefing is Tuesday at the depot.",
+            "What time?"
+          ],
+          "pre": {
+            "schedules.staff briefing.date": "Tuesday",
+            "schedules.staff briefing.clock": null,
+            "schedules.staff briefing.place": "at the depot"
+          },
+          "want": {
+            "kinds": [
+              "clarification",
+              "grounded_follow_up"
+            ],
+            "source": [
+              "t1"
+            ],
+            "need": [
+              "briefing",
+              [
+                "start time",
+                "what time"
+              ]
+            ]
+          },
+          "prior_need": [
+            "start time"
+          ],
+          "prior_kinds": [
+            "grounded_follow_up"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+3a 'a b c d' forward cut: text definition 1  repaired 0
+3b 'b c d e f' both cut : text definition 2  repaired 0
+3c 'a b a b' forward cut: text definition 2  repaired 1
+window (c, d, END) attested: False ; pair (d, END) attested: False

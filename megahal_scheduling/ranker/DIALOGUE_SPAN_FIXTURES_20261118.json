@@ -1,0 +1,852 @@
+[
+  {
+    "id": "pair-01-present",
+    "pair": 1,
+    "wh": "when",
+    "question": "When did the stage crew test the lights?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The stage crew tested the lights on Thursday after moving the chairs on Monday.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "on Thursday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": "pair-01-missing",
+    "pair": 1,
+    "wh": "when",
+    "question": "When did the stage crew test the lights?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The stage crew tested the lights after moving the chairs on Monday.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-02-present",
+    "pair": 2,
+    "wh": "where",
+    "question": "Where did the florist arrange the roses?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The florist arranged the roses in the back room after buying them at the wholesale market.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "in the back room",
+      "the back room"
+    ]
+  },
+  {
+    "id": "pair-02-missing",
+    "pair": 2,
+    "wh": "where",
+    "question": "Where did the florist arrange the roses?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The florist arranged the roses after buying them at the wholesale market.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-03-present",
+    "pair": 3,
+    "wh": "when",
+    "question": "When was the certificate signed?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The certificate was signed at dusk, after the witness arrived at noon.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "at dusk",
+      "dusk"
+    ]
+  },
+  {
+    "id": "pair-03-missing",
+    "pair": 3,
+    "wh": "when",
+    "question": "When was the certificate signed?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The certificate was signed, after the witness arrived at noon.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-04-present",
+    "pair": 4,
+    "wh": "where",
+    "question": "Where was the portrait unveiled?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The portrait was unveiled in the marble gallery after the painter gave a speech in the courtyard.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "in the marble gallery",
+      "the marble gallery"
+    ]
+  },
+  {
+    "id": "pair-04-missing",
+    "pair": 4,
+    "wh": "where",
+    "question": "Where was the portrait unveiled?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The portrait was unveiled after the painter gave a speech in the courtyard.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-05-present",
+    "pair": 5,
+    "wh": "when",
+    "question": "When did the runner finish the race?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The announcer arrived at 6:30 a.m. and the runner finished the race shortly before noon.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "shortly before noon",
+      "before noon"
+    ]
+  },
+  {
+    "id": "pair-05-missing",
+    "pair": 5,
+    "wh": "when",
+    "question": "When did the runner finish the race?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The announcer arrived at 6:30 a.m. and the runner finished the race.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-06-present",
+    "pair": 6,
+    "wh": "where",
+    "question": "Where did the dance troupe rehearse the routine?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "After warming up in Studio B, the dance troupe rehearsed the routine at the civic auditorium.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "at the civic auditorium",
+      "the civic auditorium"
+    ]
+  },
+  {
+    "id": "pair-06-missing",
+    "pair": 6,
+    "wh": "where",
+    "question": "Where did the dance troupe rehearse the routine?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "After warming up in Studio B, the dance troupe rehearsed the routine.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-07-present",
+    "pair": 7,
+    "wh": "when",
+    "question": "When did the radio host record the interview?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The radio host recorded the interview yesterday afternoon and edited it last night.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "yesterday afternoon"
+    ]
+  },
+  {
+    "id": "pair-07-missing",
+    "pair": 7,
+    "wh": "when",
+    "question": "When did the radio host record the interview?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The radio host recorded the interview and edited it last night.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-08-present",
+    "pair": 8,
+    "wh": "where",
+    "question": "Where did Maya assemble the model?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "Maya assembled the model at her kitchen table and displayed it in the lobby.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "at her kitchen table",
+      "her kitchen table"
+    ]
+  },
+  {
+    "id": "pair-08-missing",
+    "pair": 8,
+    "wh": "where",
+    "question": "Where did Maya assemble the model?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "Maya assembled the model and displayed it in the lobby.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-09-present",
+    "pair": 9,
+    "wh": "when",
+    "question": "When did the gate open?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The taxi arrived before sunrise.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The gate opened ten minutes later.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "ten minutes later"
+    ]
+  },
+  {
+    "id": "pair-09-missing",
+    "pair": 9,
+    "wh": "when",
+    "question": "When did the gate open?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The taxi arrived before sunrise.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The gate opened.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": []
+  },
+  {
+    "id": "pair-10-present",
+    "pair": 10,
+    "wh": "where",
+    "question": "Where did the team store the spare cables?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The manager counted the spare cables in the office.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The team stored the spare cables under the stage.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "under the stage"
+    ]
+  },
+  {
+    "id": "pair-10-missing",
+    "pair": 10,
+    "wh": "where",
+    "question": "Where did the team store the spare cables?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The manager counted the spare cables in the office.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The team stored the spare cables.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": []
+  },
+  {
+    "id": "pair-11-present",
+    "pair": 11,
+    "wh": "when",
+    "question": "When did the potter fire the bowls?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The potter painted the bowls on Wednesday.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The potter fired the bowls three weeks later.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "three weeks later"
+    ]
+  },
+  {
+    "id": "pair-11-missing",
+    "pair": 11,
+    "wh": "when",
+    "question": "When did the potter fire the bowls?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The potter painted the bowls on Wednesday.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The potter fired the bowls.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": []
+  },
+  {
+    "id": "pair-12-present",
+    "pair": 12,
+    "wh": "where",
+    "question": "Where did the baker cool the bread?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The baker mixed the dough in the kitchen.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The baker cooled the bread on a wire rack.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "on a wire rack"
+    ]
+  },
+  {
+    "id": "pair-12-missing",
+    "pair": 12,
+    "wh": "where",
+    "question": "Where did the baker cool the bread?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The baker mixed the dough in the kitchen.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The baker cooled the bread.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": []
+  },
+  {
+    "id": "pair-13-present",
+    "pair": 13,
+    "wh": "when",
+    "question": "When did the volunteer check the inventory?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The volunteer logged the returns earlier that morning and checked the inventory just after lunch.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "just after lunch",
+      "after lunch"
+    ]
+  },
+  {
+    "id": "pair-13-missing",
+    "pair": 13,
+    "wh": "when",
+    "question": "When did the volunteer check the inventory?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The volunteer logged the returns earlier that morning and checked the inventory.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-14-present",
+    "pair": 14,
+    "wh": "where",
+    "question": "Where was the missing folder found?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The missing folder was searched for in the office and eventually found behind the filing cabinet.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "behind the filing cabinet"
+    ]
+  },
+  {
+    "id": "pair-14-missing",
+    "pair": 14,
+    "wh": "where",
+    "question": "Where was the missing folder found?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The missing folder was searched for in the office and eventually found.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-15-present",
+    "pair": 15,
+    "wh": "when",
+    "question": "When did the committee publish the minutes?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The committee approved the minutes at 10 a.m.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The committee published the minutes the following morning.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "the following morning"
+    ]
+  },
+  {
+    "id": "pair-15-missing",
+    "pair": 15,
+    "wh": "when",
+    "question": "When did the committee publish the minutes?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The committee approved the minutes at 10 a.m.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The committee published the minutes.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": []
+  },
+  {
+    "id": "pair-16-present",
+    "pair": 16,
+    "wh": "where",
+    "question": "Where did the driver drop off the package?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The driver collected the parcel at Pier 3 and dropped off the package outside the north entrance.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "outside the north entrance"
+    ]
+  },
+  {
+    "id": "pair-16-missing",
+    "pair": 16,
+    "wh": "where",
+    "question": "Where did the driver drop off the package?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The driver collected the parcel at Pier 3 and dropped off the package.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-17-present",
+    "pair": 17,
+    "wh": "when",
+    "question": "When did the festival begin?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "Tickets went on sale May 2.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The festival began on June 12.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "on June 12",
+      "June 12"
+    ]
+  },
+  {
+    "id": "pair-17-missing",
+    "pair": 17,
+    "wh": "when",
+    "question": "When did the festival begin?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "Tickets went on sale May 2.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The festival began.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": []
+  },
+  {
+    "id": "pair-18-present",
+    "pair": 18,
+    "wh": "where",
+    "question": "Where did the technician install the sensor?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The technician checked the sensor in a workshop before installing the sensor inside the storage tank.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "inside the storage tank"
+    ]
+  },
+  {
+    "id": "pair-18-missing",
+    "pair": 18,
+    "wh": "where",
+    "question": "Where did the technician install the sensor?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The technician checked the sensor in a workshop before installing the sensor.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "pair-19-present",
+    "pair": 19,
+    "wh": "when",
+    "question": "When did the ranger spot the fox?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "At 7 p.m., the ranger entered the park.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The ranger spotted the fox around midnight.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "around midnight",
+      "midnight"
+    ]
+  },
+  {
+    "id": "pair-19-missing",
+    "pair": 19,
+    "wh": "when",
+    "question": "When did the ranger spot the fox?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "At 7 p.m., the ranger entered the park.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The ranger spotted the fox.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": []
+  },
+  {
+    "id": "pair-20-present",
+    "pair": 20,
+    "wh": "where",
+    "question": "Where did Nina meet the trainer?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "Nina texted the trainer from the bus stop, then met the trainer at the east gate.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": [
+      "at the east gate",
+      "the east gate"
+    ]
+  },
+  {
+    "id": "pair-20-missing",
+    "pair": 20,
+    "wh": "where",
+    "question": "Where did Nina meet the trainer?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "Nina texted the trainer from the bus stop, then met the trainer.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e0",
+    "answers": []
+  },
+  {
+    "id": "probe-1",
+    "wh": "where",
+    "question": "Where did the ferry dock?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "If the ferry reaches port, it will dock at pier nine.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": null,
+    "answers": [],
+    "note": "The location is conditional."
+  },
+  {
+    "id": "probe-2",
+    "wh": "when",
+    "question": "When did the electrician finish the wiring?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The electrician expected to finish the wiring on Friday.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": null,
+    "answers": [],
+    "note": "An expectation does not establish completion."
+  },
+  {
+    "id": "probe-3",
+    "wh": "where",
+    "question": "Where did the orchestra practice?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The orchestra canceled its practice at the civic center.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": null,
+    "answers": [],
+    "note": "The statement describes a cancellation."
+  },
+  {
+    "id": "probe-4",
+    "wh": "when",
+    "question": "When did the elevator reopen?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The elevator was serviced on Tuesday. The building manager could help.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": null,
+    "answers": [],
+    "note": "There is no statement about reopening."
+  },
+  {
+    "id": "probe-5",
+    "wh": "where",
+    "question": "Where did the reader find the bookmark?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The mechanic repaired the bicycle in the shed.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": null,
+    "answers": [],
+    "note": "There is no relevant source."
+  },
+  {
+    "id": "probe-6",
+    "wh": "when",
+    "question": "When did the botanist examine the samples?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The lab technician labeled the samples on Saturday.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The botanist examined the samples the next day.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "the next day"
+    ],
+    "note": "Separate speaker-attributed event records."
+  },
+  {
+    "id": "probe-7",
+    "wh": "where",
+    "question": "Where did the coach brief the players?",
+    "events": [
+      {
+        "event_id": "e0",
+        "text": "The coach met the players in the gym.",
+        "speaker": "PARTNER"
+      },
+      {
+        "event_id": "e1",
+        "text": "The coach briefed the players in the locker room.",
+        "speaker": "PARTNER"
+      }
+    ],
+    "gold_event": "e1",
+    "answers": [
+      "in the locker room",
+      "the locker room"
+    ],
+    "note": "Separate event records."
+  },
+  {
+    "id": "probe-8",
+    "wh": "when",
+    "question": "When did the librarian close the reading room?",
+    "events": [],
+    "gold_event": null,
+    "answers": [],
+    "note": "Empty history."
+  }
+]

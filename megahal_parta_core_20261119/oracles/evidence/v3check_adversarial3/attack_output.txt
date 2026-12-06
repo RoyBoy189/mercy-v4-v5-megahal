@@ -1,0 +1,116 @@
+=== 0. reviewer fixtures re-derived with an independent enumerator
+  mixed seed b: 'a b c' P = 0.25 tables [[('START', 'voice'), ('a', 'voice'), ('b', 'seed'), ('c', 'heard'), ('END', 'heard')]]
+  mixed seed b: 'a b z' P = 0.25 tables [[('START', 'voice'), ('a', 'voice'), ('b', 'seed'), ('z', 'voice'), ('END', 'voice')]]
+  mixed seed b: 'd b c' P = 0.25 tables [[('START', 'heard'), ('d', 'heard'), ('b', 'seed'), ('c', 'heard'), ('END', 'heard')]]
+  mixed seed b: 'd b z' P = 0.25 tables [[('START', 'heard'), ('d', 'heard'), ('b', 'seed'), ('z', 'voice'), ('END', 'voice')]]
+  total 1.0
+  overlap from START tau0: {'a b c d e': 0.25, 'a b c d y': 0.25, 'x b c d e': 0.25, 'x b c d y': 0.25}
+  X(a b c d y) = ((1, ['y']), 1)
+
+=== 1. document's own worked examples: minimal coverings are not unique
+  tiny   : (1, [[('<s> i love', [1, 2]), ('my name is hal </s>', [3])], [('<s> i love my', [1, 2]), ('name is hal </s>', [3])]])
+  overlap: (1, [[('<s> a', [1]), ('b c d y </s>', [2])], [('<s> a b', [1]), ('c d y </s>', [2])], [('<s> a b c', [1]), ('d y </s>', [2])], [('<s> a b c d', [1]), ('y </s>', [2])]])
+  mixed  : (1, [[('<s> a', ['v1']), ('b c </s>', ['h1'])], [('<s> a b', ['v1']), ('c </s>', ['h1'])]])
+
+=== 2. run class vs table drawn from (borrowing on)
+  2a reply 'a b c' P 0.125 tables [('a', 'voice'), ('b', 'voice'), ('c', 'voice'), ('END', 'voice')] X ((0, []), 0)
+  2a reply 'a b c' P 0.125 tables [('a', 'voice'), ('b', 'voice'), ('c', 'heard'), ('END', 'voice')] X ((0, []), 0)
+  2a reply 'a b c y' P 0.125 tables [('a', 'voice'), ('b', 'voice'), ('c', 'voice'), ('y', 'heard'), ('END', 'heard')] X ((1, ['y']), 1)
+  2a reply 'a b c y' P 0.125 tables [('a', 'voice'), ('b', 'voice'), ('c', 'heard'), ('y', 'heard'), ('END', 'heard')] X ((1, ['y']), 1)
+  2a reply 'x b c' P 0.125 tables [('x', 'heard'), ('b', 'heard'), ('c', 'voice'), ('END', 'voice')] X ((1, ['</s>']), 1)
+  2a reply 'x b c' P 0.125 tables [('x', 'heard'), ('b', 'heard'), ('c', 'heard'), ('END', 'voice')] X ((1, ['</s>']), 1)
+  2a reply 'x b c y' P 0.125 tables [('x', 'heard'), ('b', 'heard'), ('c', 'voice'), ('y', 'heard'), ('END', 'heard')] X ((0, []), 0)
+  2a reply 'x b c y' P 0.125 tables [('x', 'heard'), ('b', 'heard'), ('c', 'heard'), ('y', 'heard'), ('END', 'heard')] X ((0, []), 0)
+  2a covers of 'a b c y': (1, [[('<s> a', ['v1']), ('b c y </s>', ['h1'])], [('<s> a b', ['v1']), ('c y </s>', ['h1'])], [('<s> a b c', ['v1']), ('y </s>', ['h1'])]])
+  2b reply 'a b c' P 0.125 tables [('a', 'voice'), ('b', 'voice'), ('c', 'heard'), ('END', 'heard')] X voice+heard ((0, []), 0)
+  2b reply 'a b c' P 0.125 tables [('a', 'voice'), ('b', 'heard'), ('c', 'heard'), ('END', 'heard')] X voice+heard ((0, []), 0)
+  2b reply 'a b c' P 0.125 tables [('a', 'heard'), ('b', 'voice'), ('c', 'heard'), ('END', 'heard')] X voice+heard ((0, []), 0)
+  2b reply 'a b c' P 0.125 tables [('a', 'heard'), ('b', 'heard'), ('c', 'heard'), ('END', 'heard')] X voice+heard ((0, []), 0)
+  2b reply 'a b z' P 0.125 tables [('a', 'voice'), ('b', 'voice'), ('z', 'voice'), ('END', 'voice')] X voice+heard ((0, []), 0)
+  2b reply 'a b z' P 0.125 tables [('a', 'voice'), ('b', 'heard'), ('z', 'voice'), ('END', 'voice')] X voice+heard ((0, []), 0)
+  2b reply 'a b z' P 0.125 tables [('a', 'heard'), ('b', 'voice'), ('z', 'voice'), ('END', 'voice')] X voice+heard ((0, []), 0)
+  2b reply 'a b z' P 0.125 tables [('a', 'heard'), ('b', 'heard'), ('z', 'voice'), ('END', 'voice')] X voice+heard ((0, []), 0)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'voice', 'voice', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'voice', 'voice', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'voice', 'voice', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'voice', 'voice', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'voice', 'heard', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'voice', 'heard', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'voice', 'heard', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'voice', 'heard', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'heard', 'voice', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'heard', 'voice', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'heard', 'voice', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'heard', 'voice', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'heard', 'heard', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00391 tables ['voice', 'heard', 'heard', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'heard', 'heard', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.01562 tables ['voice', 'heard', 'heard', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'voice', 'voice', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'voice', 'voice', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'voice', 'voice', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'voice', 'voice', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'voice', 'heard', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'voice', 'heard', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'voice', 'heard', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'voice', 'heard', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'heard', 'voice', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'heard', 'voice', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'heard', 'voice', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'heard', 'voice', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'heard', 'heard', 'voice', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.00781 tables ['heard', 'heard', 'heard', 'voice', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'heard', 'heard', 'heard', 'voice'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c reply 'a b c e' P 0.03125 tables ['heard', 'heard', 'heard', 'heard', 'heard'] X voice+heard ((0, []), 0) X voice only ((1, ['e']), 1)
+  2c at beta=0 same reply P = 0.125 X over voice ((1, ['e']), 1)  (reply is identical to heard line h1)
+  2d identical line in voice and heard: (0, [[('<s> a b c </s>', ['h1', 'v1'])]])
+
+=== 3. length guard (no END / no START drawn)
+  3a fwd from START, guard 4: 'a b c d' [(1.0, 'cut')] X as the text defines it (END appended) ((1, ['</s>']), 1)
+  3b seed d, guard 2 per direction: 'b c d e f' [(1.0, True, True)] X ((2, ['b', '</s>']), 2)
+  3c loop corpus tau1 guard 4: 'a b a b' [(0.1875, 'cut')] X ((2, ['b', '</s>']), 2)
+  3c loop corpus tau1 guard 4: 'a b a' [(0.5625, 'END')] X ((0, []), 0)
+  3c loop corpus tau1 guard 4: 'a' [(0.25, 'END')] X ((1, ['</s>']), 1)
+
+=== 4. X counts boundary switches and same-line jumps
+  4a reply 'b c' P 0.020833333333333332 X ((1, ['c']), 1) covers (1, [[('<s> b', [1]), ('c </s>', [2])]])
+  4b one-line corpus reply 'a c' P 0.25 X ((1, ['c']), 1) (1, [[('<s>', [1]), ('a c </s>', [1])], [('<s> a', [1]), ('c </s>', [1])]])
+
+=== 5. own-line learning on: a re-said splice reads X = 0
+  before ((1, ['name']), 1)
+  after the splice is a self line ((0, []), 0)
+
+=== 6. unknown symbol / empty reply: greedy vs dp
+  'i love zebra' ((2, ['zebra', '</s>']), None)
+  empty reply ((1, ['</s>']), 1)
+
+=== 7. depth-1 count at tau = 0 (dial off)
+  fwd i love my dog ('depth-1 words', 1)
+  fwd my name is hal ('depth-1 words', 1)
+  seeded 'i love my dog' seed i depth-1 words: 1 P at tau 0: 0.3333333333333333
+  seeded 'i love my dog' seed love depth-1 words: 1 P at tau 0: 0.5
+  seeded 'i love my dog' seed my depth-1 words: 1 P at tau 0: 0.3333333333333333
+  seeded 'i love my dog' seed dog depth-1 words: 1 P at tau 0: 1.0
+
+=== 8. broader random check: seeded + borrowed walks over two classes, and arbitrary strings
+   walks 11997
+   seeded walks 9493
+   greedy != dp 0
+   zero <=> whole stored line FAILED 0
+   unattested 3-windows > 2X (beta=0) 0
+   tau0 beta0 walks 1309
+   tau0 beta0 unattested 3-window 0
+   tau0 beta0 walks with X>0 479
+   beta=0 walks with X>0 2080
+   beta=0, X>0: cut positions not unique 1849
+   unattested 3-windows > 2X (beta>0) 0
+   beta>0 walks 8068
+   beta>0 walks with X>0 5831
+   beta>0, X>0: cut positions not unique 4797
+   no borrowed word, yet heard lines lower X below the voice-only X 170
+   arbitrary strings 11298
+   arbitrary: greedy != dp 0
+   arbitrary: zero <=> stored FAILED 0
+   borrowed words present, yet a voice-only cover has the same X 2218
+   arbitrary strings with an unknown symbol (skipped) 702
+   cut by guard (skipped) 3

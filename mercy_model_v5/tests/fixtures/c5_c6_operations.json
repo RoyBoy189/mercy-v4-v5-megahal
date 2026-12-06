@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "purpose": "Small self-contained mechanism replay; published aggregate receipts are validated separately.",
+  "c5": {
+    "operations": [
+      {"op": "tell", "key": "pepper.current_city", "value": "Lisbon"},
+      {"op": "tell", "key": "pepper.pet_kind", "value": "greyhound"},
+      {"op": "tell", "key": "pepper.current_city", "value": "Bristol"}
+    ],
+    "expected": {"pepper.current_city": "Lisbon", "pepper.pet_kind": "greyhound"}
+  },
+  "c6": {
+    "operations": [
+      {"op": "tell", "key": "pepper.current_city", "value": "Lisbon"},
+      {"op": "correct", "key": "pepper.current_city", "value": "Bristol"}
+    ],
+    "expected": {"pepper.current_city": "Bristol"}
+  }
+}
+

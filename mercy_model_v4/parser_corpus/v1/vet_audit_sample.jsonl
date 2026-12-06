@@ -1,0 +1,100 @@
+{"family": "ellipsis.its", "gold_key": "favorite food", "gold_value": "pizza", "idx": 0, "source_id": "request-03593", "text": "Pizza's the one for me.", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "hobby", "gold_value": "climbing", "idx": 1, "source_id": "request-00580", "text": "Put climbing down as my hobby", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite book", "gold_value": "the dispossessed", "idx": 2, "source_id": "request-01953", "text": "honestly, make it the dispossessed", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "hobby", "gold_value": "running", "idx": 3, "source_id": "request-01827", "text": "Can you make it running?", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "city", "gold_value": "galway", "idx": 4, "source_id": "request-00429", "text": "can you change that to galway?", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite food", "gold_value": "tacos", "idx": 5, "source_id": "request-03445", "text": "gotta be tacos", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite food", "gold_value": "injera", "idx": 6, "source_id": "request-02570", "text": "can we do injera?", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "job", "gold_value": "baker", "idx": 7, "source_id": "request-03464", "text": "switch my job over to baker", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "hobby", "gold_value": "cycling", "idx": 8, "source_id": "request-00613", "text": "Cycling is the one for me", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "favorite color", "gold_value": "green", "idx": 9, "source_id": "request-02363", "text": "Just make it green", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "team", "gold_value": "celtic", "idx": 10, "note": "'I'm thinking celtic for this' \u2014 deliberative hedge; corrective force weakened", "source_id": "request-02604", "text": "I'm thinking celtic for this", "verdict": "drifted"}
+{"family": "ellipsis.its", "gold_key": "favorite food", "gold_value": "curry", "idx": 11, "source_id": "request-01906", "text": "gotta be curry", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "favorite color", "gold_value": "amber", "idx": 12, "source_id": "request-02963", "text": "Can you update it so amber is my favorite color?", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite book", "gold_value": "dune", "idx": 13, "source_id": "request-02296", "text": "dune, definitely", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite food", "gold_value": "olives", "idx": 14, "source_id": "request-01967", "text": "Just go with olives", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "team", "gold_value": "brann", "idx": 15, "source_id": "request-02383", "text": "brann is the one for me", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "job", "gold_value": "designer", "idx": 16, "source_id": "request-03116", "text": "switch it to designer, please", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "country", "gold_value": "canada", "idx": 17, "note": "'i'm really into canada' for gold country=canada \u2014 preference framing, no longer states the country", "source_id": "request-01365", "text": "i'm really into canada", "verdict": "drifted"}
+{"family": "ellipsis.make_it", "gold_key": "favorite band", "gold_value": "coltrane", "idx": 18, "source_id": "request-03031", "text": "coltrane is the one for me", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "favorite band", "gold_value": "kraftwerk", "idx": 19, "source_id": "request-03605", "text": "Switch it over to kraftwerk", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "city", "gold_value": "tromso", "idx": 20, "source_id": "request-00462", "text": "tromso, for sure", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "name", "gold_value": "noa", "idx": 21, "source_id": "request-01512", "text": "honestly just go with noa", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "drink", "gold_value": "coffee", "idx": 22, "source_id": "request-02941", "text": "Swap it to coffee", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite band", "gold_value": "kraftwerk", "idx": 23, "source_id": "request-03093", "text": "gotta be kraftwerk", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "job", "gold_value": "scientist", "idx": 24, "source_id": "request-00192", "text": "just go with scientist", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "pet", "gold_value": "a dog", "idx": 25, "source_id": "request-00591", "text": "that's a dog", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "country", "gold_value": "japan", "idx": 26, "source_id": "request-01055", "text": "Swap it for japan", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "hobby", "gold_value": "hiking", "idx": 27, "source_id": "request-00901", "text": "Could you change it to hiking?", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "job", "gold_value": "driver", "idx": 28, "source_id": "request-01144", "text": "Just make it driver", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "city", "gold_value": "tromso", "idx": 29, "source_id": "request-00462", "text": "honestly, it's tromso", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "city", "gold_value": "cusco", "idx": 30, "source_id": "request-00733", "text": "honestly, it's cusco", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "favorite food", "gold_value": "dumplings", "idx": 31, "source_id": "request-00894", "text": "Change that to dumplings, pls", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "city", "gold_value": "oslo", "idx": 32, "source_id": "request-00027", "text": "oslo is the one for me", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "language", "gold_value": "japanese", "idx": 33, "source_id": "request-02225", "text": "Can you change it to japanese for me?", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite book", "gold_value": "foundation", "idx": 34, "source_id": "request-03401", "text": "honestly, it's foundation", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "city", "gold_value": "nairobi", "idx": 35, "source_id": "request-02950", "text": "update the city to nairobi for me", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "drink", "gold_value": "coffee", "idx": 36, "source_id": "request-02941", "text": "Switch it to coffee", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "city", "gold_value": "galway", "idx": 37, "source_id": "request-00429", "text": "switch it to galway", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "name", "gold_value": "devon", "idx": 38, "source_id": "request-01000", "text": "gotta be devon", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "job", "gold_value": "driver", "idx": 39, "source_id": "request-01144", "text": "just do driver", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "favorite band", "gold_value": "the roots", "idx": 40, "source_id": "request-01337", "text": "Switch my favorite band over to the roots", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "movie", "gold_value": "spirited away", "idx": 41, "source_id": "request-00608", "text": "gotta be spirited away", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "city", "gold_value": "lisbon", "idx": 42, "source_id": "request-00102", "text": "just change it to lisbon", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "favorite band", "gold_value": "coltrane", "idx": 43, "source_id": "request-00377", "text": "Set coltrane as my favorite band", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite food", "gold_value": "sushi", "idx": 44, "source_id": "request-00180", "text": "honestly, it's sushi", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "favorite book", "gold_value": "the dispossessed", "idx": 45, "source_id": "request-01169", "text": "switch it to the dispossessed", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "job", "gold_value": "mechanic", "idx": 46, "source_id": "request-02184", "text": "Change that to mechanic, pls", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "country", "gold_value": "chile", "idx": 47, "source_id": "request-00567", "text": "Swap that for chile", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "team", "gold_value": "arsenal", "idx": 48, "source_id": "request-02100", "text": "just make it arsenal", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite book", "gold_value": "kindred", "idx": 49, "source_id": "request-02709", "text": "I'm really into kindred, so do that", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "name", "gold_value": "casey", "idx": 50, "source_id": "request-01607", "text": "I'm really into casey, so let's do that", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "language", "gold_value": "spanish", "idx": 51, "source_id": "request-00841", "text": "I need my language updated to spanish", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "favorite book", "gold_value": "left hand of darkness", "idx": 52, "source_id": "request-02040", "text": "I'm really into left hand of darkness now, so update that as my favorite book", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "city", "gold_value": "bergen", "idx": 53, "source_id": "request-00530", "text": "could you make it bergen?", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "country", "gold_value": "chile", "idx": 54, "source_id": "request-01737", "text": "chile, that's the one", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "pet", "gold_value": "a ferret", "idx": 55, "source_id": "request-02351", "text": "Just make it a ferret", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite food", "gold_value": "injera", "idx": 56, "source_id": "request-02570", "text": "let's just do the injera", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "hobby", "gold_value": "cycling", "idx": 57, "source_id": "request-01610", "text": "Cycling is the one for me", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite color", "gold_value": "purple", "idx": 58, "source_id": "request-02445", "text": "I want it purple.", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "country", "gold_value": "chile", "idx": 59, "source_id": "request-00567", "text": "Can you make it chile?", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "city", "gold_value": "galway", "idx": 60, "source_id": "request-02443", "text": "set galway as my city, pls", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "favorite color", "gold_value": "purple", "idx": 61, "source_id": "request-00954", "text": "swap it to purple", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite food", "gold_value": "sushi", "idx": 62, "source_id": "request-00180", "text": "sushi's the one for me", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "country", "gold_value": "chile", "idx": 63, "source_id": "request-03723", "text": "i need my country updated to chile", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite food", "gold_value": "injera", "idx": 64, "source_id": "request-02570", "text": "just make it injera", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "hobby", "gold_value": "swimming", "idx": 65, "source_id": "request-01566", "text": "I'm really into swimming.", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "job", "gold_value": "designer", "idx": 66, "source_id": "request-02578", "text": "Yeah, it's designer.", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "name", "gold_value": "sam", "idx": 67, "source_id": "request-00822", "text": "sam's the one texting", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "favorite color", "gold_value": "blue", "idx": 68, "source_id": "request-01400", "text": "Can you switch it so blue is my favorite?", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "pet", "gold_value": "a tortoise", "idx": 69, "source_id": "request-00625", "text": "Just switch it to a tortoise", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "country", "gold_value": "norway", "idx": 70, "source_id": "request-01410", "text": "honestly, it's norway", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "hobby", "gold_value": "running", "idx": 71, "source_id": "request-02525", "text": "I'm really into running now, so update that", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "name", "gold_value": "robin", "idx": 72, "source_id": "request-02564", "text": "set my name as robin, please", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "favorite book", "gold_value": "dune", "idx": 73, "source_id": "request-01773", "text": "can you switch it to dune?", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "job", "gold_value": "scientist", "idx": 74, "source_id": "request-03232", "text": "just swap it for scientist", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "name", "gold_value": "casey", "idx": 75, "source_id": "request-02224", "text": "just change it to casey", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "country", "gold_value": "norway", "idx": 76, "source_id": "request-00479", "text": "just make it norway", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "favorite book", "gold_value": "foundation", "idx": 77, "source_id": "request-01947", "text": "update the book, I'm really into foundation now", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite band", "gold_value": "coltrane", "idx": 78, "source_id": "request-03031", "text": "let's go with coltrane", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "city", "gold_value": "leipzig", "idx": 79, "source_id": "request-01587", "text": "leipzig, definitely", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "drink", "gold_value": "coffee", "idx": 80, "source_id": "request-03014", "text": "I'm gonna go with coffee for my drink.", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "season", "gold_value": "autumn", "idx": 81, "source_id": "request-01383", "text": "can you make it autumn?", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite book", "gold_value": "solaris", "idx": 82, "source_id": "request-01367", "text": "honestly, it's solaris", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "movie", "gold_value": "amelie", "idx": 83, "source_id": "request-02783", "text": "can you update the movie to amelie?", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "job", "gold_value": "programmer", "idx": 84, "source_id": "request-03432", "text": "Change that to programmer", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "pet", "gold_value": "a ferret", "idx": 85, "note": "'pretty sure it's a ferret' \u2014 hedge in words outside WEAK_CUES; evidence weakened", "source_id": "request-00760", "text": "pretty sure it's a ferret", "verdict": "drifted"}
+{"family": "ellipsis.change_it", "gold_key": "favorite book", "gold_value": "left hand of darkness", "idx": 86, "source_id": "request-02336", "text": "Switch it to left hand of darkness", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "drink", "gold_value": "hot chocolate", "idx": 87, "source_id": "request-00229", "text": "I'll take hot chocolate", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "hobby", "gold_value": "hiking", "idx": 88, "source_id": "request-00901", "text": "Switch that to hiking.", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "favorite band", "gold_value": "boards of canada", "idx": 89, "source_id": "request-02084", "text": "Go with boards of canada", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite band", "gold_value": "coltrane", "idx": 90, "source_id": "request-01913", "text": "honestly it's coltrane", "verdict": "faithful"}
+{"family": "ellipsis.change_it", "gold_key": "favorite book", "gold_value": "solaris", "idx": 91, "source_id": "request-02016", "text": "can you change that to solaris?", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "job", "gold_value": "writer", "idx": 92, "note": "'I'm thinking writer for this one' \u2014 deliberative hedge; corrective force weakened", "source_id": "request-03663", "text": "I'm thinking writer for this one", "verdict": "drifted"}
+{"family": "assert.corr_update", "gold_key": "hobby", "gold_value": "running", "idx": 93, "source_id": "request-02525", "text": "Switch my hobby to running, please", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite book", "gold_value": "kindred", "idx": 94, "source_id": "request-02774", "text": "Kindred is the one for me.", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "movie", "gold_value": "parasite", "idx": 95, "source_id": "request-03645", "text": "Just make it parasite", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "hobby", "gold_value": "chess", "idx": 96, "source_id": "request-01151", "text": "Can you update that to chess?", "verdict": "faithful"}
+{"family": "ellipsis.its", "gold_key": "favorite food", "gold_value": "tacos", "idx": 97, "source_id": "request-03445", "text": "honestly, it's tacos", "verdict": "faithful"}
+{"family": "ellipsis.make_it", "gold_key": "team", "gold_value": "celtic", "idx": 98, "source_id": "request-02604", "text": "Just make it celtic", "verdict": "faithful"}
+{"family": "assert.corr_update", "gold_key": "movie", "gold_value": "spirited away", "idx": 99, "source_id": "request-01008", "text": "switch it to spirited away for me", "verdict": "faithful"}
